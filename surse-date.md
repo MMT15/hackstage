@@ -34,6 +34,38 @@ Actori folosiți: `clockworks/tiktok-scraper` (căutare, 30 de clipuri) și `clo
 
 → **Radarul trebuie să grupeze sunetele după titlu sau artist** (inclusiv „original sound”), nu doar după ID. E un argument puternic în pitch: *„când apare sunetul oficial, trendul e deja la jumătatea drumului”*.
 
+### Sunetele populare ale fiecărei piese (căutare cu `coregent/tiktok-sound-music-scraper`, ~$0.20)
+Data creării sunetului e decodată din ID. „Clipuri” = numărul de clipuri care folosesc sunetul, după TikTok, la 10 dec 2026.
+
+**Pretty Little Baby**
+| Clipuri | Sunet creat | Sunet | ID |
+|---|---|---|---|
+| 2.542.428 | 2025-05-14 | Pretty Little Baby — Connie Francis (oficial nou) | 7504108759648995345 |
+| 1.151.394 | **2022-09-23** | Pretty Little Baby — Connie Francis (**sunetul vechi, pe care a pornit trendul în aprilie**) | 7146370280443627521 |
+| 27.122 | 2025-05-30 | Pretty Little Baby — Connie Francis & LIZOT (remix) | 7510023153583654913 |
+| 1.231 | 2021-10-29 | Versiunea japoneză | 7024293431699343362 |
+| 889 / 738 | 2025-05-14/15 | Versiunile germană și spaniolă (reeditate de label după viral) | 7504712546567555088 / 7504441073801283585 |
+
+**Anxiety (Doechii)**
+| Clipuri | Sunet creat | Sunet | ID |
+|---|---|---|---|
+| 4.206.462 | 2025-02-22 | Anxiety — Doechii (principal) | 7474209817062574850 |
+| 482.703 | **2025-02-14** | Anxiety — Doechii (**cel mai timpuriu sunet oficial**) | 7471355364306668310 |
+| 211.586 | 2025-03-04 | Anxiety — Doechii (de la lansarea pe streaming) | 7478072813246990353 |
+| 33.540 | 2023-04-27 | „original sound” (alt creator) | 7226681922709768965 |
+
+**Dame Un Grrr**
+| Clipuri | Sunet creat | Sunet | ID |
+|---|---|---|---|
+| ~3.000.000 | **2025-05-21** | „sunet original” — Fantomel (**sunetul timpuriu, găsit în testul anterior; căutarea nu l-a returnat**) | 7506848319139678998 |
+| 1.154.099 | 2025-06-10 | Dame Un Grrr — Fantomel & Kate Linn (oficial) | 7514238209585448977 |
+| 57.324 / 40.597 / 35.367 | 2025-06-01 … 06-26 | trei „original sound” de la creatori diferiți | — |
+
+**Concluzii:**
+- Fiecare trend e **fragmentat pe 3–10+ sunete** (oficiale, „original sound”, remixuri, versiuni în alte limbi). Un radar care urmărește doar sunetul oficial ratează începutul.
+- **Căutarea TikTok nu găsește tot.** „Sunetul original” al lui Fantomel, cu 3 mil. de clipuri, nu a apărut la căutarea „dame un grrr”. Radarul trebuie să combine căutarea cu sunetele găsite în clipuri.
+- Label-ul lui Connie Francis a reeditat versiunile în alte limbi abia după viral (mai 2025). E exemplul perfect de „reacție, nu anticipare”.
+
 **Următorul test:** mai multe clipuri pe sunet (sute) și/sau un actor mai ieftin, să vedem dacă putem obține clipurile timpurii.
 
 ## Plan B (gratuit)
