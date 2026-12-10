@@ -1,22 +1,44 @@
 # Pitch și demo (max 4 min + 3 min Q&A)
 
-Ciornă. O finalizăm în timpul evenimentului.
+**Abordarea (D10):** prezentare de impact, cu date reale. Fiecare cifră spusă pe scenă e calculată din datele noastre sau vine dintr-o sursă citabilă.
 
-## Structura (aliniată la jurizare)
+## Structura
 | Timp | Ce spunem sau arătăm | Criteriu vizat |
 |---|---|---|
-| 0:00–0:30 | **Problema:** când un sunet ajunge în trending, e deja târziu. Artiștii pierd fereastra de 3–7 zile în care un trend poate fi „prins”. | Impact |
-| 0:30–1:00 | **Soluția:** un radar care detectează trendurile la început și spune artistului ce să facă. | Originalitate |
-| 1:00–2:30 | **Demo:** dashboard → trend → grafic cu alerta noastră vs. curba reală din Creative Center („l-am fi prins cu N zile înainte”) | Funcționalitate |
-| 2:30–3:20 | **Brief:** alegem o piesă Global Records și AI-ul generează ideea de video și hook-ul pe trendul detectat. | Impact, Aplicabilitate |
-| 3:20–4:00 | **De ce acum, pentru cine:** label-uri, manageri, artiști. Pașii următori: API-uri oficiale, alerte în timp real, legătura cu generarea automată de video (Jackpot). | Aplicabilitate |
+| 0:00–0:40 | **Povestea (hook):** un sunet real din datele noastre. „Pe [data], X clipuri de la creatori mici. O săptămână mai târziu, Y.” Se vede curba care explodează. | Impact |
+| 0:40–1:10 | **Problema:** când un trend apare în trending, e deja târziu. **„Fereastra de aur”** de câteva zile se pierde. Plus 1–2 cifre verificate din piață. | Impact |
+| 1:10–1:30 | **Soluția (o propoziție):** „[Nume] vede trendul înainte să-l vadă algoritmul și îi spune artistului ce să facă.” | Originalitate |
+| 1:30–2:30 | **Demo-ul radarului:** dashboard → trendul din poveste → „l-am fi semnalat cu N zile înainte” (calculat real). | Funcționalitate |
+| 2:30–3:20 | **Momentul wow:** cineva din juriu alege o piesă Global Records și brief-ul e generat **live**: idee, hook, script, momentul potrivit. | Impact, Aplicabilitate |
+| 3:20–4:00 | **Viziunea:** „Azi detectăm. Mâine generăm automat clipul” (legătura cu Jackpot). Mai mulți artiști, alerte în timp real. **Fraza de final:** „Global Records poate fi primul pe fiecare trend, nu al zecelea.” | Aplicabilitate, Prezentare |
 
-## Cifre de pregătit
-- Lead time mediu în backtest: N zile.
-- Câte trenduri au explodat și câte am prins; câte alarme false am dat pe grupul de control.
+## Limbaj: ce spunem vs. ce evităm
+| Spunem | Evităm |
+|---|---|
+| „Fereastra de aur” | „Scor de accelerație” |
+| „Vedem trendul înainte să-l vadă algoritmul” | „Clustering HDBSCAN pe embeddings” |
+| „Cu N zile înainte” (cifră reală) | Cifre rotunjite sau umflate |
+| „Prototip; în producție am folosi…” | „E gata de lansare” |
+
+## Elemente vizuale
+- Temă întunecată de „radar”, cu o animație de scanare pe dashboard.
+- Carduri de trend cu sparkline și o etichetă „🔥 în fereastra de aur”.
+- Graficul-cheie: curba noastră cu momentul alertei vs. curba reală din Creative Center.
+- Brief-ul arată ca un document de lucru gata de trimis artistului.
+
+## De pregătit înainte de eveniment (fără cod)
+- [ ] 1–3 cifre din piață despre TikTok, muzică și hituri, **doar din surse citabile**. Notăm sursa sub fiecare cifră.
+- [ ] Trendul-poveste: alegem din Creative Center sunetul cu cea mai spectaculoasă curbă.
+- [ ] 2–3 piese Global Records pregătite, ca rezervă dacă juriul nu alege una.
+- [ ] Numele produsului și fraza de final.
+
+## Rezervă
+- Un video înregistrat cu demo-ul complet, la 06:00 (vezi `program.md`), în caz că pică wifi-ul sau API-ul.
+- Brief-uri pregătite în cache pentru piesele de rezervă.
 
 ## Întrebări probabile în Q&A
-- **„Datele sunt obținute prin scraping, ce faceți cu ToS?”** Pentru prototip am folosit date publice. În producție am trece pe API-uri oficiale sau parteneriate. Username-urile sunt anonimizate.
-- **„Prin ce e diferit de TikTok Creative Center?”** Creative Center arată ce e deja în trend. Noi detectăm mai devreme și generăm direct acțiunea (brief-ul).
+- **„Datele sunt reale?”** Da: N postări publice de pe TikTok, colectate pe [perioadă]. Username-urile sunt anonimizate.
+- **„Ce e simulat?”** Spunem deschis: de exemplu, că rulăm pe un set istoric, nu live, și că scorul e o versiune simplă.
+- **„Ce faceți cu ToS-ul?”** În producție am folosi API-uri oficiale sau parteneriate.
+- **„Prin ce e diferit de TikTok Creative Center?”** Creative Center arată ce e deja în trend. Noi semnalăm mai devreme și generăm direct acțiunea.
 - **„Merge și live?”** Arhitectura e aceeași, doar colectarea rulează periodic.
-- **„Cum validați scorul?”** Prin backtest, cu grup de control.

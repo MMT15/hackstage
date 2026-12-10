@@ -6,7 +6,7 @@ Cine ia fiecare pistă decidem pe moment. Fiecare pistă are folderul ei, ca să
 - Pista B lucrează în `frontend/`.
 - Fișierele comune (`shared/`, API-ul) se schimbă doar la sync.
 
-Decizii: fără somn, amândoi lucrăm cu Claude Code (vezi `decizii.md`).
+Decizii: fără somn, amândoi lucrăm cu Claude Code, abordare **demo-first** (D10: ~70% prezentare și UI, ~30% nucleu real; vezi `decizii.md` și `pitch.md`).
 
 ## Pregătirea (11 dec, seara)
 - [ ] Laptopurile încărcate, încărcătoare, prelungitor, căști.
@@ -24,7 +24,7 @@ Decizii: fără somn, amândoi lucrăm cu Claude Code (vezi `decizii.md`).
 | **16:00–16:30** | **SYNC 1:** UI-ul conectat la API-ul real | ← | Date reale pe dashboard |
 | 16:30–20:00 | Backtest: simulare zi cu zi, lead time, grupul de control, ajustarea ponderilor | Generatorul de brief (prompt + UI), explicația AI a trendului | Prima cifră de lead time; un brief funcțional |
 | **20:00–21:00** | **SYNC 2:** demo cap-coadă + **decidem ce tăiem** | ← | Un demo complet care merge (chiar dacă e urât) |
-| 21:00–00:00 | Gruparea pe formate cu LLM (opțional), cross-platform | Pagina de backtest (alerta noastră vs. curba Creative Center) | Pagina de backtest |
+| 21:00–00:00 | Pagina de backtest (alerta noastră vs. curba Creative Center). Alegerea trendului-poveste și calculul cifrelor reale | Design „radar” (temă, animație, carduri), primul draft de slide-uri | Pagina de backtest + slide-urile v1 |
 | **00:00–00:30** | **Pauză + sync** | ← | Status |
 | 00:30–03:00 | Stabilizare: bug-uri, cache pentru răspunsurile LLM, date de demo curate | Finisarea UI (design, stări de loading, etichetă „generat cu AI”) | **Feature freeze la 03:00** |
 | 03:00–06:00 | Rularea finală a backtest-ului, cifrele pentru pitch (lead time, alarme false) | Slide-urile pitch-ului, povestea, screenshot-uri | Cifrele + slide-urile |

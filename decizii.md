@@ -5,6 +5,18 @@ Nu redeschidem o decizie decât dacă echipa cere explicit.
 
 ## 2026-12-10
 
+### D10. Abordare „demo-first”: accent pe prezentare și impact, cu date reale
+- ~70% din efort merge pe poveste, slide-uri și un UI foarte lustruit. ~30% merge pe un nucleu mic, dar real.
+- **Nucleul real:**
+  - un dataset cu 3–4 trenduri;
+  - curbele de adopție calculate cu adevărat (postări noi pe zi, creatori distincți);
+  - brief-ul AI generat live.
+- **Nu se construiesc**, ci se prezintă ca „următorii pași”: clustering pe formate, scorul complex, Instagram, cross-platform.
+- **Regulă:** orice cifră din demo este calculată din date reale. Ce e simulat sau hardcodat se spune deschis, dacă e întrebat.
+
+**Motiv:** 75% din notă înseamnă Impact, Originalitate, Aplicabilitate și Prezentare. Credibilitatea la Q&A și la recrutare contează.
+
+
 ### D8. Organizarea muncii: program pe ore, cu două piste paralele
 Pista A se ocupă de date și scor, Pista B de UI, AI și pitch. Cine ia fiecare pistă decidem pe moment. Detaliile sunt în `program.md`.
 **Motiv:** echipa a vrut întâi o structură pe ore, iar rolurile le stabilește la fața locului.

@@ -1,6 +1,6 @@
 # Plan tehnic
 
-Status: **propunere**. Codul se scrie abia de pe 12 dec, de la ora 10:00.
+Status: **propunere**. **IMPORTANT (D10):** construim doar nucleul demo-first: ingest pentru 3–4 trenduri, curbe zi cu zi, scor simplu, brief AI live, UI lustruit. Clustering, scorul complex, Instagram și cross-platform sunt „următorii pași”. Codul se scrie abia de pe 12 dec, de la ora 10:00.
 
 ## Arhitectura
 ```
