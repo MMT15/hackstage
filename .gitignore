@@ -1,0 +1,18 @@
+# Secrete: tokenuri și chei API (NU se urcă niciodată pe GitHub)
+.env
+.env.*
+!.env.example
+
+# Date brute: conțin username-uri reale (date personale, GDPR). Rămân doar local.
+data/raw/
+
+# Python / Node
+__pycache__/
+*.pyc
+.venv/
+venv/
+node_modules/
+.next/
+
+# Sistem
+.DS_Store

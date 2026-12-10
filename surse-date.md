@@ -15,6 +15,27 @@ Prețurile au fost verificate pe 10 dec 2026. Se schimbă des, așa că le rever
 - Gratuit și public. Arată topul sunetelor și hashtag-urilor pe țară, cu curbe pe 7/30/120 zile și eticheta „breakout”.
 - **Cum îl folosim:** alegem sunetele care au explodat și luăm din curbă data vârfului, pentru a calcula lead time-ul.
 
+## Rezultatele testului Apify (10 dec 2026)
+Actori folosiți: `clockworks/tiktok-scraper` (căutare, 30 de clipuri) și `clockworks/tiktok-sound-scraper` (5 sunete × 40 de clipuri). Cost raportat: ~$0.11 din $5 (raportarea poate avea întârziere). Datele brute sunt în `data/raw/`, doar local.
+
+**Ce merge:**
+- `createTimeISO`, `playCount`, `musicMeta.musicId` și `authorMeta.fans` (followerii) sunt prezente la **100%** dintre clipuri.
+- Căutarea după numele piesei găsește ID-ul sunetului oficial.
+
+**Problema principală:** scraper-ul returnează clipurile **cele mai populare**, nu în ordine cronologică. 40 de clipuri dintr-un total de 1–4 milioane, aproape toate din luna de vârf.
+- Așa nu putem reface curba de adopție zi cu zi. Clipurile timpurii ale creatorilor mici lipsesc.
+
+**Descoperire importantă pentru produs: semnalul timpuriu stă pe alte sunete decât cel oficial.** ID-ul unui sunet TikTok conține data creării (`id >> 32` = secunde Unix).
+| Trend | Sunetul timpuriu | Sunetul oficial „mare” |
+|---|---|---|
+| Pretty Little Baby | sunet din 2022 (`7146370280443627521`), clipuri virale din 20 apr 2025 | creat pe 14 mai 2025 (`7504108759648995345`) |
+| Dame Un Grrr | „sunet original” Fantomel, 21 mai 2025 (`7506848319139678998`), 3 mil. de clipuri | creat pe 10 iun 2025 (`7514238209585448977`) |
+| Anxiety | sunet creat pe 22 feb 2025 (`7474209817062574850`), înainte de lansarea pe streaming din 4 mar | — |
+
+→ **Radarul trebuie să grupeze sunetele după titlu sau artist** (inclusiv „original sound”), nu doar după ID. E un argument puternic în pitch: *„când apare sunetul oficial, trendul e deja la jumătatea drumului”*.
+
+**Următorul test:** mai multe clipuri pe sunet (sute) și/sau un actor mai ieftin, să vedem dacă putem obține clipurile timpurii.
+
 ## Plan B (gratuit)
 - **Hugging Face `epiper/TikTok-10M`**: 10 milioane de postări TikTok din primăvara 2025, cu `create_time`, `play_count` și câmpuri despre muzică. **Candidat bun pentru backtest**, fără scraping. Detalii în `stack-tehnic.md`.
 - **TikTokApi** (Python, neoficial) și **yt-dlp**: metadate TikTok. Se blochează des.
