@@ -81,7 +81,13 @@ Data creării sunetului e decodată din ID. „Clipuri” = numărul de clipuri 
 - **Pentru pitch (cifre reale, din datele noastre):** *„Pe 22 aprilie, un creator cu 3.582 de followeri a făcut 8,9 milioane de views pe un sunet vechi de 3 ani. Sunetul oficial a apărut abia pe 14 mai.”*
 - ⚠️ Eșantionul cuprinde cele mai populare ~100 de clipuri, nu toate. Îl prezentăm ca „primele semnale vizibile”, nu ca o curbă completă.
 
-**Următorul pas:** curba oficială de popularitate din TikTok Creative Center (gratuit), ca să obținem forma trendului și data vârfului. Nu mai cheltuim credit Apify pe testul de ordine, pentru că răspunsul e clar.
+### Curba trendului (forma și vârful)
+- **TikTok Creative Center NU merge pentru trenduri din 2025.** Arată doar ultimele 7/30/120 de zile. E bun doar pentru trenduri actuale (de exemplu un slide „ce vede radarul azi”).
+- **Wikipedia pageviews: gratuit, oficial, istoric, zilnic.** Sursă: Wikimedia REST API. Curbele sunt salvate în `data/curbe/`.
+  - Articolul „Connie Francis”, vizualizări pe săptămână: ~7–8k în martie → 15k (săpt. 14 apr) → 17k (21 apr) → 23k (28 apr) → 36k → 55k → **vârf ~70k în săpt. 19 mai** (~9× față de martie).
+  - Articolul piesei „Pretty Little Baby” **a fost creat abia pe 17 mai 2025**, după ce trendul explodase. Încă un detaliu bun pentru pitch.
+- **Lead time (calculat):** primul semnal clar, cu un creator mic și milioane de views (22 apr), apare cu **27 de zile** înaintea săptămânii de vârf a atenției publice (19 mai).
+- **Complementar (manual, 2 minute):** Google Trends → „Pretty Little Baby”, 1 mar – 15 iul 2025, la nivel mondial → export CSV în `data/curbe/`. A doua curbă independentă.
 
 ## Plan B (gratuit)
 - **Hugging Face `epiper/TikTok-10M`**: 10 milioane de postări TikTok din primăvara 2025, cu `create_time`, `play_count` și câmpuri despre muzică. **Candidat bun pentru backtest**, fără scraping. Detalii în `stack-tehnic.md`.

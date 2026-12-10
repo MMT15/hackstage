@@ -2,6 +2,11 @@
 
 **Abordarea (D10):** prezentare de impact, cu date reale. Fiecare cifră spusă pe scenă e calculată din datele noastre sau vine dintr-o sursă citabilă.
 
+## Trendul-poveste: datele reale pe care le avem (vezi `surse-date.md`)
+- 22 apr 2025: un creator cu 3.582 de followeri → 8,9 mil. views pe un sunet vechi din 2022.
+- 14 mai: apare sunetul oficial. 17 mai: apare articolul Wikipedia al piesei.
+- Atenția publică (Wikipedia „Connie Francis”) atinge vârful în săptămâna din 19 mai: **27 de zile după primul semnal**.
+
 ## Structura
 | Timp | Ce spunem sau arătăm | Criteriu vizat |
 |---|---|---|
