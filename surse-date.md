@@ -87,7 +87,12 @@ Data creării sunetului e decodată din ID. „Clipuri” = numărul de clipuri 
   - Articolul „Connie Francis”, vizualizări pe săptămână: ~7–8k în martie → 15k (săpt. 14 apr) → 17k (21 apr) → 23k (28 apr) → 36k → 55k → **vârf ~70k în săpt. 19 mai** (~9× față de martie).
   - Articolul piesei „Pretty Little Baby” **a fost creat abia pe 17 mai 2025**, după ce trendul explodase. Încă un detaliu bun pentru pitch.
 - **Lead time (calculat):** primul semnal clar, cu un creator mic și milioane de views (22 apr), apare cu **27 de zile** înaintea săptămânii de vârf a atenției publice (19 mai).
-- **Complementar (manual, 2 minute):** Google Trends → „Pretty Little Baby”, 1 mar – 15 iul 2025, la nivel mondial → export CSV în `data/curbe/`. A doua curbă independentă.
+- **Google Trends** (căutarea „Pretty Little Baby”, la nivel mondial, pe săptămâni; `data/curbe/google_trends_pretty_little_baby.csv`). Confirmă curba de pe Wikipedia:
+  - 0 până în săpt. 13 apr 2025;
+  - **1** în săpt. 20 apr (exact săptămâna primului semnal TikTok, 22 apr);
+  - 5 (27 apr) → 28 (4 mai) → 72 (11 mai) → **100 = vârful în săpt. 18 mai** → 99 → 90.
+  - A doua creștere în săpt. 13 iul (66) e legată de moartea cântăreței.
+- **Două surse independente (Wikipedia și Google) dau același vârf: săptămâna 18–19 mai 2025.**
 
 ## Plan B (gratuit)
 - **Hugging Face `epiper/TikTok-10M`**: 10 milioane de postări TikTok din primăvara 2025, cu `create_time`, `play_count` și câmpuri despre muzică. **Candidat bun pentru backtest**, fără scraping. Detalii în `stack-tehnic.md`.
