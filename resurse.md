@@ -35,6 +35,18 @@ Cercetare făcută pe 10 dec 2026. Linkurile au fost găsite prin căutare web; 
 - ~13 milioane de identități active pe social media în ian 2025, după [DataReportal Digital 2025: Romania](https://datareportal.com/reports/digital-2025-romania).
 - **Cum o folosim:** *„9 milioane de români pe TikTok. Aici se decide următorul hit al Global Records.”*
 
+## A2. Candidații pentru trendul-poveste (NEDECIS, vezi `intrebari-deschise.md`)
+| | „Pretty Little Baby”, Connie Francis (recomandat) | „Anxiety”, Doechii | „Dame Un Grrr”, Fantomel & Kate Linn |
+|---|---|---|---|
+| Povestea | Piesă din 1962, fără campanie de label, crescută doar din creatori | Piesă nelansată din 2019; label-ul a scos-o pe streaming (4 mar 2025) **după** ce a explodat pe TikTok | Hit românesc: în 2 săptămâni de la lansare (20 iun 2025), #1 global pe TikTok |
+| Cifre | ~17k streamuri pe săptămână în SUA la 10 apr 2025; **+20.000%** streamuri săptămânale de la începutul lui aprilie; în mai #1 în topul muzical TikTok, cu 1,3 mil. de postări; Piesa anului 2025 pe TikTok, 28,4 mil. de utilizări | Trendul muzical al anului 2025 pe TikTok; ~10 mil. de clipuri (cifrele diferă între surse) | 40 mld. de views pe TikTok (declarat de co-fondatorul Creator Records) |
+| Surse | [TikTok Newsroom](https://newsroom.tiktok.com/connie-francis-joins-tiktok?lang=en), [NBC News](https://www.nbcnews.com/pop-culture/music/pretty-little-baby-tiktok-connie-francis-rcna210802), [Digital Music News](https://www.digitalmusicnews.com/2025/05/19/connie-francis-viral-song-tiktok/), [uDiscover](https://www.udiscovermusic.com/news/connie-francis-pretty-little-baby-is-tiktoks-2025-track-of-the-year/) | [Billboard](https://www.billboard.com/music/chart-beat/doechii-anxiety-hot-100-1235925107), [The Tab](https://thetab.com/2025/02/27/okay-heres-why-you-cant-escape-docechiis-viral-unreleased-song-anxiety-on-tiktok-rn), [Revolt](https://www.revolt.tv/article/doechii-anxiety-makes-it-way-to-streaming-after-tiktok-trend) | [Revista Biz](https://www.revistabiz.ro/dame-un-grrr-fenomenul-viral-made-in-romania/) |
+| Risc | Cântăreața a murit în iul 2025; subiectul se tratează cu delicatețe | Poveste complicată (sample, două versiuni) | Nu e Global Records (e Universal/Creator Records), iar juriul e Global Records |
+
+**Indiferent de alegere:** curba din demo trebuie calculată din date reale (Apify, scraper-ul de sunet TikTok, pe sunetul ales). Mai întâi verificăm cât de departe în trecut ajung postările returnate.
+
+Context Global Records: ~65 mil. € venituri în 2025; peste 60 mil. de clipuri create pe TikTok și Reels pe muzica artiștilor lor ([MBW](https://www.musicbusinessworldwide.com/with-40bn-streams-75m-revenues-last-year-and-double-digit-growth-forecast-for-2026-romanias-global-records-is-redefining-indie-success-in-central-and-eastern-europe)). Mai mult de jumătate din piesele cele mai difuzate la radio în 2025 sunt ale lor ([G4Media](https://www.g4media.ro/peste-jumatate-dintre-cele-mai-difuzate-piese-de-la-radio-in-2025-apartin-global-records.html)).
+
 ## B. Cât durează un trend (context; NU punem cifre exacte pe slide)
 - Nu există o cifră solidă. Estimările merg de la câteva zile la câteva săptămâni și vin mai ales din bloguri de marketing.
 - [SocialPilot](https://www.socialpilot.co/blog/tiktok-trends): majoritatea trendurilor ating vârful în 7–10 zile. Trendurile de format durează mai mult decât cele de sunet.

@@ -26,7 +26,13 @@ Cercetare făcută pe 10 dec 2026. Este o propunere; decizia finală e în `deci
 ### 1a. Hugging Face, `epiper/TikTok-10M`: candidat bun pentru backtest
 - 10 milioane de postări TikTok, cu `create_time`, `play_count` și câmpuri despre muzică. Reflectă conținutul în trend din **primăvara 2025**.
 - Link: https://huggingface.co/datasets/epiper/TikTok-10M
-- **De ce contează:** e gratuit și nu ține de ToS-ul TikTok, pentru că datele sunt deja publicate. Poate înlocui Apify pentru backtest: alegem sunetele care au explodat în primăvara 2025 și reconstruim curbele.
+- ⚠️ **Verificat pe 10 dec:**
+  - Licența e marcată „other”, nu e clară.
+  - **Nu există coloană cu followerii autorului.**
+  - Postările din eșantionul vizibil sunt din dec 2022 – ian 2025 (colectate în mar–iun 2025). Pare un eșantion amestecat, deci **probabil nu acoperă bine un trend din 2025**.
+  - Coloane utile: `music_id`, `music_title`, `music_author_name`, `create_time`, `play_count`, `digg_count`, `user_id`.
+  - **Concluzie:** e util cel mult pentru context. Pentru trendul-poveste avem nevoie de Apify.
+- **De ce contează (inițial):** e gratuit și nu ține de ToS-ul TikTok, pentru că datele sunt deja publicate. Poate înlocui Apify pentru backtest: alegem sunetele care au explodat în primăvara 2025 și reconstruim curbele.
 - **De verificat (fără cod, din Dataset Viewer-ul de pe Hugging Face):**
   - licența;
   - dacă există `music_id`;

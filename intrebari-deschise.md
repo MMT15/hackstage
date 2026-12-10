@@ -8,9 +8,10 @@ Când o întrebare se rezolvă, o mutăm în `decizii.md` și o ștergem de aici
 - [ ] Putem folosi numele și piesele artiștilor Global Records în demo și în brief-uri?
 
 ## De decis în echipă
+- [ ] **Trendul-poveste pentru pitch:** „Pretty Little Baby” (recomandat), „Anxiety” sau „Dame Un Grrr”? Folosim „Dame Un Grrr” ca unghi local? (Comparația e în `resurse.md`, secțiunea A2.)
 - [ ] **Stack-ul final:** FastAPI + Next.js? Sau ceva mai rapid, gen Streamlit, pentru UI? (Propunerea e în `plan-tehnic.md`.)
 - [ ] **Ce LLM folosim** pentru extragere, explicații și brief-uri, și pe ce abonamente sau API key-uri.
-- [ ] **Backtest pe dataset-ul de pe Hugging Face (`epiper/TikTok-10M`) sau pe Apify?** Depinde de licență și de câmpuri (vezi `stack-tehnic.md`).
+- [ ] **Backtest pe Hugging Face sau pe Apify?** Probabil Apify: dataset-ul de pe Hugging Face nu are followerii autorilor și pare să acopere doar până în ian 2025 (vezi `stack-tehnic.md`).
 - [ ] **Ce actor Apify** folosim exact, după testul gratuit. Funcționează la fel de bine și pentru Instagram Reels?
 - [ ] **Ce trenduri intră în backtest:** cele ~5 care au explodat și cele ~15 de control. Ce perioadă și ce țară (RO sau global)?
 - [ ] **Cine ia fiecare pistă** (A sau B din `program.md`) și **cine prezintă demo-ul**.
