@@ -16,6 +16,7 @@ Prețurile au fost verificate pe 10 dec 2026. Se schimbă des, așa că le rever
 - **Cum îl folosim:** alegem sunetele care au explodat și luăm din curbă data vârfului, pentru a calcula lead time-ul.
 
 ## Plan B (gratuit)
+- **Hugging Face `epiper/TikTok-10M`**: 10 milioane de postări TikTok din primăvara 2025, cu `create_time`, `play_count` și câmpuri despre muzică. **Candidat bun pentru backtest**, fără scraping. Detalii în `stack-tehnic.md`.
 - **TikTokApi** (Python, neoficial) și **yt-dlp**: metadate TikTok. Se blochează des.
 - **instaloader:** Instagram. Cere un cont logat, deci există risc de ban. Folosim un cont secundar.
 - **Dataset-uri Kaggle** cu video-uri TikTok: legale, dar pot fi vechi.
