@@ -13,6 +13,7 @@ Echipa: 2 oameni, ambii full-stack. Comunicăm în **română**.
 - `surse-date.md`: de unde luăm datele, cât costă și ce riscuri au.
 - `todo.md`: ce trebuie făcut înainte și în timpul evenimentului.
 - `pitch.md`: structura demo-ului de 4 minute.
+- `resurse.md`: cifre din piață cu surse, competiția și resurse tehnice. **Pe slide-uri folosim doar cifre de aici, cu sursa scrisă.**
 
 ## Reguli importante
 1. **Nu scrie cod de proiect înainte de 12 dec 2026, ora 10:00.** Regulamentul (Art. 5.2) cere ca tot codul să fie scris în timpul evenimentului. Până atunci facem doar idei, cercetare, plan și documente.

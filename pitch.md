@@ -27,7 +27,7 @@
 - Brief-ul arată ca un document de lucru gata de trimis artistului.
 
 ## De pregătit înainte de eveniment (fără cod)
-- [ ] 1–3 cifre din piață despre TikTok, muzică și hituri, **doar din surse citabile**. Notăm sursa sub fiecare cifră.
+- [x] Cifrele din piață sunt găsite, în `resurse.md`. Candidații principali: 94% din intrările în Billboard Global 200 au devenit virale întâi pe TikTok; 8 din 10 piese de pe locul 1 au trecut întâi prin TikTok; ~9 mil. de utilizatori TikTok în România. **Mai trebuie verificate în sursa primară.**
 - [ ] Trendul-poveste: alegem din Creative Center sunetul cu cea mai spectaculoasă curbă.
 - [ ] 2–3 piese Global Records pregătite, ca rezervă dacă juriul nu alege una.
 - [ ] Numele produsului și fraza de final.
