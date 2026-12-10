@@ -1,0 +1,39 @@
+# Decizii luate
+
+Format: **Decizie**, apoi motivul. Cele mai noi sunt sus.
+Nu redeschidem o decizie decât dacă echipa cere explicit.
+
+## 2026-12-10
+
+### D1. Ideea: radar de trenduri timpurii pentru artiști și case de discuri
+Tool-ul detectează trendurile aflate la început (sunete și formate video) pe TikTok și Instagram. Le transformă în acțiuni pentru artiști.
+**Motiv:** un radar generic de trenduri e prea larg. Organizatorul este o casă de discuri (Global Records), așa că valoarea e directă pentru ei.
+
+### D2. Utilizatorul țintă: artiștii, label-ul și echipele de marketing muzical
+**Challenge:** Content & Production / Tools for Artists, cu legătură spre „Jackpot”.
+**Motiv:** se potrivește cu organizatorul și cu criteriile Impact și Aplicabilitate.
+
+### D3. Ce oferă tool-ul: trend + brief de conținut + dashboard
+- Dashboard cu lista trendurilor în creștere, scor și grafic.
+- Pagina unui trend, cu explicația generată de AI.
+- Brief de conținut pentru o anumită piesă: idee de video, hook, script, hashtag-uri.
+
+**Motiv:** brief-ul transformă detecția în acțiune, deci crește Impactul. Generarea automată a video-ului a fost respinsă: prea riscant pentru 24h.
+
+### D4. Focus: sunete și formate video
+Nu urmărim orice hashtag sau temă.
+**Motiv:** sunt cele mai relevante pentru muzică. Sunetele au ID unic, deci sunt ușor de grupat.
+
+### D5. Demo: doar backtest
+Arătăm că scorul ar fi prins trenduri reale, care au explodat în trecut, cu N zile înainte de vârf. Le comparăm cu trenduri care nu au prins (grup de control).
+**Motiv:** e controlabil și convingător. Un demo live riscă să nu arate semnal în 24h.
+
+### D6. Datele: varianta gratuită (cost $0)
+- **Postările:** Apify cu un actor ieftin (~$0.2–0.25 la 1000 de postări), pe creditul gratuit de $5 pe lună al fiecărui cont. Aduce date TikTok și Instagram Reels.
+- **Ground truth:** TikTok Creative Center (gratuit), cu sunetele „breakout” și curbele lor de popularitate.
+- **Plan B:** TikTokApi, instaloader, yt-dlp sau un dataset Kaggle.
+
+**Motiv:** echipa vrea date reale de pe TikTok și Instagram, fără costuri. Actorul principal TikTok Scraper (~$3–3.7 la 1000) a fost considerat prea scump.
+
+### D7. Ce intră în scorul „early”
+Accelerație, nu volum: creșterea postărilor și a views, numărul de creatori mici distincți, engagement raportat la followeri, apariția pe mai multe platforme și o penalizare pentru volum deja mare. Detalii în `plan-tehnic.md`.
