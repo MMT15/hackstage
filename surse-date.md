@@ -94,6 +94,30 @@ Data creării sunetului e decodată din ID. „Clipuri” = numărul de clipuri 
   - A doua creștere în săpt. 13 iul (66) e legată de moartea cântăreței.
 - **Două surse independente (Wikipedia și Google) dau același vârf: săptămâna 18–19 mai 2025.**
 
+### Corelația: clipurile virale TikTok (Apify) vs. atenția publică (Google, Wikipedia)
+Date: 168 de clipuri unice (sunetul din 2022 + sunetul oficial), numărate pe săptămâna publicării.
+| Săpt. din | Clipuri virale | din care creatori mici | Views ale acestor clipuri | Google | Wikipedia |
+|---|---|---|---|---|---|
+| 13 apr | 1 | 0 | 7M | 0 | 14.797 |
+| **20 apr** | **12** | 4 | 152M | **1** | 10.309 |
+| 27 apr | 22 | 6 | 482M | 5 | 28.676 |
+| **4 mai** | **37 (vârf TikTok)** | 16 | **1.289M** | 28 | 31.453 |
+| 11 mai | 27 | 8 | 687M | 72 | 53.684 |
+| **18 mai** | 12 | 4 | 272M | **100 (vârf Google)** | **68.681 (vârf Wiki)** |
+| 25 mai | 8 | 3 | 165M | 99 | 67.629 |
+
+**Corelația Pearson** dintre clipurile din săptămâna *t* și atenția din săptămâna *t+k*:
+| Decalaj | Google | Wikipedia |
+|---|---|---|
+| 0 săpt. | 0,13 | 0,22 |
+| 1 săpt. | 0,51 | 0,55 |
+| 2 săpt. | 0,80 | 0,79 |
+| **3 săpt.** | **0,88** | **0,85** |
+
+**Concluzie:** activitatea virală de pe TikTok **precede** atenția publică cu ~2–3 săptămâni. În aceeași săptămână corelația e aproape zero; cu 3 săptămâni decalaj devine foarte puternică.
+- ⚠️ Limite: un singur trend, 17 săptămâni, eșantion format din cele mai populare clipuri (nu toate). E o **ilustrare**, nu o dovadă statistică.
+- În pitch spunem: „pe acest caz”, nu „mereu”.
+
 ## Plan B (gratuit)
 - **Hugging Face `epiper/TikTok-10M`**: 10 milioane de postări TikTok din primăvara 2025, cu `create_time`, `play_count` și câmpuri despre muzică. **Candidat bun pentru backtest**, fără scraping. Detalii în `stack-tehnic.md`.
 - **TikTokApi** (Python, neoficial) și **yt-dlp**: metadate TikTok. Se blochează des.
