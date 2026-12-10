@@ -66,7 +66,22 @@ Data creării sunetului e decodată din ID. „Clipuri” = numărul de clipuri 
 - **Căutarea TikTok nu găsește tot.** „Sunetul original” al lui Fantomel, cu 3 mil. de clipuri, nu a apărut la căutarea „dame un grrr”. Radarul trebuie să combine căutarea cu sunetele găsite în clipuri.
 - Label-ul lui Connie Francis a reeditat versiunile în alte limbi abia după viral (mai 2025). E exemplul perfect de „reacție, nu anticipare”.
 
-**Următorul test:** mai multe clipuri pe sunet (sute) și/sau un actor mai ieftin, să vedem dacă putem obține clipurile timpurii.
+### Testul mare: „Pretty Little Baby”, sunetul din 2022 (`xmolodtsov/tiktok-sound-scraper`)
+- **Limite reale:**
+  - Prețul e $0.003 per clip pe planul Free (nu $0.00025, cum indica cercetarea inițială).
+  - **Pe Free, dezvoltatorul limitează la 100 de rezultate per run și 20 de rulări pe lună.** Am cerut 500 și am primit 100.
+  - Cost: ~$0.30. Total consumat: $1.41 din $5.
+- TikTok servește în total maximum ~2.600–3.550 de clipuri pe sunet, ordonate după popularitate. Istoria completă nu se poate descărca.
+- **Ce am obținut (100 de clipuri, toate cu data și followerii autorului):**
+  - interval 23 mar → 21 aug 2025;
+  - 19 clipuri în aprilie, 77 în mai.
+  - Primul clip viral: **23 mar 2025** (5,3 mil. views), apoi alt clip al aceluiași creator pe 15 apr (~210k followeri). Pare „pacientul zero”.
+  - **22 apr 2025: un creator cu 3.582 de followeri face 8,9 mil. de views.** Pe 26 apr, unul cu 2.076 de followeri face 5,6 mil. Creatori foarte mici cu milioane de views sunt exact semnalul timpuriu pe care îl căutăm.
+  - Între 1 și 15 mai, 27 din 64 de clipuri virale sunt de la creatori cu <50k followeri (până la 30 apr: 4 din 20). Trendul se răspândește spre creatorii mici.
+- **Pentru pitch (cifre reale, din datele noastre):** *„Pe 22 aprilie, un creator cu 3.582 de followeri a făcut 8,9 milioane de views pe un sunet vechi de 3 ani. Sunetul oficial a apărut abia pe 14 mai.”*
+- ⚠️ Eșantionul cuprinde cele mai populare ~100 de clipuri, nu toate. Îl prezentăm ca „primele semnale vizibile”, nu ca o curbă completă.
+
+**Următorul pas:** curba oficială de popularitate din TikTok Creative Center (gratuit), ca să obținem forma trendului și data vârfului. Nu mai cheltuim credit Apify pe testul de ordine, pentru că răspunsul e clar.
 
 ## Plan B (gratuit)
 - **Hugging Face `epiper/TikTok-10M`**: 10 milioane de postări TikTok din primăvara 2025, cu `create_time`, `play_count` și câmpuri despre muzică. **Candidat bun pentru backtest**, fără scraping. Detalii în `stack-tehnic.md`.
