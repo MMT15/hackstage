@@ -67,12 +67,5 @@ early(t,d) = w1 * acceleratie_postari      (creșterea din ultimele 3 zile faț�
 - Frontend: Next.js + Recharts. Alternativa rapidă: Streamlit.
 - DB: SQLite (simplu, un singur fișier).
 
-## Împărțirea muncii pe 24h (2 oameni)
-| Interval | Persoana 1 (date + ML) | Persoana 2 (produs + UI) |
-|---|---|---|
-| 10:00–12:00 | Ingest Apify, schemă, SQLite | Scheletul aplicației, layout-ul dashboard-ului |
-| 12:00–16:00 | Serii de timp, scorul early v1 | Dashboard și pagina trendului, cu date mock |
-| 16:00–20:00 | Extragere LLM + grupare pe formate | Generatorul de brief (prompturi + UI) |
-| 20:00–02:00 | Backtest, reglarea ponderilor | Integrarea API reale, grafice |
-| 02:00–06:00 | Rezerve și bug-uri | Pagina de backtest, finisare UI |
-| 06:00–10:00 | Datele de demo, declarația de tool-uri/AI | Pitch, repetiții, predare |
+## Împărțirea muncii pe 24h
+Vezi `program.md` pentru programul pe ore, cu Pista A (date) și Pista B (produs).

@@ -12,6 +12,7 @@ Când o întrebare se rezolvă, o mutăm în `decizii.md` și o ștergem de aici
 - [ ] **Ce LLM folosim** pentru extragere, explicații și brief-uri, și pe ce abonamente sau API key-uri.
 - [ ] **Ce actor Apify** folosim exact, după testul gratuit. Funcționează la fel de bine și pentru Instagram Reels?
 - [ ] **Ce trenduri intră în backtest:** cele ~5 care au explodat și cele ~15 de control. Ce perioadă și ce țară (RO sau global)?
+- [ ] **Cine ia fiecare pistă** (A sau B din `program.md`) și **cine prezintă demo-ul**.
 - [ ] **Numele produsului.** „Trend Radar” e provizoriu.
 - [ ] Cum arătăm „formatele” (nu doar sunetele)? Analizăm cadre din video cu un LLM multimodal sau doar descrierea și hashtag-urile?
 - [ ] Ce răspundem la întrebarea despre ToS în Q&A? Varianta de lucru: „în producție am folosi API-uri oficiale sau parteneriate”.

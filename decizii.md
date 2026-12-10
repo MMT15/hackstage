@@ -5,6 +5,14 @@ Nu redeschidem o decizie decât dacă echipa cere explicit.
 
 ## 2026-12-10
 
+### D8. Organizarea muncii: program pe ore, cu două piste paralele
+Pista A se ocupă de date și scor, Pista B de UI, AI și pitch. Cine ia fiecare pistă decidem pe moment. Detaliile sunt în `program.md`.
+**Motiv:** echipa a vrut întâi o structură pe ore, iar rolurile le stabilește la fața locului.
+
+### D9. Fără somn; amândoi folosim Claude Code
+Feature freeze la 03:00, un video de rezervă la 06:00 și predarea la 09:30.
+**Motiv:** decizia echipei. Freeze-ul și video-ul compensează riscul de oboseală.
+
 ### D1. Ideea: radar de trenduri timpurii pentru artiști și case de discuri
 Tool-ul detectează trendurile aflate la început (sunete și formate video) pe TikTok și Instagram. Le transformă în acțiuni pentru artiști.
 **Motiv:** un radar generic de trenduri e prea larg. Organizatorul este o casă de discuri (Global Records), așa că valoarea e directă pentru ei.

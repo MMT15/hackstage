@@ -8,7 +8,8 @@ Echipa: 2 oameni, ambii full-stack. Comunicăm în **română**.
 - `context.md`: hackathonul, regulamentul, jurizarea și constrângerile.
 - `decizii.md`: ce am decis deja. **Nu redeschide aceste decizii** decât dacă utilizatorul cere.
 - `intrebari-deschise.md`: ce nu s-a decis încă.
-- `plan-tehnic.md`: arhitectura, pipeline-ul, scorul și împărțirea muncii pe 24h.
+- `plan-tehnic.md`: arhitectura, pipeline-ul și scorul.
+- `program.md`: programul pe ore, cu Pista A (date) și Pista B (produs), regulile de lucru în echipă și ce tăiem dacă rămânem în urmă.
 - `surse-date.md`: de unde luăm datele, cât costă și ce riscuri au.
 - `todo.md`: ce trebuie făcut înainte și în timpul evenimentului.
 - `pitch.md`: structura demo-ului de 4 minute.
