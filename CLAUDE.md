@@ -16,6 +16,8 @@ Echipa: 2 oameni, ambii full-stack. Comunicăm în **română**.
 - `pitch.md`: structura demo-ului de 4 minute.
 - `resurse.md`: cifre din piață cu surse, competiția și resurse tehnice. **Pe slide-uri folosim doar cifre de aici, cu sursa scrisă.**
 
+- `agenti-si-skilluri.md`: agenții specialiști (`.claude/agents/`) și skill-urile (`.claude/skills/`). Folosește agentul potrivit pentru fiecare sarcină.
+
 ## Reguli importante
 1. **Nu scrie cod de proiect înainte de 12 dec 2026, ora 10:00.** Regulamentul (Art. 5.2) cere ca tot codul să fie scris în timpul evenimentului. Până atunci facem doar idei, cercetare, plan și documente.
 2. Folosirea AI este **obligatorie**. Ținem evidența bibliotecilor, a dataset-urilor și a tool-urilor AI folosite, pentru declarația cerută de regulament (vezi `todo.md`).
