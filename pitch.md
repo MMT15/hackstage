@@ -1,5 +1,7 @@
 # Pitch și demo (max 4 min + 3 min Q&A)
 
+> **Scriptul la zi e în `pitch/script-demo.md`; cifrele verificate în `pitch/cifre-slide.md`.** Ce e mai jos e planul inițial: unde diferă, au prioritate cele două fișiere.
+
 **Abordarea (D10):** prezentare de impact, cu date reale. Fiecare cifră spusă pe scenă e calculată din datele noastre sau vine dintr-o sursă citabilă.
 
 ## Trendul-poveste: datele reale pe care le avem (vezi `surse-date.md`)
@@ -29,11 +31,11 @@
 ## Elemente vizuale
 - Temă întunecată de „radar”, cu o animație de scanare pe dashboard.
 - Carduri de trend cu sparkline și o etichetă „🔥 în fereastra de aur”.
-- Graficul-cheie: curba noastră cu momentul alertei vs. curba reală din Creative Center.
+- Graficul-cheie: `pitch/grafice/pretty_little_baby_curba.svg` (TikTok vs. Google vs. Wikipedia, cu alerta și cele 26 de zile).
 - Brief-ul arată ca un document de lucru gata de trimis artistului.
 
 ## De pregătit înainte de eveniment (fără cod)
-- [x] Cifrele din piață sunt găsite, în `resurse.md`. Candidații principali: 94% din intrările în Billboard Global 200 au devenit virale întâi pe TikTok; 8 din 10 piese de pe locul 1 au trecut întâi prin TikTok; ~9 mil. de utilizatori TikTok în România. **Mai trebuie verificate în sursa primară.**
+- [x] Cifrele din piață sunt găsite, în `resurse.md`. Verificate pe 12 dec (vezi `pitch/cifre-slide.md`): 94%, „de 4 ori mai mult în top”, 9,1 mil. de români pe TikTok, 40 mld. de streamuri Global Records. „8 din 10” și „8 vs. 2 săptămâni” NU sunt verificate: nu le folosim.
 - [ ] Trendul-poveste: alegem din Creative Center sunetul cu cea mai spectaculoasă curbă.
 - [ ] 2–3 piese Global Records pregătite, ca rezervă dacă juriul nu alege una.
 - [ ] Numele produsului și fraza de final.
