@@ -6,7 +6,7 @@ Cercetare făcută pe 10 dec 2026. Linkurile au fost găsite prin căutare web; 
 
 ### 1. „94% din piesele intrate în Billboard Global 200 în 2025 au devenit virale întâi pe TikTok”
 - În 2024 procentul era 84%.
-- Piesele cu un moment viral pe TikTok au stat în medie **8 săptămâni** în top, față de **2 săptămâni** pentru celelalte.
+- Piesele cu un moment viral pe TikTok au stat în medie **8 săptămâni** în top, față de **2 săptămâni** pentru celelalte. ⚠️ *(12 dec: Music Week spune doar „de 4 ori mai mult”; „8 vs. 2” nu apare acolo, iar „484 de piese” nici atât. Folosim „de 4 ori”.)*
 - Studiul a analizat 484 de piese intrate în top între 11 martie și 4 decembrie 2025.
 - **Sursa:** TikTok × Luminate, Music Impact Report 2026 (publicat pe 18 nov 2026), via [Music Business Worldwide](https://www.musicbusinessworldwide.com/tiktok-says-94-of-songs-that-entered-the-billboard-global-200-in-2025-went-viral-on-its-platform-first/), [Music Week](https://www.musicweek.com/digital/read/almost-all-2025-global-200-entries-went-viral-on-tiktok-first-says-report/095511).
 - ⚠️ Raportul e comandat de TikTok. Pe slide scriem „conform TikTok × Luminate”.

@@ -1,7 +1,7 @@
 # Cifrele pentru slide-uri (draft 20:00)
 
 Toate cifrele de mai jos vin din `data/processed/trends.json` (pipeline-ul nostru) sau din `resurse.md` (surse externe).
-**Pe slide punem doar cifre din acest fișier, cu sursa scrisă mic dedesubt.**
+**Pe slide punem doar cifre din acest fișier, cu sursa scrisă mic dedesubt.** Cifrele externe marcate ✅ au fost verificate în sursă pe 12 dec, ~13:45.
 Graficele se regenerează cu `.venv/bin/python scripts/grafice_slide.py` dacă se schimbă datele.
 
 ## Graficele gata de pus pe slide (1600×900, temă întunecată)
@@ -21,15 +21,15 @@ SVG-ul se poate pune direct în Google Slides / Keynote / PowerPoint (sau export
 | **14 mai** | „Sunetul oficial a apărut abia pe 14 mai.” | idem |
 | **1/100** | „În săptămâna alertei, căutările pe Google erau la 1 din 100.” | Google Trends (mondial) |
 | **26 de zile** | „Radarul nostru ar fi dat alerta cu 26 de zile înainte de vârf.” | Backtest Trend Radar (alertă 22 apr → vârf săpt. 18 mai, Google + Wikipedia) |
-| **28,4 mil.** | Piesa anului 2025 pe TikTok, 28,4 mil. de utilizări | TikTok Newsroom / uDiscover (`resurse.md` A2) |
+| **28,4 mil.** | „Track of the Year 2025” pe TikTok: folosită de peste 28,4 mil. de ori, 68,6 mld. de views | ✅ verificat în [TikTok Newsroom](https://newsroom.tiktok.com/tiktok-reveals-the-top-artists-and-songs-of-2025?lang=en) (9 dec 2025). Spunem „utilizări”, nu „clipuri create”. |
 
 ## 2. Problema (de ce contează)
 | Cifră | Text pentru slide | Sursa |
 |---|---|---|
-| **94%** | „94% din piesele intrate în Billboard Global 200 în 2025 au devenit virale întâi pe TikTok.” | TikTok × Luminate, Music Impact Report 2026 (via MBW). ⚠️ Raport comandat de TikTok: scriem „conform TikTok × Luminate”. |
-| **8 vs. 2 săptămâni** | Piesele cu moment viral pe TikTok au stat 8 săptămâni în top, celelalte 2. | idem |
-| **~9 mil.** | „9 milioane de români pe TikTok.” | DataReportal / Business Forum (`resurse.md` A.6) |
-| **60 mil.+** | Clipuri create pe TikTok și Reels pe muzica Global Records | Music Business Worldwide (`resurse.md`) |
+| **94%** | „94% din piesele intrate în Billboard Global 200 în 2025 au devenit virale întâi pe TikTok (84% în 2024).” | ✅ verificat în [Music Week](https://www.musicweek.com/digital/read/almost-all-2025-global-200-entries-went-viral-on-tiktok-first-says-report/095511): TikTok × Luminate, Music Impact Report 2026. ⚠️ Raport comandat de TikTok: scriem „conform TikTok × Luminate”. |
+| **de 4 ori** | Piesele virale pe TikTok stau de 4 ori mai mult în top decât celelalte. | ✅ idem (Music Week). ❌ „8 vs. 2 săptămâni” NU apare în sursă: nu o folosim. |
+| **9,1 mil.** | „9,1 milioane de români folosesc TikTok în fiecare lună.” | ✅ verificat în [Business Forum](https://www.businessforum.ro/industry/20250905/tiktok-tops-9-million-active-users-in-romania-2279) (5 sep 2025). Articolul nu numește sursa cifrei (probabil date TikTok): scriem „conform Business Forum, sep 2025”. |
+| ~~60 mil.+~~ | ⚠️ **NU pe slide încă.** Clipuri pe TikTok și Reels pe muzica Global Records | ❓ NEverificat: pagina MBW nu se poate deschide automat. De deschis manual în browser. Titlul articolului spune 75 mil. venituri, nu 65 mil. ca în `resurse.md`. |
 
 ## 3. Descoperirea noastră (originalitate)
 | Cifră | Text pentru slide | Sursa |
