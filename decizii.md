@@ -3,6 +3,17 @@
 Format: **Decizie**, apoi motivul. Cele mai noi sunt sus.
 Nu redeschidem o decizie decât dacă echipa cere explicit.
 
+## 2026-12-12
+
+### D11. Trendul-poveste: „Pretty Little Baby” (Connie Francis)
+**Motiv:** avem date reale care susțin povestea: semnale Apify din 22 apr, vârf Google și Wikipedia în 18–19 mai, lead time de 27 de zile, corelație de 0,88 cu 3 săptămâni decalaj.
+
+### D12. Stack: FastAPI (Python) + Next.js; model AI `claude-opus-5-5`
+**Motiv:** Python pentru date și AI, Next.js + shadcn pentru un UI de produs (D10).
+
+### D13. Pistele: acest laptop = Pista A (date + scor + API); colegul = Pista B (UI + brief AI + pitch)
+**Motiv:** decizia echipei la start.
+
 ## 2026-12-10
 
 ### D10. Abordare „demo-first”: accent pe prezentare și impact, cu date reale

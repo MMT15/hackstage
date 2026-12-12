@@ -1,0 +1,482 @@
+{
+  "_comment": "MOCK pentru frontend. Aceleași forme ca în shared/api.md. Cifrele pentru Pretty Little Baby sunt reale; scorurile și celelalte trenduri sunt provizorii.",
+  "GET /trends": [
+    {
+      "id": "pretty-little-baby",
+      "name": "Pretty Little Baby",
+      "artist": "Connie Francis",
+      "platforms": [
+        "tiktok"
+      ],
+      "status": "peaked",
+      "early_score": 87,
+      "alert_date": "2025-04-22",
+      "peak_date": "2025-05-18",
+      "lead_time_days": 27,
+      "sounds_count": 9,
+      "total_videos": 3725000,
+      "sparkline": [
+        {
+          "date": "2025-04-06",
+          "value": 0
+        },
+        {
+          "date": "2025-04-13",
+          "value": 1
+        },
+        {
+          "date": "2025-04-20",
+          "value": 12
+        },
+        {
+          "date": "2025-04-27",
+          "value": 22
+        },
+        {
+          "date": "2025-05-04",
+          "value": 37
+        },
+        {
+          "date": "2025-05-11",
+          "value": 27
+        },
+        {
+          "date": "2025-05-18",
+          "value": 12
+        },
+        {
+          "date": "2025-05-25",
+          "value": 8
+        },
+        {
+          "date": "2025-06-01",
+          "value": 3
+        }
+      ]
+    },
+    {
+      "id": "dame-un-grrr",
+      "name": "Dame Un Grrr",
+      "artist": "Fantomel & Kate Linn",
+      "platforms": [
+        "tiktok"
+      ],
+      "status": "peaked",
+      "early_score": 82,
+      "alert_date": "2025-05-25",
+      "peak_date": "2025-06-22",
+      "lead_time_days": 28,
+      "sounds_count": 4,
+      "total_videos": 0,
+      "sparkline": [
+        {
+          "date": "2025-05-18",
+          "value": 1
+        },
+        {
+          "date": "2025-05-25",
+          "value": 4
+        },
+        {
+          "date": "2025-06-01",
+          "value": 9
+        },
+        {
+          "date": "2025-06-08",
+          "value": 14
+        },
+        {
+          "date": "2025-06-15",
+          "value": 19
+        },
+        {
+          "date": "2025-06-22",
+          "value": 16
+        }
+      ]
+    },
+    {
+      "id": "anxiety",
+      "name": "Anxiety",
+      "artist": "Doechii",
+      "platforms": [
+        "tiktok"
+      ],
+      "status": "peaked",
+      "early_score": 79,
+      "alert_date": "2025-02-16",
+      "peak_date": "2025-03-16",
+      "lead_time_days": 28,
+      "sounds_count": 4,
+      "total_videos": 0,
+      "sparkline": [
+        {
+          "date": "2025-02-16",
+          "value": 3
+        },
+        {
+          "date": "2025-02-23",
+          "value": 9
+        },
+        {
+          "date": "2025-03-02",
+          "value": 15
+        },
+        {
+          "date": "2025-03-09",
+          "value": 12
+        },
+        {
+          "date": "2025-03-16",
+          "value": 6
+        }
+      ]
+    }
+  ],
+  "GET /trends/pretty-little-baby": {
+    "id": "pretty-little-baby",
+    "name": "Pretty Little Baby",
+    "artist": "Connie Francis",
+    "platforms": [
+      "tiktok"
+    ],
+    "status": "peaked",
+    "early_score": 87,
+    "alert_date": "2025-04-22",
+    "peak_date": "2025-05-18",
+    "lead_time_days": 27,
+    "sounds_count": 9,
+    "total_videos": 3725000,
+    "sparkline": [
+      {
+        "date": "2025-04-06",
+        "value": 0
+      },
+      {
+        "date": "2025-04-13",
+        "value": 1
+      },
+      {
+        "date": "2025-04-20",
+        "value": 12
+      },
+      {
+        "date": "2025-04-27",
+        "value": 22
+      },
+      {
+        "date": "2025-05-04",
+        "value": 37
+      },
+      {
+        "date": "2025-05-11",
+        "value": 27
+      },
+      {
+        "date": "2025-05-18",
+        "value": 12
+      },
+      {
+        "date": "2025-05-25",
+        "value": 8
+      },
+      {
+        "date": "2025-06-01",
+        "value": 3
+      }
+    ],
+    "explanation": "[MOCK] O piesă din 1962 redescoperită de creatori mici pe un sunet vechi din 2022. Clipuri de lip-sync și outfit-uri au adus milioane de views unor conturi cu sub 10k followeri, cu ~4 săptămâni înainte ca publicul larg să caute piesa.",
+    "sounds": [
+      {
+        "sound_id": "7504108759648995345",
+        "title": "Pretty Little Baby",
+        "author": "Connie Francis",
+        "kind": "official",
+        "created_date": "2025-05-14",
+        "videos": 2542428,
+        "is_early": false
+      },
+      {
+        "sound_id": "7146370280443627521",
+        "title": "Pretty Little Baby",
+        "author": "Connie Francis",
+        "kind": "official",
+        "created_date": "2022-09-23",
+        "videos": 1151394,
+        "is_early": true
+      },
+      {
+        "sound_id": "7510023153583654913",
+        "title": "Pretty Little Baby (LIZOT)",
+        "author": "Connie Francis & LIZOT",
+        "kind": "remix",
+        "created_date": "2025-05-30",
+        "videos": 27122,
+        "is_early": false
+      },
+      {
+        "sound_id": "7504712546567555088",
+        "title": "Pretty Little Baby (Alle Jungen Leute)",
+        "author": "Connie Francis",
+        "kind": "other_language",
+        "created_date": "2025-05-15",
+        "videos": 889,
+        "is_early": false
+      }
+    ],
+    "timeline": [
+      {
+        "week": "2025-04-06",
+        "viral_clips": 0,
+        "small_creator_clips": 0,
+        "clip_views": 0,
+        "early_score": 5,
+        "google_trends": 0,
+        "wikipedia_views": 8446
+      },
+      {
+        "week": "2025-04-13",
+        "viral_clips": 1,
+        "small_creator_clips": 0,
+        "clip_views": 7000000,
+        "early_score": 12,
+        "google_trends": 0,
+        "wikipedia_views": 14797
+      },
+      {
+        "week": "2025-04-20",
+        "viral_clips": 12,
+        "small_creator_clips": 4,
+        "clip_views": 152000000,
+        "early_score": 71,
+        "google_trends": 1,
+        "wikipedia_views": 10309
+      },
+      {
+        "week": "2025-04-27",
+        "viral_clips": 22,
+        "small_creator_clips": 6,
+        "clip_views": 482000000,
+        "early_score": 80,
+        "google_trends": 5,
+        "wikipedia_views": 28676
+      },
+      {
+        "week": "2025-05-04",
+        "viral_clips": 37,
+        "small_creator_clips": 16,
+        "clip_views": 1289000000,
+        "early_score": 87,
+        "google_trends": 28,
+        "wikipedia_views": 31453
+      },
+      {
+        "week": "2025-05-11",
+        "viral_clips": 27,
+        "small_creator_clips": 8,
+        "clip_views": 687000000,
+        "early_score": 74,
+        "google_trends": 72,
+        "wikipedia_views": 53684
+      },
+      {
+        "week": "2025-05-18",
+        "viral_clips": 12,
+        "small_creator_clips": 4,
+        "clip_views": 272000000,
+        "early_score": 52,
+        "google_trends": 100,
+        "wikipedia_views": 68681
+      },
+      {
+        "week": "2025-05-25",
+        "viral_clips": 8,
+        "small_creator_clips": 3,
+        "clip_views": 165000000,
+        "early_score": 38,
+        "google_trends": 99,
+        "wikipedia_views": 67629
+      },
+      {
+        "week": "2025-06-01",
+        "viral_clips": 3,
+        "small_creator_clips": 2,
+        "clip_views": 120000000,
+        "early_score": 20,
+        "google_trends": 90,
+        "wikipedia_views": 65411
+      }
+    ],
+    "signals": [
+      {
+        "key": "small_creator_breakout",
+        "label": "Creator mic cu milioane de views",
+        "value": "3.582 followeri → 8,9 mil. views",
+        "date": "2025-04-22",
+        "weight": 0.35
+      },
+      {
+        "key": "acceleration",
+        "label": "Accelerare clipuri virale",
+        "value": "1 → 12 → 22 clipuri virale / săptămână",
+        "date": "2025-04-27",
+        "weight": 0.3
+      },
+      {
+        "key": "pre_official_sound",
+        "label": "Trend pe un sunet vechi, înaintea sunetului oficial",
+        "value": "sunet din 2022; oficialul apare pe 14 mai",
+        "date": "2025-04-20",
+        "weight": 0.2
+      },
+      {
+        "key": "low_saturation",
+        "label": "Atenția publică încă mică",
+        "value": "Google Trends: 1/100",
+        "date": "2025-04-20",
+        "weight": 0.15
+      }
+    ],
+    "example_posts": [
+      {
+        "post_id": "MOCK1",
+        "url": "https://www.tiktok.com/",
+        "created_date": "2025-04-22",
+        "views": 8900000,
+        "creator_bucket": "<10k"
+      },
+      {
+        "post_id": "MOCK2",
+        "url": "https://www.tiktok.com/",
+        "created_date": "2025-04-26",
+        "views": 5600000,
+        "creator_bucket": "<10k"
+      }
+    ]
+  },
+  "GET /backtest/pretty-little-baby": {
+    "trend_id": "pretty-little-baby",
+    "alert_date": "2025-04-22",
+    "peak_date": "2025-05-18",
+    "peak_source": "Google Trends + Wikipedia",
+    "lead_time_days": 27,
+    "threshold": 60,
+    "series": [
+      {
+        "week": "2025-04-06",
+        "early_score": 5,
+        "google_trends": 0,
+        "wikipedia_views": 8446
+      },
+      {
+        "week": "2025-04-13",
+        "early_score": 12,
+        "google_trends": 0,
+        "wikipedia_views": 14797
+      },
+      {
+        "week": "2025-04-20",
+        "early_score": 71,
+        "google_trends": 1,
+        "wikipedia_views": 10309
+      },
+      {
+        "week": "2025-04-27",
+        "early_score": 80,
+        "google_trends": 5,
+        "wikipedia_views": 28676
+      },
+      {
+        "week": "2025-05-04",
+        "early_score": 87,
+        "google_trends": 28,
+        "wikipedia_views": 31453
+      },
+      {
+        "week": "2025-05-11",
+        "early_score": 74,
+        "google_trends": 72,
+        "wikipedia_views": 53684
+      },
+      {
+        "week": "2025-05-18",
+        "early_score": 52,
+        "google_trends": 100,
+        "wikipedia_views": 68681
+      },
+      {
+        "week": "2025-05-25",
+        "early_score": 38,
+        "google_trends": 99,
+        "wikipedia_views": 67629
+      },
+      {
+        "week": "2025-06-01",
+        "early_score": 20,
+        "google_trends": 90,
+        "wikipedia_views": 65411
+      }
+    ],
+    "lag_correlation": [
+      {
+        "lag_weeks": 0,
+        "google_r": 0.13,
+        "wikipedia_r": 0.22
+      },
+      {
+        "lag_weeks": 1,
+        "google_r": 0.51,
+        "wikipedia_r": 0.55
+      },
+      {
+        "lag_weeks": 2,
+        "google_r": 0.8,
+        "wikipedia_r": 0.79
+      },
+      {
+        "lag_weeks": 3,
+        "google_r": 0.88,
+        "wikipedia_r": 0.85
+      }
+    ],
+    "notes": "Eșantion: cele mai populare clipuri servite de TikTok, nu toate clipurile."
+  },
+  "GET /catalog": [
+    {
+      "id": "track-1",
+      "title": "[MOCK] Piesa 1",
+      "artist": "[MOCK] Artist Global Records",
+      "genre": "dance-pop",
+      "mood": "energic, de vară",
+      "bpm": 124,
+      "youtube_url": null
+    }
+  ],
+  "POST /brief": {
+    "trend_id": "pretty-little-baby",
+    "track_id": "track-1",
+    "video_idea": "[MOCK] Lip-sync în stil retro, cu tranziție de outfit pe drop.",
+    "hook": "Primele 3 secunde: privire în cameră, freeze, apoi schimbarea de outfit.",
+    "script": [
+      {
+        "time": "0-3s",
+        "shot": "Close-up, privire în cameră",
+        "on_screen_text": "POV: piesa ta preferată din 1962"
+      },
+      {
+        "time": "3-10s",
+        "shot": "Tranziție outfit pe beat",
+        "on_screen_text": ""
+      }
+    ],
+    "sound_usage": "[MOCK] Refrenul (0:45–1:00).",
+    "hashtags": [
+      "#prettylittlebaby",
+      "#mock"
+    ],
+    "why_now": "[MOCK] Trend în fereastra de aur.",
+    "risks": "[MOCK] Trendul poate satura rapid.",
+    "generated_by_ai": true,
+    "cached": true
+  }
+}
