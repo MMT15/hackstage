@@ -8,7 +8,7 @@ Când o întrebare se rezolvă, o mutăm în `decizii.md` și o ștergem de aici
 - [ ] Putem folosi numele și piesele artiștilor Global Records în demo și în brief-uri?
 
 ## De decis în echipă
-- [ ] **Prezentarea draft-ului (20:00–22:00):** la ce oră e slotul nostru, cât durează, cui prezentăm (mentori sau juriu), ce format (demo live, slide-uri)? Cine prezintă?
+- [ ] **Prezentarea draft-ului (20:00–22:00):** slotul nu e încă anunțat pentru nicio echipă (12 dec, ~12:15). De aflat când apare: ora slotului nostru, durata, cui prezentăm (mentori sau juriu), formatul (demo live, slide-uri). Cine prezintă? **Până atunci considerăm că putem fi chemați chiar la 20:00.**
 - [ ] **`shared/catalog.json`**: înlocuim placeholder-ul `[MOCK]` cu 5–10 piese reale Global Records (titlu, artist, gen, stare, BPM, link YouTube).
 - [ ] **Backtest pe Hugging Face sau pe Apify?** Probabil Apify: dataset-ul de pe Hugging Face nu are followerii autorilor și pare să acopere doar până în ian 2025 (vezi `stack-tehnic.md`).
 - [ ] **Ce actor Apify** folosim exact, după testul gratuit. Funcționează la fel de bine și pentru Instagram Reels?
