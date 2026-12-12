@@ -29,7 +29,15 @@ SVG-ul se poate pune direct în Google Slides / Keynote / PowerPoint (sau export
 | **94%** | „94% din piesele intrate în Billboard Global 200 în 2025 au devenit virale întâi pe TikTok (84% în 2024).” | ✅ verificat în [Music Week](https://www.musicweek.com/digital/read/almost-all-2025-global-200-entries-went-viral-on-tiktok-first-says-report/095511): TikTok × Luminate, Music Impact Report 2026. ⚠️ Raport comandat de TikTok: scriem „conform TikTok × Luminate”. |
 | **de 4 ori** | Piesele virale pe TikTok stau de 4 ori mai mult în top decât celelalte. | ✅ idem (Music Week). ❌ „8 vs. 2 săptămâni” NU apare în sursă: nu o folosim. |
 | **9,1 mil.** | „9,1 milioane de români folosesc TikTok în fiecare lună.” | ✅ verificat în [Business Forum](https://www.businessforum.ro/industry/20250905/tiktok-tops-9-million-active-users-in-romania-2279) (5 sep 2025). Articolul nu numește sursa cifrei (probabil date TikTok): scriem „conform Business Forum, sep 2025”. |
-| ~~60 mil.+~~ | ⚠️ **NU pe slide încă.** Clipuri pe TikTok și Reels pe muzica Global Records | ❓ NEverificat: pagina MBW nu se poate deschide automat. De deschis manual în browser. Titlul articolului spune 75 mil. venituri, nu 65 mil. ca în `resurse.md`. |
+| **40 mld.** | „Global Records: peste 40 de miliarde de streamuri, de la 2 mld. în 2021.” | ✅ verificat în MBW (5 feb 2026), interviu cu Ștefan Lucian |
+| **~65 mil. €** | Venituri Global Records în 2025 (~75 mil. $), cu creștere de două cifre estimată pentru 2026 | ✅ idem (cifră declarată de companie) |
+| ~~60 mil.+ clipuri~~ | ❌ **NU apare în articolul MBW.** Nu o folosim. | — |
+
+## 2b. Ce spune Global Records despre AI și date (bun pentru slide-ul „de ce noi”)
+Citate din interviul MBW cu Ștefan Lucian (5 feb 2026), ✅ verificate în text:
+- Despre AI: *„Our priority is to integrate AI in ways that support creativity while preserving authenticity.”* → Trend Radar nu înlocuiește artistul, îi spune **când** și **cum** să intre într-un trend.
+- Despre strategie: *„early artist development, data-driven planning, and tailored release strategies”* → exact ce face radarul: planificare pe date.
+- Artiști Global Records numiți în articol: INNA, Minelli, Carla's Dreams, Antonia, Holy Molly, Alina Eremia, Irina Rimes.
 
 ## 3. Descoperirea noastră (originalitate)
 | Cifră | Text pentru slide | Sursa |
