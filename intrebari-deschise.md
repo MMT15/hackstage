@@ -8,6 +8,7 @@ Când o întrebare se rezolvă, o mutăm în `decizii.md` și o ștergem de aici
 - [ ] Putem folosi numele și piesele artiștilor Global Records în demo și în brief-uri?
 
 ## De decis în echipă
+- [ ] **`shared/catalog.json`**: înlocuim placeholder-ul `[MOCK]` cu 5–10 piese reale Global Records (titlu, artist, gen, stare, BPM, link YouTube).
 - [ ] **Backtest pe Hugging Face sau pe Apify?** Probabil Apify: dataset-ul de pe Hugging Face nu are followerii autorilor și pare să acopere doar până în ian 2025 (vezi `stack-tehnic.md`).
 - [ ] **Ce actor Apify** folosim exact, după testul gratuit. Funcționează la fel de bine și pentru Instagram Reels?
 - [ ] **Ce trenduri intră în backtest:** cele ~5 care au explodat și cele ~15 de control. Ce perioadă și ce țară (RO sau global)?

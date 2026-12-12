@@ -85,6 +85,7 @@ Detaliile pentru pagina trendului. Conține toate câmpurile din `GET /trends`, 
   ]
 }
 ```
+- `peak_source`: de unde vine vârful: `"Google Trends + Wikipedia" | "Google Trends" | "Wikipedia" | null`.
 - `sounds[].kind`: `"official" | "original_sound" | "remix" | "other_language" | "other"`.
 - `sounds[].is_early`: sunetul exista sau avea clipuri înainte de sunetul oficial principal.
 - `timeline[].google_trends` / `wikipedia_views`: `null` dacă nu avem curba pentru acel trend.
@@ -123,6 +124,8 @@ Piesele Global Records pentru generatorul de brief (fișier `shared/catalog.json
 ```
 
 ## `POST /brief`
+> Status: **în lucru, Pista B** (`backend/app/brief.py`). Până atunci API-ul răspunde 404; frontend-ul folosește mock-ul.
+
 Input:
 ```json
 {"trend_id": "pretty-little-baby", "track_id": "track-1"}

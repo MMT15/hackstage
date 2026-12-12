@@ -1,0 +1,11 @@
+[
+  {
+    "id": "track-1",
+    "title": "[MOCK] Piesa 1",
+    "artist": "[MOCK] Artist Global Records",
+    "genre": "dance-pop",
+    "mood": "energic, de vară",
+    "bpm": 124,
+    "youtube_url": null
+  }
+]
