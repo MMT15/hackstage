@@ -31,11 +31,11 @@ Fiecare alertă are un **plan de acțiune pentru label** (`POST /plan`): ce sune
 | 2 | Lista de piese Global Records (titlu, artist, an): catalog nou + hituri vechi pentru B | colegul | – | ✅ 15 piese cu dată de lansare și sursă în `shared/catalog.json` (branch `radar-catalog`); de revăzut cu colegul |
 | 3 | Backtest „Rampampam”: căutarea sunetelor (~$0.07) + 100 de clipuri pe sunetul principal (~$0.30) + Google Trends **Worldwide 1 ian – 31 dec 2021** (export de mână) + Wikipedia | Pista A + Matei (CSV) | ~$0.40 | Wikipedia ✅ (`data/curbe/wikipedia_Rampampam.csv`; articolul există abia din 23 iul 2021, deci nu prinde vârful din iunie). Apify + Google Trends: așteaptă `APIFY_TOKEN` și CSV-ul |
 | 4 | Încă 1–2 piese GR virale în trecut pentru backtest (verificate în date, nu din memorie) | Pista A | ~$1 | – |
-| 5 | Căutarea sunetelor pentru toate piesele din catalog | Pista A | ~$1 | script gata: `colecteaza_radar.py sunete --run` (are nevoie de `APIFY_TOKEN`) |
-| 6 | Clipuri pentru ~6 sunete cu semnal | Pista A | ~$1.80 | script gata: `colecteaza_radar.py clipuri --run --max 6` |
+| 5 | Căutarea sunetelor pentru toate piesele din catalog | Pista A | ~$1 | ✅ 13 dec: 15 piese căutate (~$1.05); sunete găsite pentru 12 (nimic pentru I'll Be Waiting, Mayana, HORA) |
+| 6 | Clipuri pentru ~6 sunete cu semnal | Pista A | ~$1.80 | ✅ 13 dec: 100 de clipuri pe 6 sunete oficiale (~$1.80): rareș, Irina Rimes, Lazy Ed & Mario, Rampampam, Up, Flashbacks. Rezultat: nicio alertă (eșantionul = cele mai populare clipuri, puține recente) |
 | 7 | Grup de control GR (piese care n-au explodat) | Pista A | ~$0.60 | – |
 | 8 | Codul radarului: sunetele fiecărei piese, ritmul normal + anomalii (ML), regulile A/B/C, filtrul pe limba română, endpoint-urile; verificarea în `scripts/verifica.sh`; cheile din mock devin `GET /radar` | Pista A | – | ✅ `backend/pipeline/radar.py` + `backend/app/radar.py` + verificări în `verifica.sh` (testat pe date sintetice, nu încă pe date reale) |
-| 9 | Prompt nou: plan de acțiune pentru label (`/plan`, `/plan/stream`) | Pista A | cenți (API Claude) | ✅ `POST /plan`, `/plan/stream` (cache în `data/cache/plans/`); de generat cu cheia, după colectare |
+| 9 | Prompt nou: plan de acțiune pentru label (`/plan`, `/plan/stream`) | Pista A | cenți (API Claude) | ✅ planuri generate pentru cele 6 piese cu date (~$0.21, în `data/cache/plans/`) |
 | 10 | Pagina „Catalogul vostru” (insigne A/B/C, sunete oficiale/neoficiale) + pagina planului; scoatem formulările „preluăm trendul”; text mai mare (`font-size: 112.5%`) | colegul | – | ✅ `/catalog` și `/catalog/[id]` (ritm normal, dovezi, sunete, plan), meniu, text 112,5%, metodologie |
 | 11 | Pitch nou în jurul A/B/C, cu backtest-ul GR ca dovadă; Q&A pentru ML, cloud, big data | amândoi | – | după 03:00 |
 

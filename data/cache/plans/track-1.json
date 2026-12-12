@@ -1,0 +1,36 @@
+{
+  "track_id": "track-1",
+  "headline": "„Să nu uiți cât te-am iubit” (Irina Rimes) e liniștită pe TikTok, fără nicio alertă: nu investim acum, doar monitorizăm și stabilim praguri clare de reacție.",
+  "situation": "Starea este „quiet”, fără alerte și fără semnale, cu scor early 0 și anomalie z de -0,1. Pe sunete există în total 39.593 de clipuri: 39.575 pe sunetul oficial (creat pe 2025-02-11) și 18 pe „Live Piano Version” (creat pe 2025-03-14). Niciunul nu are clipuri recente. Partea neoficială este 0,0. În ultimele 6 săptămâni a apărut un singur clip (săptămâna 2026-11-08, față de 0,14 așteptate), apoi 0 clipuri în fiecare săptămână, cu așteptări între 0,4 și 0,1. Eșantionul recent este foarte mic, așa că nu putem trage concluzii despre vreo tendință. Piesa are un istoric solid, dar acum este în repaus.",
+  "actions": [
+    {
+      "who": "marketing",
+      "what": "Ținem piesa în radar cu verificare săptămânală. Declanșăm un plan B (redescoperire) dacă apare o săptămână cu anomalie z peste 2 sau dacă sunt clipuri recente pe oricare sunet timp de 2 săptămâni la rând.",
+      "when": "săptămânal, începând de azi"
+    },
+    {
+      "who": "marketing",
+      "what": "Urmărim separat dacă apare vreun sunet neoficial (sped up, remix, „original sound”) cu fragmente din piesă. Orice parte neoficială peste 0 se raportează label-ului.",
+      "when": "la fiecare colectare de date"
+    },
+    {
+      "who": "label",
+      "what": "Verificăm că ambele sunete oficiale, inclusiv „Live Piano Version”, sunt corect legate și disponibile pe TikTok, ca să fie gata de folosit dacă piesa revine.",
+      "when": "în 7 zile"
+    },
+    {
+      "who": "artist",
+      "what": "Nu facem o campanie dedicată acum. Dacă artista are oricum conținut planificat, poate folosi opțional sunetul oficial, fără presiune de rezultat.",
+      "when": "opțional, în următoarele 2 săptămâni"
+    }
+  ],
+  "artist_video": {
+    "idea": "Un clip simplu, filmat acasă la pian sau într-un cadru liniștit: Irina povestește în câteva cuvinte ce înseamnă piesa pentru ea acum, la aproape doi ani de la lansare, și interpretează un fragment din versiunea live piano. E opțional și low-cost, ca test de reacție, nu ca campanie.",
+    "hook": "Primele 3 secunde: Irina, direct în cameră: „Piesa asta am scris-o pentru cineva care…”, cu pauză și apoi tăietură pe pian."
+  },
+  "sound_to_push": "Dacă se promovează ceva, să fie sunetul oficial „Să nu uiți cât te-am iubit” (creat pe 2025-02-11), pentru că a strâns aproape toate clipurile (39.575). „Live Piano Version” (18 clipuri) poate fi folosită doar ca variantă de test în clipul artistei.",
+  "risks": "Datele recente sunt aproape zero (un singur clip în 6 săptămâni), deci orice investiție acum s-ar baza pe ghicit, nu pe comportament real. Riscul invers: o redescoperire poate porni brusc, chiar pe un sunet neoficial, și s-o ratăm dacă nu verificăm săptămânal.",
+  "generated_by_ai": true,
+  "cached": false,
+  "_key": "Să nu uiți cât te-am iubit|Irina Rimes|2026-12-13|[]"
+}

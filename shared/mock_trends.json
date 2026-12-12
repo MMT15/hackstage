@@ -1039,19 +1039,292 @@
   },
   "GET /radar": [
     {
+      "track_id": "track-7",
+      "title": "Cel mai fericit de pe pământ",
+      "artist": "rareș",
+      "year": 2025,
+      "status": "quiet",
+      "alerts": [],
+      "early_score": 21,
+      "anomaly_z": 0.58,
+      "sounds_count": 13,
+      "total_videos": 151264,
+      "unofficial_share": 0.0,
+      "sparkline": [
+        {
+          "date": "2026-10-25",
+          "value": 0
+        },
+        {
+          "date": "2026-11-01",
+          "value": 0
+        },
+        {
+          "date": "2026-11-08",
+          "value": 0
+        },
+        {
+          "date": "2026-11-15",
+          "value": 1
+        },
+        {
+          "date": "2026-11-22",
+          "value": 1
+        },
+        {
+          "date": "2026-11-29",
+          "value": 0
+        },
+        {
+          "date": "2026-12-06",
+          "value": 1
+        },
+        {
+          "date": "2026-12-13",
+          "value": 0
+        }
+      ],
+      "data_as_of": "2026-12-13"
+    },
+    {
       "track_id": "track-1",
       "title": "Să nu uiți cât te-am iubit",
       "artist": "Irina Rimes",
       "year": 2025,
-      "status": "no_data",
+      "status": "quiet",
       "alerts": [],
       "early_score": 0,
-      "anomaly_z": null,
-      "sounds_count": 0,
-      "total_videos": 0,
-      "unofficial_share": null,
-      "sparkline": [],
-      "data_as_of": null
+      "anomaly_z": -0.1,
+      "sounds_count": 2,
+      "total_videos": 39593,
+      "unofficial_share": 0.0,
+      "sparkline": [
+        {
+          "date": "2026-10-25",
+          "value": 0
+        },
+        {
+          "date": "2026-11-01",
+          "value": 0
+        },
+        {
+          "date": "2026-11-08",
+          "value": 1
+        },
+        {
+          "date": "2026-11-15",
+          "value": 0
+        },
+        {
+          "date": "2026-11-22",
+          "value": 0
+        },
+        {
+          "date": "2026-11-29",
+          "value": 0
+        },
+        {
+          "date": "2026-12-06",
+          "value": 0
+        },
+        {
+          "date": "2026-12-13",
+          "value": 0
+        }
+      ],
+      "data_as_of": "2026-12-13"
+    },
+    {
+      "track_id": "track-8",
+      "title": "Îmi place când",
+      "artist": "Lazy Ed & Mario",
+      "year": 2025,
+      "status": "quiet",
+      "alerts": [],
+      "early_score": 0,
+      "anomaly_z": -0.21,
+      "sounds_count": 3,
+      "total_videos": 94512,
+      "unofficial_share": 0.0,
+      "sparkline": [
+        {
+          "date": "2026-10-25",
+          "value": 0
+        },
+        {
+          "date": "2026-11-01",
+          "value": 0
+        },
+        {
+          "date": "2026-11-08",
+          "value": 0
+        },
+        {
+          "date": "2026-11-15",
+          "value": 0
+        },
+        {
+          "date": "2026-11-22",
+          "value": 0
+        },
+        {
+          "date": "2026-11-29",
+          "value": 1
+        },
+        {
+          "date": "2026-12-06",
+          "value": 0
+        },
+        {
+          "date": "2026-12-13",
+          "value": 0
+        }
+      ],
+      "data_as_of": "2026-12-13"
+    },
+    {
+      "track_id": "track-11",
+      "title": "Rampampam",
+      "artist": "Minelli",
+      "year": 2021,
+      "status": "quiet",
+      "alerts": [],
+      "early_score": 0,
+      "anomaly_z": -0.0,
+      "sounds_count": 15,
+      "total_videos": 716830,
+      "unofficial_share": 0.12,
+      "sparkline": [
+        {
+          "date": "2026-10-25",
+          "value": 0
+        },
+        {
+          "date": "2026-11-01",
+          "value": 0
+        },
+        {
+          "date": "2026-11-08",
+          "value": 0
+        },
+        {
+          "date": "2026-11-15",
+          "value": 0
+        },
+        {
+          "date": "2026-11-22",
+          "value": 0
+        },
+        {
+          "date": "2026-11-29",
+          "value": 0
+        },
+        {
+          "date": "2026-12-06",
+          "value": 0
+        },
+        {
+          "date": "2026-12-13",
+          "value": 0
+        }
+      ],
+      "data_as_of": "2026-12-13"
+    },
+    {
+      "track_id": "track-12",
+      "title": "Up",
+      "artist": "INNA",
+      "year": 2021,
+      "status": "quiet",
+      "alerts": [],
+      "early_score": 0,
+      "anomaly_z": -0.0,
+      "sounds_count": 6,
+      "total_videos": 1938837,
+      "unofficial_share": 0.0,
+      "sparkline": [
+        {
+          "date": "2026-10-25",
+          "value": 0
+        },
+        {
+          "date": "2026-11-01",
+          "value": 0
+        },
+        {
+          "date": "2026-11-08",
+          "value": 0
+        },
+        {
+          "date": "2026-11-15",
+          "value": 0
+        },
+        {
+          "date": "2026-11-22",
+          "value": 0
+        },
+        {
+          "date": "2026-11-29",
+          "value": 0
+        },
+        {
+          "date": "2026-12-06",
+          "value": 0
+        },
+        {
+          "date": "2026-12-13",
+          "value": 0
+        }
+      ],
+      "data_as_of": "2026-12-13"
+    },
+    {
+      "track_id": "track-13",
+      "title": "Flashbacks",
+      "artist": "INNA",
+      "year": 2020,
+      "status": "quiet",
+      "alerts": [],
+      "early_score": 0,
+      "anomaly_z": -0.0,
+      "sounds_count": 13,
+      "total_videos": 80019,
+      "unofficial_share": 0.01,
+      "sparkline": [
+        {
+          "date": "2026-10-25",
+          "value": 0
+        },
+        {
+          "date": "2026-11-01",
+          "value": 0
+        },
+        {
+          "date": "2026-11-08",
+          "value": 0
+        },
+        {
+          "date": "2026-11-15",
+          "value": 0
+        },
+        {
+          "date": "2026-11-22",
+          "value": 0
+        },
+        {
+          "date": "2026-11-29",
+          "value": 0
+        },
+        {
+          "date": "2026-12-06",
+          "value": 0
+        },
+        {
+          "date": "2026-12-13",
+          "value": 0
+        }
+      ],
+      "data_as_of": "2026-12-13"
     },
     {
       "track_id": "track-2",
@@ -1066,7 +1339,7 @@
       "total_videos": 0,
       "unofficial_share": null,
       "sparkline": [],
-      "data_as_of": null
+      "data_as_of": "2026-12-13"
     },
     {
       "track_id": "track-3",
@@ -1081,7 +1354,7 @@
       "total_videos": 0,
       "unofficial_share": null,
       "sparkline": [],
-      "data_as_of": null
+      "data_as_of": "2026-12-13"
     },
     {
       "track_id": "track-4",
@@ -1092,11 +1365,11 @@
       "alerts": [],
       "early_score": 0,
       "anomaly_z": null,
-      "sounds_count": 0,
-      "total_videos": 0,
-      "unofficial_share": null,
+      "sounds_count": 4,
+      "total_videos": 5474,
+      "unofficial_share": 0.01,
       "sparkline": [],
-      "data_as_of": null
+      "data_as_of": "2026-12-13"
     },
     {
       "track_id": "track-5",
@@ -1107,11 +1380,11 @@
       "alerts": [],
       "early_score": 0,
       "anomaly_z": null,
-      "sounds_count": 0,
-      "total_videos": 0,
-      "unofficial_share": null,
+      "sounds_count": 3,
+      "total_videos": 10712,
+      "unofficial_share": 0.32,
       "sparkline": [],
-      "data_as_of": null
+      "data_as_of": "2026-12-13"
     },
     {
       "track_id": "track-6",
@@ -1122,41 +1395,11 @@
       "alerts": [],
       "early_score": 0,
       "anomaly_z": null,
-      "sounds_count": 0,
-      "total_videos": 0,
-      "unofficial_share": null,
+      "sounds_count": 1,
+      "total_videos": 1,
+      "unofficial_share": 1.0,
       "sparkline": [],
-      "data_as_of": null
-    },
-    {
-      "track_id": "track-7",
-      "title": "Cel mai fericit de pe pământ",
-      "artist": "rareș",
-      "year": 2025,
-      "status": "no_data",
-      "alerts": [],
-      "early_score": 0,
-      "anomaly_z": null,
-      "sounds_count": 0,
-      "total_videos": 0,
-      "unofficial_share": null,
-      "sparkline": [],
-      "data_as_of": null
-    },
-    {
-      "track_id": "track-8",
-      "title": "Îmi place când",
-      "artist": "Lazy Ed & Mario",
-      "year": 2025,
-      "status": "no_data",
-      "alerts": [],
-      "early_score": 0,
-      "anomaly_z": null,
-      "sounds_count": 0,
-      "total_videos": 0,
-      "unofficial_share": null,
-      "sparkline": [],
-      "data_as_of": null
+      "data_as_of": "2026-12-13"
     },
     {
       "track_id": "track-9",
@@ -1171,7 +1414,7 @@
       "total_videos": 0,
       "unofficial_share": null,
       "sparkline": [],
-      "data_as_of": null
+      "data_as_of": "2026-12-13"
     },
     {
       "track_id": "track-10",
@@ -1182,56 +1425,11 @@
       "alerts": [],
       "early_score": 0,
       "anomaly_z": null,
-      "sounds_count": 0,
-      "total_videos": 0,
-      "unofficial_share": null,
+      "sounds_count": 2,
+      "total_videos": 23,
+      "unofficial_share": 0.0,
       "sparkline": [],
-      "data_as_of": null
-    },
-    {
-      "track_id": "track-11",
-      "title": "Rampampam",
-      "artist": "Minelli",
-      "year": 2021,
-      "status": "no_data",
-      "alerts": [],
-      "early_score": 0,
-      "anomaly_z": null,
-      "sounds_count": 0,
-      "total_videos": 0,
-      "unofficial_share": null,
-      "sparkline": [],
-      "data_as_of": null
-    },
-    {
-      "track_id": "track-12",
-      "title": "Up",
-      "artist": "INNA",
-      "year": 2021,
-      "status": "no_data",
-      "alerts": [],
-      "early_score": 0,
-      "anomaly_z": null,
-      "sounds_count": 0,
-      "total_videos": 0,
-      "unofficial_share": null,
-      "sparkline": [],
-      "data_as_of": null
-    },
-    {
-      "track_id": "track-13",
-      "title": "Flashbacks",
-      "artist": "INNA",
-      "year": 2020,
-      "status": "no_data",
-      "alerts": [],
-      "early_score": 0,
-      "anomaly_z": null,
-      "sounds_count": 0,
-      "total_videos": 0,
-      "unofficial_share": null,
-      "sparkline": [],
-      "data_as_of": null
+      "data_as_of": "2026-12-13"
     },
     {
       "track_id": "track-14",
@@ -1242,11 +1440,11 @@
       "alerts": [],
       "early_score": 0,
       "anomaly_z": null,
-      "sounds_count": 0,
-      "total_videos": 0,
-      "unofficial_share": null,
+      "sounds_count": 5,
+      "total_videos": 9636,
+      "unofficial_share": 0.15,
       "sparkline": [],
-      "data_as_of": null
+      "data_as_of": "2026-12-13"
     },
     {
       "track_id": "track-15",
@@ -1257,11 +1455,11 @@
       "alerts": [],
       "early_score": 0,
       "anomaly_z": null,
-      "sounds_count": 0,
-      "total_videos": 0,
-      "unofficial_share": null,
+      "sounds_count": 3,
+      "total_videos": 1212,
+      "unofficial_share": 0.72,
       "sparkline": [],
-      "data_as_of": null
+      "data_as_of": "2026-12-13"
     }
   ],
   "GET /radar/track-1": {
@@ -1269,20 +1467,352 @@
     "title": "Să nu uiți cât te-am iubit",
     "artist": "Irina Rimes",
     "year": 2025,
-    "status": "no_data",
+    "status": "quiet",
     "alerts": [],
     "early_score": 0,
-    "anomaly_z": null,
-    "sounds_count": 0,
-    "total_videos": 0,
-    "unofficial_share": null,
-    "sparkline": [],
-    "data_as_of": null,
+    "anomaly_z": -0.1,
+    "sounds_count": 2,
+    "total_videos": 39593,
+    "unofficial_share": 0.0,
+    "sparkline": [
+      {
+        "date": "2026-10-25",
+        "value": 0
+      },
+      {
+        "date": "2026-11-01",
+        "value": 0
+      },
+      {
+        "date": "2026-11-08",
+        "value": 1
+      },
+      {
+        "date": "2026-11-15",
+        "value": 0
+      },
+      {
+        "date": "2026-11-22",
+        "value": 0
+      },
+      {
+        "date": "2026-11-29",
+        "value": 0
+      },
+      {
+        "date": "2026-12-06",
+        "value": 0
+      },
+      {
+        "date": "2026-12-13",
+        "value": 0
+      }
+    ],
+    "data_as_of": "2026-12-13",
     "explanation": null,
-    "sounds": [],
-    "timeline": [],
+    "sounds": [
+      {
+        "sound_id": "7470219209975498753",
+        "title": "Să nu uiți cât te-am iubit",
+        "author": "Irina Rimes",
+        "kind": "official",
+        "is_official": true,
+        "created_date": "2025-02-11",
+        "videos": 39575,
+        "recent_clips": 0
+      },
+      {
+        "sound_id": "7481663644969453569",
+        "title": "Să nu uiți cât te-am iubit - Live Piano Version",
+        "author": "Irina Rimes",
+        "kind": "official",
+        "is_official": true,
+        "created_date": "2025-03-14",
+        "videos": 18,
+        "recent_clips": 0
+      }
+    ],
+    "timeline": [
+      {
+        "week": "2026-06-21",
+        "clips": 0,
+        "small_creator_clips": 0,
+        "clip_views": 0,
+        "expected_clips": 0.04,
+        "anomaly_z": -0.04,
+        "early_score": 0
+      },
+      {
+        "week": "2026-06-28",
+        "clips": 0,
+        "small_creator_clips": 0,
+        "clip_views": 0,
+        "expected_clips": 0.02,
+        "anomaly_z": -0.02,
+        "early_score": 0
+      },
+      {
+        "week": "2026-07-05",
+        "clips": 0,
+        "small_creator_clips": 0,
+        "clip_views": 0,
+        "expected_clips": 0.02,
+        "anomaly_z": -0.02,
+        "early_score": 0
+      },
+      {
+        "week": "2026-07-12",
+        "clips": 0,
+        "small_creator_clips": 0,
+        "clip_views": 0,
+        "expected_clips": 0.01,
+        "anomaly_z": -0.01,
+        "early_score": 0
+      },
+      {
+        "week": "2026-07-19",
+        "clips": 0,
+        "small_creator_clips": 0,
+        "clip_views": 0,
+        "expected_clips": 0.01,
+        "anomaly_z": -0.01,
+        "early_score": 0
+      },
+      {
+        "week": "2026-07-26",
+        "clips": 0,
+        "small_creator_clips": 0,
+        "clip_views": 0,
+        "expected_clips": 0.01,
+        "anomaly_z": -0.01,
+        "early_score": 0
+      },
+      {
+        "week": "2026-08-02",
+        "clips": 0,
+        "small_creator_clips": 0,
+        "clip_views": 0,
+        "expected_clips": 0.0,
+        "anomaly_z": -0.0,
+        "early_score": 0
+      },
+      {
+        "week": "2026-08-09",
+        "clips": 0,
+        "small_creator_clips": 0,
+        "clip_views": 0,
+        "expected_clips": 0.0,
+        "anomaly_z": -0.0,
+        "early_score": 0
+      },
+      {
+        "week": "2026-08-16",
+        "clips": 0,
+        "small_creator_clips": 0,
+        "clip_views": 0,
+        "expected_clips": 0.0,
+        "anomaly_z": -0.0,
+        "early_score": 0
+      },
+      {
+        "week": "2026-08-23",
+        "clips": 0,
+        "small_creator_clips": 0,
+        "clip_views": 0,
+        "expected_clips": 0.0,
+        "anomaly_z": -0.0,
+        "early_score": 0
+      },
+      {
+        "week": "2026-08-30",
+        "clips": 0,
+        "small_creator_clips": 0,
+        "clip_views": 0,
+        "expected_clips": 0.0,
+        "anomaly_z": -0.0,
+        "early_score": 0
+      },
+      {
+        "week": "2026-09-06",
+        "clips": 0,
+        "small_creator_clips": 0,
+        "clip_views": 0,
+        "expected_clips": 0.0,
+        "anomaly_z": -0.0,
+        "early_score": 0
+      },
+      {
+        "week": "2026-09-13",
+        "clips": 0,
+        "small_creator_clips": 0,
+        "clip_views": 0,
+        "expected_clips": 0.0,
+        "anomaly_z": -0.0,
+        "early_score": 0
+      },
+      {
+        "week": "2026-09-20",
+        "clips": 0,
+        "small_creator_clips": 0,
+        "clip_views": 0,
+        "expected_clips": 0.0,
+        "anomaly_z": -0.0,
+        "early_score": 0
+      },
+      {
+        "week": "2026-09-27",
+        "clips": 0,
+        "small_creator_clips": 0,
+        "clip_views": 0,
+        "expected_clips": 0.0,
+        "anomaly_z": -0.0,
+        "early_score": 0
+      },
+      {
+        "week": "2026-10-04",
+        "clips": 2,
+        "small_creator_clips": 1,
+        "clip_views": 1788800,
+        "expected_clips": 0.0,
+        "anomaly_z": 2.0,
+        "early_score": 35
+      },
+      {
+        "week": "2026-10-11",
+        "clips": 0,
+        "small_creator_clips": 0,
+        "clip_views": 0,
+        "expected_clips": 0.6,
+        "anomaly_z": -0.6,
+        "early_score": 0
+      },
+      {
+        "week": "2026-10-18",
+        "clips": 0,
+        "small_creator_clips": 0,
+        "clip_views": 0,
+        "expected_clips": 0.42,
+        "anomaly_z": -0.42,
+        "early_score": 0
+      },
+      {
+        "week": "2026-10-25",
+        "clips": 0,
+        "small_creator_clips": 0,
+        "clip_views": 0,
+        "expected_clips": 0.29,
+        "anomaly_z": -0.29,
+        "early_score": 0
+      },
+      {
+        "week": "2026-11-01",
+        "clips": 0,
+        "small_creator_clips": 0,
+        "clip_views": 0,
+        "expected_clips": 0.21,
+        "anomaly_z": -0.21,
+        "early_score": 0
+      },
+      {
+        "week": "2026-11-08",
+        "clips": 1,
+        "small_creator_clips": 1,
+        "clip_views": 2500000,
+        "expected_clips": 0.14,
+        "anomaly_z": 0.86,
+        "early_score": 24
+      },
+      {
+        "week": "2026-11-15",
+        "clips": 0,
+        "small_creator_clips": 0,
+        "clip_views": 0,
+        "expected_clips": 0.4,
+        "anomaly_z": -0.4,
+        "early_score": 0
+      },
+      {
+        "week": "2026-11-22",
+        "clips": 0,
+        "small_creator_clips": 0,
+        "clip_views": 0,
+        "expected_clips": 0.28,
+        "anomaly_z": -0.28,
+        "early_score": 0
+      },
+      {
+        "week": "2026-11-29",
+        "clips": 0,
+        "small_creator_clips": 0,
+        "clip_views": 0,
+        "expected_clips": 0.2,
+        "anomaly_z": -0.2,
+        "early_score": 0
+      },
+      {
+        "week": "2026-12-06",
+        "clips": 0,
+        "small_creator_clips": 0,
+        "clip_views": 0,
+        "expected_clips": 0.14,
+        "anomaly_z": -0.14,
+        "early_score": 0
+      },
+      {
+        "week": "2026-12-13",
+        "clips": 0,
+        "small_creator_clips": 0,
+        "clip_views": 0,
+        "expected_clips": 0.1,
+        "anomaly_z": -0.1,
+        "early_score": 0
+      }
+    ],
     "signals": [],
-    "example_posts": []
+    "example_posts": [
+      {
+        "post_id": "7707036361940929814",
+        "url": "https://www.tiktok.com/player/v1/7707036361940929814",
+        "created_date": "2026-11-11",
+        "views": 2500000,
+        "creator_bucket": "<10k"
+      },
+      {
+        "post_id": "7473888035025751318",
+        "url": "https://www.tiktok.com/player/v1/7473888035025751318",
+        "created_date": "2025-02-21",
+        "views": 2200000,
+        "creator_bucket": "500k+"
+      },
+      {
+        "post_id": "7694941784484367638",
+        "url": "https://www.tiktok.com/player/v1/7694941784484367638",
+        "created_date": "2026-10-10",
+        "views": 1200000,
+        "creator_bucket": "500k+"
+      },
+      {
+        "post_id": "7479542442128051478",
+        "url": "https://www.tiktok.com/player/v1/7479542442128051478",
+        "created_date": "2025-03-08",
+        "views": 922100,
+        "creator_bucket": "500k+"
+      },
+      {
+        "post_id": "7479479704936893751",
+        "url": "https://www.tiktok.com/player/v1/7479479704936893751",
+        "created_date": "2025-03-08",
+        "views": 878700,
+        "creator_bucket": "<10k"
+      },
+      {
+        "post_id": "7553735564705418518",
+        "url": "https://www.tiktok.com/player/v1/7553735564705418518",
+        "created_date": "2025-10-01",
+        "views": 874700,
+        "creator_bucket": "50k-500k"
+      }
+    ]
   },
   "POST /plan": {
     "track_id": "track-1",

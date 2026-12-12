@@ -68,7 +68,10 @@ async function Content({ params }: { params: Promise<{ id: string }> }) {
       {empty ? (
         <Card>
           <CardContent className="py-8 text-center text-muted-foreground">
-            Nu avem încă sunetele acestei piese. Se colectează cu{" "}
+            {t.sounds_count > 0
+              ? `Am găsit ${t.sounds_count} sunete ale piesei, dar clipurile nu au fost încă colectate. `
+              : "Nu am găsit încă sunetele acestei piese pe TikTok. "}
+            Se colectează cu{" "}
             <code className="font-mono text-xs">backend/pipeline/colecteaza_radar.py</code>.
           </CardContent>
         </Card>

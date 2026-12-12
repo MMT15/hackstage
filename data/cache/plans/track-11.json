@@ -1,0 +1,36 @@
+{
+  "track_id": "track-11",
+  "headline": "Rampampam (Minelli, 2021) e liniștită pe TikTok: nicio alertă, zero clipuri noi în ultimele 6 săptămâni, așa că nu activăm campanie, doar monitorizăm și pregătim terenul.",
+  "situation": "Stare: quiet, fără alerte și fără semnale. Scor early 0, anomalie z 0. Pe toate cele 8 sunete urmărite sunt 716.830 de clipuri în total, cu partea neoficială la 0,12. Sunetele oficiale principale au 318.877 și 309.299 de clipuri, iar cele mai mari remixuri neoficiale (Ferki Remix, două încărcări) au 35.889 și 35.432. Toate sunetele au 0 clipuri recente. În ultimele 6 săptămâni (2026-11-08 → 2026-12-13) au fost 0 clipuri pe săptămână, cu 0 așteptate. Istoricul piesei e mare, dar activitatea curentă e nulă, deci acum nu există eșantion din care să tragem concluzii.",
+  "actions": [
+    {
+      "who": "marketing",
+      "what": "Păstrăm piesa în radar cu verificare săptămânală a clipurilor recente pe toate cele 8 sunete. Prag de acțiune: orice săptămână cu clipuri peste zero și z pozitiv semnificativ (alertă B), sau un sunet neoficial cu mai multe clipuri recente decât cele oficiale (alertă C).",
+      "when": "săptămânal, începând de azi"
+    },
+    {
+      "who": "label",
+      "what": "Verificăm că sunetele oficiale (inclusiv French Version) sunt corect atribuite și ușor de găsit pe TikTok. Dacă apare o alertă, vrem să trimitem fanii spre un singur sunet oficial principal.",
+      "when": "în 7 zile"
+    },
+    {
+      "who": "label",
+      "what": "Clarificăm statutul drepturilor pe remixurile neoficiale (Ferki, Vadim Adamov & Hardphol, Kean Dysso), ca să știm dinainte cum reacționăm dacă unul dintre ele repornește.",
+      "when": "în 14 zile"
+    },
+    {
+      "who": "artist",
+      "what": "Fără efort dedicat acum. Minelli poate posta cel mult un clip organic cu piesa, ca test, fără buget.",
+      "when": "opțional, în următoarele 2 săptămâni"
+    }
+  ],
+  "artist_video": {
+    "idea": "Clip simplu și autentic: Minelli își amintește de piesă din 2021 și o fredonează spontan, invitând oamenii să-i arate clipurile lor vechi cu ea. E un test fără buget, nu o campanie.",
+    "hook": "Primele 3 secunde: Minelli direct la cameră, cu textul pe ecran „Mai știți asta?”, apoi pornește piesa."
+  },
+  "sound_to_push": "Sunetul oficial „Rampampam” creat pe 2021-03-15, cel mai folosit (318.877 de clipuri). Concentrăm orice postare pe el ca să nu fragmentăm audiența. Momentan nu îl promovăm activ, pentru că nu există activitate recentă care să justifice asta.",
+  "risks": "Cu zero clipuri recente nu avem date pentru o decizie, iar a investi acum ar însemna să ghicim („păcănea”). Dacă piesa repornește printr-un remix de fan (de ex. Ferki), drepturile pe acel remix nu sunt ale noastre, deci nu putem pur și simplu să-l preluăm.",
+  "generated_by_ai": true,
+  "cached": false,
+  "_key": "Rampampam|Minelli|2026-12-13|[]"
+}

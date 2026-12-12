@@ -128,32 +128,53 @@ def artist_keys(artist: str) -> list[str]:
     return [p.strip() for p in parts if len(p.strip()) >= 3]
 
 
+ORIGINAL_PREFIXES = ("original sound", "sunet original", "son original", "sonido original", "оригинальный звук")
+MODIFIED_WORDS = ("sped up", "speed up", "slowed", "nightcore", "reverb", "remix", "8d", "bass boost", "mashup", "cover")
+
+
+def matches_title(sound_title: str, track_title: str) -> bool:
+    """Sunetul e al piesei dacă titlul lui ÎNCEPE cu titlul piesei („UP” da, „Sun Is Up” nu; „X (sped up)” da)."""
+    clean = lambda s: re.sub(r"[^a-z0-9 ]+", " ", fold(s)).split()  # noqa: E731
+    t, k = clean(sound_title), clean(track_title)
+    return bool(k) and t[: len(k)] == k
+
+
 def classify_sound(title: str, author: str, track: dict, original_flag: bool) -> tuple[str, bool]:
-    """(kind, is_official). Oficial = urcat de artist/label, cu titlul piesei, fără sped up/remix."""
+    """(kind, is_official). Oficial = urcat de artistul piesei, cu titlul piesei, fără sped up/remix."""
     t, a = fold(title), fold(author)
     by_artist = any(k in a for k in artist_keys(track["artist"])) or "global records" in a
-    modified = any(w in t for w in ("sped up", "speed up", "slowed", "nightcore", "reverb", "remix", "8d", "bass boost"))
-    if modified:
+    if any(w in t for w in MODIFIED_WORDS):
         return "remix", False
-    if original_flag or t.startswith(("original sound", "sunet original", "son original", "sonido original")):
-        return "original_sound", by_artist and fold(track["title"]) in t
+    if original_flag or t.startswith(ORIGINAL_PREFIXES):
+        return "original_sound", False
     if by_artist:
         return "official", True
-    if fold(track["title"]) in t:
-        return "other", False  # piesa urcată de altcineva, cu titlul ei
-    return "other", False
+    return "other", False  # piesa urcată de alt cont, cu titlul ei
+
+
+def belongs_to_track(title: str, kind: str, created: date | None, track: dict) -> bool:
+    """Regula (D20): păstrăm doar sunetele cu titlul piesei, create cel devreme cu 60 de zile înainte de lansare.
+
+    Căutarea TikTok întoarce și alte piese ale artistului și „original sound”-uri fără legătură sigură cu piesa.
+    Un „original sound” fără titlul piesei nu poate fi atribuit sigur, deci NU îl numărăm (ar da alerte C false).
+    """
+    if not matches_title(title, track["title"]):
+        return False
+    if created and track.get("release_date"):
+        if created < date.fromisoformat(track["release_date"]) - timedelta(days=60):
+            return False  # sunet mai vechi decât piesa: alt cântec cu același titlu
+    return True
 
 
 def public_sound_title(title: str, kind: str, official: bool) -> str:
     """Titlurile „original sound - <username>” conțin un username: îl scoatem (GDPR)."""
-    if not official and fold(title).startswith(("original sound", "sunet original", "son original", "sonido original")):
+    if not official and fold(title).startswith(ORIGINAL_PREFIXES):
         return "original sound (fan)"
     return title
 
 
 def load_sounds(track: dict) -> list[dict]:
     sounds: dict[str, dict] = {}
-    title_key = fold(track["title"])
     for row in load_raw(f"radar_sunete__{track['id']}.json"):
         sid = str(row.get("soundId") or row.get("musicId") or "")
         if not sid:
@@ -161,14 +182,14 @@ def load_sounds(track: dict) -> list[dict]:
         title = row.get("soundTitle") or row.get("musicName") or ""
         author = row.get("soundAuthor") or row.get("musicAuthor") or ""
         kind, official = classify_sound(title, author, track, bool(row.get("soundIsOriginal") or row.get("musicOriginal")))
-        # Ținem doar sunetele care țin de piesă: oficiale, sau cu titlul piesei, sau „original sound” găsite la căutarea piesei.
-        if not official and title_key not in fold(title) and kind != "original_sound":
-            continue
         created = sound_created(sid)
+        if not belongs_to_track(title, kind, created, track):
+            continue
         sounds[sid] = {
             "sound_id": sid,
             "title": public_sound_title(title, kind, official),
-            "author": author if official else "fan (anonim)",
+            # Autorii neoficiali pot fi persoane private: nu le publicăm numele (GDPR).
+            "author": author if official else "alt cont (anonim)",
             "kind": kind,
             "is_official": official,
             "created_date": created.isoformat() if created else None,
@@ -291,6 +312,13 @@ def build_track(track: dict, as_of: date) -> dict:
         return base
     by_id = {s["sound_id"]: s for s in sounds}
     clips = load_clips(track, by_id)
+    if not clips:
+        # Sunetele există, dar clipurile nu au fost colectate: NU spunem „liniște”, pentru că n-am măsurat.
+        total = sum(s["videos"] or 0 for s in sounds)
+        unofficial_total = sum(s["videos"] or 0 for s in sounds if not s["is_official"])
+        return {**base, "sounds_count": len(sounds), "total_videos": total, "sounds": sounds,
+                "unofficial_share": round(unofficial_total / total, 2) if total else None,
+                "_sample": {"clips": 0, "audience_clips": 0, "region": track.get("region", "RO")}}
     region = track.get("region", "RO")
     audience = [c for c in clips if c["is_ro"]] if region == "RO" else clips
     official_ids = {s["sound_id"] for s in sounds if s["is_official"]}

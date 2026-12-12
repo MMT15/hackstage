@@ -222,7 +222,7 @@ Lista pieselor din catalog, sortată: întâi cele cu alertă, apoi după `early
   }
 ]
 ```
-- `status`: `"alert"` (cel puțin o alertă), `"watch"` (semnal, sub prag), `"quiet"` sau `"no_data"` (n-am găsit sunete).
+- `status`: `"alert"` (cel puțin o alertă), `"watch"` (semnal, sub prag), `"quiet"` sau `"no_data"` (n-am găsit sunete SAU n-am colectat clipuri: nu putem spune nimic; `sounds_count` arată dacă sunetele există).
 - `alerts`: listă (o piesă poate avea și A, și C); goală dacă nu e alertă.
 - `anomaly_z`: cât de neobișnuită e ultima săptămână față de ritmul normal al piesei (abateri standard), sau `null`.
 - `unofficial_share`: ce parte din clipuri sunt pe sunete neoficiale (0–1).

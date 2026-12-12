@@ -10,7 +10,7 @@ Doi pași (fiecare arată întâi planul și costul; cheltuie credit DOAR cu --r
 Apoi:  python backend/pipeline/radar.py
 
 Ce sunete aleg pentru clipuri (regulă fixă, înainte să vedem rezultatul): pentru fiecare piesă sunetul oficial
-cel mai folosit și sunetele neoficiale create în ultimele 180 de zile, cele mai folosite. Peste --max, întâi
+cel mai folosit și sunetele neoficiale create în ultimele 180 de zile, cele mai folosite (minim 500 de clipuri pe sunet). Peste --max, întâi
 neoficialele recente (acolo apare alerta C), apoi oficialele pieselor noi, apoi restul.
 GDPR: data/raw/ conține username-uri. Rămâne doar local (în .gitignore); radar.py le anonimizează.
 """
@@ -27,7 +27,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 from dotenv import load_dotenv  # noqa: E402
 
 from backend.pipeline.colecteaza import run_actor  # noqa: E402
-from backend.pipeline.radar import CATALOG, RAW, classify_sound, load_raw, sound_created, track_age_years  # noqa: E402
+from backend.pipeline.radar import CATALOG, RAW, belongs_to_track, classify_sound, load_raw, sound_created, track_age_years  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 load_dotenv(ROOT / ".env")
@@ -35,6 +35,7 @@ load_dotenv(ROOT / ".env")
 SOUND_ACTOR, SOUND_COST = "coregent~tiktok-sound-music-scraper", 0.07
 CLIP_ACTOR, CLIP_COST = "xmolodtsov~tiktok-sound-scraper", 0.30
 RECENT_DAYS = 180
+MIN_USES = 500  # sub atâtea clipuri pe sunet nu merită 0,30$: n-avem ce măsura
 
 
 def sound_job(track: dict) -> dict:
@@ -49,7 +50,7 @@ def clip_job(sound_id: str) -> dict:
     return {"musics": [sound_id], "resultsPerPage": 100, "maxItems": 100, "proxyConfiguration": {"useApifyProxy": True}}
 
 
-def pick_sounds(catalog: list[dict], limit: int) -> list[tuple[int, str, str, str]]:
+def pick_sounds(catalog: list[dict], limit: int) -> list[tuple]:
     """(prioritate, track_id, sound_id, motiv), în ordinea în care merită cheltuit creditul."""
     today = date.today()
     picks = []
@@ -64,16 +65,20 @@ def pick_sounds(catalog: list[dict], limit: int) -> list[tuple[int, str, str, st
                 continue
             kind, official = classify_sound(r.get("soundTitle") or "", r.get("soundAuthor") or "", track,
                                             bool(r.get("soundIsOriginal")))
+            if not belongs_to_track(r.get("soundTitle") or "", kind, sound_created(sid), track):
+                continue
             sounds.append((sid, official, int(r.get("soundUsageCount") or 0), sound_created(sid)))
+        sounds = [s for s in sounds if s[2] >= MIN_USES]
         official = sorted((s for s in sounds if s[1]), key=lambda s: -s[2])[:1]
         recent_unofficial = sorted((s for s in sounds if not s[1] and s[3] and s[3] >= today - timedelta(days=RECENT_DAYS)),
                                    key=lambda s: -s[2])[:2]
         age = track_age_years(track, today) or 99
         for s in recent_unofficial:
-            picks.append((0, track["id"], s[0], f"neoficial recent, {s[2]:,} clipuri"))
+            picks.append((0, -s[2], track["id"], s[0], f"neoficial recent, {s[2]:,} clipuri"))
         for s in official:
-            picks.append((1 if age <= 2 else 2, track["id"], s[0], f"oficial, {s[2]:,} clipuri"))
-    picks.sort(key=lambda p: p[0])
+            picks.append((1 if age <= 2 else 2, -s[2], track["id"], s[0], f"oficial, {s[2]:,} clipuri"))
+    picks.sort(key=lambda p: (p[0], p[1]))
+    picks = [p[:1] + p[2:] for p in picks]
     done = {p.name for p in RAW.glob("radar_clipuri__*.json")} if RAW.exists() else set()
     return [p for p in picks if f"radar_clipuri__{p[1]}__{p[2]}.json" not in done][:limit]
 

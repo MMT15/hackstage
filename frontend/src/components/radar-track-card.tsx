@@ -34,7 +34,11 @@ export function RadarTrackCard({ track }: { track: RadarSummary }) {
             </div>
           )}
           {empty ? (
-            <p className="text-sm text-muted-foreground">Sunetele piesei nu au fost încă colectate.</p>
+            <p className="text-sm text-muted-foreground">
+              {track.sounds_count > 0
+                ? `${track.sounds_count} sunete găsite; clipurile nu au fost încă colectate, deci nu putem spune nimic.`
+                : "Nu am găsit încă sunetele piesei pe TikTok."}
+            </p>
           ) : (
             <>
               <Sparkline data={track.sparkline} id={track.track_id} />

@@ -1,0 +1,2868 @@
+{
+  "generated_at": "2026-12-13T00:34:44",
+  "data_as_of": "2026-12-13",
+  "tracks": [
+    {
+      "track_id": "track-7",
+      "title": "Cel mai fericit de pe pământ",
+      "artist": "rareș",
+      "year": 2025,
+      "status": "quiet",
+      "alerts": [],
+      "early_score": 21,
+      "anomaly_z": 0.58,
+      "sounds_count": 13,
+      "total_videos": 151264,
+      "unofficial_share": 0.0,
+      "sparkline": [
+        {
+          "date": "2026-10-25",
+          "value": 0
+        },
+        {
+          "date": "2026-11-01",
+          "value": 0
+        },
+        {
+          "date": "2026-11-08",
+          "value": 0
+        },
+        {
+          "date": "2026-11-15",
+          "value": 1
+        },
+        {
+          "date": "2026-11-22",
+          "value": 1
+        },
+        {
+          "date": "2026-11-29",
+          "value": 0
+        },
+        {
+          "date": "2026-12-06",
+          "value": 1
+        },
+        {
+          "date": "2026-12-13",
+          "value": 0
+        }
+      ],
+      "data_as_of": "2026-12-13",
+      "explanation": null,
+      "sounds": [
+        {
+          "sound_id": "7481750359778528022",
+          "title": "Cel mai fericit de pe pǎmânt",
+          "author": "rares",
+          "kind": "official",
+          "is_official": true,
+          "created_date": "2025-03-14",
+          "videos": 91858,
+          "recent_clips": 1
+        },
+        {
+          "sound_id": "7488970080795215873",
+          "title": "Cel mai fericit de pe pǎmânt",
+          "author": "rares",
+          "kind": "official",
+          "is_official": true,
+          "created_date": "2025-04-03",
+          "videos": 59032,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "7507216657166714896",
+          "title": "Cel mai fericit de pe pământ - Remix",
+          "author": "alt cont (anonim)",
+          "kind": "remix",
+          "is_official": false,
+          "created_date": "2025-05-22",
+          "videos": 333,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "7573664024412899344",
+          "title": "Cel mai fericit de pe pământ - Xmas Edition",
+          "author": "rares",
+          "kind": "official",
+          "is_official": true,
+          "created_date": "2025-11-17",
+          "videos": 21,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "7510557125863065601",
+          "title": "Cel mai fericit de pe pământ - Remix",
+          "author": "alt cont (anonim)",
+          "kind": "remix",
+          "is_official": false,
+          "created_date": "2025-05-31",
+          "videos": 10,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "7507286596346120209",
+          "title": "Cel mai fericit de pe pământ - Extended Remix",
+          "author": "alt cont (anonim)",
+          "kind": "remix",
+          "is_official": false,
+          "created_date": "2025-05-22",
+          "videos": 4,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "7510560143903508497",
+          "title": "Cel mai fericit de pe pământ - Remix",
+          "author": "alt cont (anonim)",
+          "kind": "remix",
+          "is_official": false,
+          "created_date": "2025-05-31",
+          "videos": 2,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "7500339746310539265",
+          "title": "cel mai fericit de pe pamant",
+          "author": "alt cont (anonim)",
+          "kind": "other",
+          "is_official": false,
+          "created_date": "2025-05-03",
+          "videos": 2,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "7510557778029611024",
+          "title": "Cel mai fericit de pe pământ - Remix",
+          "author": "alt cont (anonim)",
+          "kind": "remix",
+          "is_official": false,
+          "created_date": "2025-05-31",
+          "videos": 1,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "7530807997749692432",
+          "title": "cel mai fericit de pe pamant",
+          "author": "alt cont (anonim)",
+          "kind": "other",
+          "is_official": false,
+          "created_date": "2025-07-25",
+          "videos": 1,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "7500339959116597264",
+          "title": "cel mai fericit de pe pamant",
+          "author": "alt cont (anonim)",
+          "kind": "other",
+          "is_official": false,
+          "created_date": "2025-05-03",
+          "videos": null,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "7500339613363783681",
+          "title": "cel mai fericit de pe pamant",
+          "author": "alt cont (anonim)",
+          "kind": "other",
+          "is_official": false,
+          "created_date": "2025-05-03",
+          "videos": null,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "7500340150599223312",
+          "title": "cel mai fericit de pe pamant",
+          "author": "alt cont (anonim)",
+          "kind": "other",
+          "is_official": false,
+          "created_date": "2025-05-03",
+          "videos": null,
+          "recent_clips": 0
+        }
+      ],
+      "timeline": [
+        {
+          "week": "2026-06-21",
+          "clips": 1,
+          "small_creator_clips": 1,
+          "clip_views": 75600,
+          "expected_clips": 0.54,
+          "anomaly_z": 0.46,
+          "early_score": 3
+        },
+        {
+          "week": "2026-06-28",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.67,
+          "anomaly_z": -0.67,
+          "early_score": 0
+        },
+        {
+          "week": "2026-07-05",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.47,
+          "anomaly_z": -0.47,
+          "early_score": 0
+        },
+        {
+          "week": "2026-07-12",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.33,
+          "anomaly_z": -0.33,
+          "early_score": 0
+        },
+        {
+          "week": "2026-07-19",
+          "clips": 2,
+          "small_creator_clips": 2,
+          "clip_views": 93919,
+          "expected_clips": 0.23,
+          "anomaly_z": 1.77,
+          "early_score": 18
+        },
+        {
+          "week": "2026-07-26",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.76,
+          "anomaly_z": -0.76,
+          "early_score": 0
+        },
+        {
+          "week": "2026-08-02",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.53,
+          "anomaly_z": -0.53,
+          "early_score": 0
+        },
+        {
+          "week": "2026-08-09",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.37,
+          "anomaly_z": -0.37,
+          "early_score": 0
+        },
+        {
+          "week": "2026-08-16",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.26,
+          "anomaly_z": -0.26,
+          "early_score": 0
+        },
+        {
+          "week": "2026-08-23",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.18,
+          "anomaly_z": -0.18,
+          "early_score": 0
+        },
+        {
+          "week": "2026-08-30",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.13,
+          "anomaly_z": -0.13,
+          "early_score": 0
+        },
+        {
+          "week": "2026-09-06",
+          "clips": 1,
+          "small_creator_clips": 1,
+          "clip_views": 9297,
+          "expected_clips": 0.09,
+          "anomaly_z": 0.91,
+          "early_score": 9
+        },
+        {
+          "week": "2026-09-13",
+          "clips": 2,
+          "small_creator_clips": 2,
+          "clip_views": 224800,
+          "expected_clips": 0.36,
+          "anomaly_z": 1.64,
+          "early_score": 16
+        },
+        {
+          "week": "2026-09-20",
+          "clips": 1,
+          "small_creator_clips": 1,
+          "clip_views": 13500,
+          "expected_clips": 0.85,
+          "anomaly_z": 0.15,
+          "early_score": 1
+        },
+        {
+          "week": "2026-09-27",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.9,
+          "anomaly_z": -0.9,
+          "early_score": 0
+        },
+        {
+          "week": "2026-10-04",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.63,
+          "anomaly_z": -0.63,
+          "early_score": 0
+        },
+        {
+          "week": "2026-10-11",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.44,
+          "anomaly_z": -0.44,
+          "early_score": 0
+        },
+        {
+          "week": "2026-10-18",
+          "clips": 1,
+          "small_creator_clips": 0,
+          "clip_views": 41200,
+          "expected_clips": 0.31,
+          "anomaly_z": 0.69,
+          "early_score": 8
+        },
+        {
+          "week": "2026-10-25",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.52,
+          "anomaly_z": -0.52,
+          "early_score": 0
+        },
+        {
+          "week": "2026-11-01",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.36,
+          "anomaly_z": -0.36,
+          "early_score": 0
+        },
+        {
+          "week": "2026-11-08",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.25,
+          "anomaly_z": -0.25,
+          "early_score": 0
+        },
+        {
+          "week": "2026-11-15",
+          "clips": 1,
+          "small_creator_clips": 0,
+          "clip_views": 137900,
+          "expected_clips": 0.18,
+          "anomaly_z": 0.82,
+          "early_score": 9
+        },
+        {
+          "week": "2026-11-22",
+          "clips": 1,
+          "small_creator_clips": 1,
+          "clip_views": 58300,
+          "expected_clips": 0.42,
+          "anomaly_z": 0.58,
+          "early_score": 6
+        },
+        {
+          "week": "2026-11-29",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.6,
+          "anomaly_z": -0.6,
+          "early_score": 0
+        },
+        {
+          "week": "2026-12-06",
+          "clips": 1,
+          "small_creator_clips": 1,
+          "clip_views": 137000,
+          "expected_clips": 0.42,
+          "anomaly_z": 0.58,
+          "early_score": 21
+        },
+        {
+          "week": "2026-12-13",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.59,
+          "anomaly_z": -0.59,
+          "early_score": 0
+        }
+      ],
+      "signals": [
+        {
+          "key": "small_creator_breakout",
+          "label": "Creator mic cu views mari",
+          "value": "6.342 followeri → 137.000 views",
+          "date": "2026-12-10",
+          "weight": 0.3
+        }
+      ],
+      "example_posts": [
+        {
+          "post_id": "7717638906807717142",
+          "url": "https://www.tiktok.com/player/v1/7717638906807717142",
+          "created_date": "2026-12-10",
+          "views": 137000,
+          "creator_bucket": "<10k"
+        }
+      ],
+      "_sample": {
+        "clips": 100,
+        "audience_clips": 42,
+        "region": "RO"
+      }
+    },
+    {
+      "track_id": "track-1",
+      "title": "Să nu uiți cât te-am iubit",
+      "artist": "Irina Rimes",
+      "year": 2025,
+      "status": "quiet",
+      "alerts": [],
+      "early_score": 0,
+      "anomaly_z": -0.1,
+      "sounds_count": 2,
+      "total_videos": 39593,
+      "unofficial_share": 0.0,
+      "sparkline": [
+        {
+          "date": "2026-10-25",
+          "value": 0
+        },
+        {
+          "date": "2026-11-01",
+          "value": 0
+        },
+        {
+          "date": "2026-11-08",
+          "value": 1
+        },
+        {
+          "date": "2026-11-15",
+          "value": 0
+        },
+        {
+          "date": "2026-11-22",
+          "value": 0
+        },
+        {
+          "date": "2026-11-29",
+          "value": 0
+        },
+        {
+          "date": "2026-12-06",
+          "value": 0
+        },
+        {
+          "date": "2026-12-13",
+          "value": 0
+        }
+      ],
+      "data_as_of": "2026-12-13",
+      "explanation": null,
+      "sounds": [
+        {
+          "sound_id": "7470219209975498753",
+          "title": "Să nu uiți cât te-am iubit",
+          "author": "Irina Rimes",
+          "kind": "official",
+          "is_official": true,
+          "created_date": "2025-02-11",
+          "videos": 39575,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "7481663644969453569",
+          "title": "Să nu uiți cât te-am iubit - Live Piano Version",
+          "author": "Irina Rimes",
+          "kind": "official",
+          "is_official": true,
+          "created_date": "2025-03-14",
+          "videos": 18,
+          "recent_clips": 0
+        }
+      ],
+      "timeline": [
+        {
+          "week": "2026-06-21",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.04,
+          "anomaly_z": -0.04,
+          "early_score": 0
+        },
+        {
+          "week": "2026-06-28",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.02,
+          "anomaly_z": -0.02,
+          "early_score": 0
+        },
+        {
+          "week": "2026-07-05",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.02,
+          "anomaly_z": -0.02,
+          "early_score": 0
+        },
+        {
+          "week": "2026-07-12",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.01,
+          "anomaly_z": -0.01,
+          "early_score": 0
+        },
+        {
+          "week": "2026-07-19",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.01,
+          "anomaly_z": -0.01,
+          "early_score": 0
+        },
+        {
+          "week": "2026-07-26",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.01,
+          "anomaly_z": -0.01,
+          "early_score": 0
+        },
+        {
+          "week": "2026-08-02",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-08-09",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-08-16",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-08-23",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-08-30",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-09-06",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-09-13",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-09-20",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-09-27",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-10-04",
+          "clips": 2,
+          "small_creator_clips": 1,
+          "clip_views": 1788800,
+          "expected_clips": 0.0,
+          "anomaly_z": 2.0,
+          "early_score": 35
+        },
+        {
+          "week": "2026-10-11",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.6,
+          "anomaly_z": -0.6,
+          "early_score": 0
+        },
+        {
+          "week": "2026-10-18",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.42,
+          "anomaly_z": -0.42,
+          "early_score": 0
+        },
+        {
+          "week": "2026-10-25",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.29,
+          "anomaly_z": -0.29,
+          "early_score": 0
+        },
+        {
+          "week": "2026-11-01",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.21,
+          "anomaly_z": -0.21,
+          "early_score": 0
+        },
+        {
+          "week": "2026-11-08",
+          "clips": 1,
+          "small_creator_clips": 1,
+          "clip_views": 2500000,
+          "expected_clips": 0.14,
+          "anomaly_z": 0.86,
+          "early_score": 24
+        },
+        {
+          "week": "2026-11-15",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.4,
+          "anomaly_z": -0.4,
+          "early_score": 0
+        },
+        {
+          "week": "2026-11-22",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.28,
+          "anomaly_z": -0.28,
+          "early_score": 0
+        },
+        {
+          "week": "2026-11-29",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.2,
+          "anomaly_z": -0.2,
+          "early_score": 0
+        },
+        {
+          "week": "2026-12-06",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.14,
+          "anomaly_z": -0.14,
+          "early_score": 0
+        },
+        {
+          "week": "2026-12-13",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.1,
+          "anomaly_z": -0.1,
+          "early_score": 0
+        }
+      ],
+      "signals": [],
+      "example_posts": [
+        {
+          "post_id": "7707036361940929814",
+          "url": "https://www.tiktok.com/player/v1/7707036361940929814",
+          "created_date": "2026-11-11",
+          "views": 2500000,
+          "creator_bucket": "<10k"
+        },
+        {
+          "post_id": "7473888035025751318",
+          "url": "https://www.tiktok.com/player/v1/7473888035025751318",
+          "created_date": "2025-02-21",
+          "views": 2200000,
+          "creator_bucket": "500k+"
+        },
+        {
+          "post_id": "7694941784484367638",
+          "url": "https://www.tiktok.com/player/v1/7694941784484367638",
+          "created_date": "2026-10-10",
+          "views": 1200000,
+          "creator_bucket": "500k+"
+        },
+        {
+          "post_id": "7479542442128051478",
+          "url": "https://www.tiktok.com/player/v1/7479542442128051478",
+          "created_date": "2025-03-08",
+          "views": 922100,
+          "creator_bucket": "500k+"
+        },
+        {
+          "post_id": "7479479704936893751",
+          "url": "https://www.tiktok.com/player/v1/7479479704936893751",
+          "created_date": "2025-03-08",
+          "views": 878700,
+          "creator_bucket": "<10k"
+        },
+        {
+          "post_id": "7553735564705418518",
+          "url": "https://www.tiktok.com/player/v1/7553735564705418518",
+          "created_date": "2025-10-01",
+          "views": 874700,
+          "creator_bucket": "50k-500k"
+        }
+      ],
+      "_sample": {
+        "clips": 100,
+        "audience_clips": 31,
+        "region": "RO"
+      }
+    },
+    {
+      "track_id": "track-8",
+      "title": "Îmi place când",
+      "artist": "Lazy Ed & Mario",
+      "year": 2025,
+      "status": "quiet",
+      "alerts": [],
+      "early_score": 0,
+      "anomaly_z": -0.21,
+      "sounds_count": 3,
+      "total_videos": 94512,
+      "unofficial_share": 0.0,
+      "sparkline": [
+        {
+          "date": "2026-10-25",
+          "value": 0
+        },
+        {
+          "date": "2026-11-01",
+          "value": 0
+        },
+        {
+          "date": "2026-11-08",
+          "value": 0
+        },
+        {
+          "date": "2026-11-15",
+          "value": 0
+        },
+        {
+          "date": "2026-11-22",
+          "value": 0
+        },
+        {
+          "date": "2026-11-29",
+          "value": 1
+        },
+        {
+          "date": "2026-12-06",
+          "value": 0
+        },
+        {
+          "date": "2026-12-13",
+          "value": 0
+        }
+      ],
+      "data_as_of": "2026-12-13",
+      "explanation": null,
+      "sounds": [
+        {
+          "sound_id": "7505485613883755286",
+          "title": "Imi place cand ma suna",
+          "author": "Mario",
+          "kind": "official",
+          "is_official": true,
+          "created_date": "2025-05-17",
+          "videos": 92945,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "7509822490530744337",
+          "title": "Îmi place când - From \"Situationship\"",
+          "author": "Lazy Ed & Mario",
+          "kind": "official",
+          "is_official": true,
+          "created_date": "2025-05-29",
+          "videos": 1566,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "7523165299065391105",
+          "title": "Îmi place când - Remix",
+          "author": "alt cont (anonim)",
+          "kind": "remix",
+          "is_official": false,
+          "created_date": "2025-07-04",
+          "videos": 1,
+          "recent_clips": 0
+        }
+      ],
+      "timeline": [
+        {
+          "week": "2026-06-21",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-06-28",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-07-05",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-07-12",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-07-19",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-07-26",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-08-02",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-08-09",
+          "clips": 1,
+          "small_creator_clips": 0,
+          "clip_views": 24100,
+          "expected_clips": 0.0,
+          "anomaly_z": 1.0,
+          "early_score": 10
+        },
+        {
+          "week": "2026-08-16",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.3,
+          "anomaly_z": -0.3,
+          "early_score": 0
+        },
+        {
+          "week": "2026-08-23",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.21,
+          "anomaly_z": -0.21,
+          "early_score": 0
+        },
+        {
+          "week": "2026-08-30",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.15,
+          "anomaly_z": -0.15,
+          "early_score": 0
+        },
+        {
+          "week": "2026-09-06",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.1,
+          "anomaly_z": -0.1,
+          "early_score": 0
+        },
+        {
+          "week": "2026-09-13",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.07,
+          "anomaly_z": -0.07,
+          "early_score": 0
+        },
+        {
+          "week": "2026-09-20",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.05,
+          "anomaly_z": -0.05,
+          "early_score": 0
+        },
+        {
+          "week": "2026-09-27",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.04,
+          "anomaly_z": -0.04,
+          "early_score": 0
+        },
+        {
+          "week": "2026-10-04",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.02,
+          "anomaly_z": -0.02,
+          "early_score": 0
+        },
+        {
+          "week": "2026-10-11",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.02,
+          "anomaly_z": -0.02,
+          "early_score": 0
+        },
+        {
+          "week": "2026-10-18",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.01,
+          "anomaly_z": -0.01,
+          "early_score": 0
+        },
+        {
+          "week": "2026-10-25",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.01,
+          "anomaly_z": -0.01,
+          "early_score": 0
+        },
+        {
+          "week": "2026-11-01",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.01,
+          "anomaly_z": -0.01,
+          "early_score": 0
+        },
+        {
+          "week": "2026-11-08",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-11-15",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-11-22",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-11-29",
+          "clips": 1,
+          "small_creator_clips": 1,
+          "clip_views": 27500,
+          "expected_clips": 0.0,
+          "anomaly_z": 1.0,
+          "early_score": 10
+        },
+        {
+          "week": "2026-12-06",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.3,
+          "anomaly_z": -0.3,
+          "early_score": 0
+        },
+        {
+          "week": "2026-12-13",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.21,
+          "anomaly_z": -0.21,
+          "early_score": 0
+        }
+      ],
+      "signals": [],
+      "example_posts": [
+        {
+          "post_id": "7518825309802646806",
+          "url": "https://www.tiktok.com/player/v1/7518825309802646806",
+          "created_date": "2025-06-22",
+          "views": 6900000,
+          "creator_bucket": "<10k"
+        },
+        {
+          "post_id": "7509178295867444502",
+          "url": "https://www.tiktok.com/player/v1/7509178295867444502",
+          "created_date": "2025-05-27",
+          "views": 2400000,
+          "creator_bucket": "<10k"
+        },
+        {
+          "post_id": "7525133111944875286",
+          "url": "https://www.tiktok.com/player/v1/7525133111944875286",
+          "created_date": "2025-07-09",
+          "views": 668900,
+          "creator_bucket": "<10k"
+        },
+        {
+          "post_id": "7515410461815360790",
+          "url": "https://www.tiktok.com/player/v1/7515410461815360790",
+          "created_date": "2025-06-13",
+          "views": 393500,
+          "creator_bucket": "<10k"
+        },
+        {
+          "post_id": "7512158676807912726",
+          "url": "https://www.tiktok.com/player/v1/7512158676807912726",
+          "created_date": "2025-06-04",
+          "views": 312000,
+          "creator_bucket": "<10k"
+        },
+        {
+          "post_id": "7543268740826172694",
+          "url": "https://www.tiktok.com/player/v1/7543268740826172694",
+          "created_date": "2025-08-27",
+          "views": 309600,
+          "creator_bucket": "<10k"
+        }
+      ],
+      "_sample": {
+        "clips": 100,
+        "audience_clips": 28,
+        "region": "RO"
+      }
+    },
+    {
+      "track_id": "track-11",
+      "title": "Rampampam",
+      "artist": "Minelli",
+      "year": 2021,
+      "status": "quiet",
+      "alerts": [],
+      "early_score": 0,
+      "anomaly_z": -0.0,
+      "sounds_count": 15,
+      "total_videos": 716830,
+      "unofficial_share": 0.12,
+      "sparkline": [
+        {
+          "date": "2026-10-25",
+          "value": 0
+        },
+        {
+          "date": "2026-11-01",
+          "value": 0
+        },
+        {
+          "date": "2026-11-08",
+          "value": 0
+        },
+        {
+          "date": "2026-11-15",
+          "value": 0
+        },
+        {
+          "date": "2026-11-22",
+          "value": 0
+        },
+        {
+          "date": "2026-11-29",
+          "value": 0
+        },
+        {
+          "date": "2026-12-06",
+          "value": 0
+        },
+        {
+          "date": "2026-12-13",
+          "value": 0
+        }
+      ],
+      "data_as_of": "2026-12-13",
+      "explanation": null,
+      "sounds": [
+        {
+          "sound_id": "6939799140717905922",
+          "title": "Rampampam",
+          "author": "Minelli",
+          "kind": "official",
+          "is_official": true,
+          "created_date": "2021-03-15",
+          "videos": 318877,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "6974011129929222146",
+          "title": "Rampampam",
+          "author": "Minelli",
+          "kind": "official",
+          "is_official": true,
+          "created_date": "2021-06-15",
+          "videos": 309299,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "6982881173194196994",
+          "title": "Rampampam - Ferki Remix",
+          "author": "alt cont (anonim)",
+          "kind": "remix",
+          "is_official": false,
+          "created_date": "2021-07-09",
+          "videos": 35889,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "6981850307354216450",
+          "title": "Rampampam (Ferki Remix)",
+          "author": "alt cont (anonim)",
+          "kind": "remix",
+          "is_official": false,
+          "created_date": "2021-07-06",
+          "videos": 35432,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "6955771267681093634",
+          "title": "Rampampam - Vadim Adamov & Hardphol Remix",
+          "author": "alt cont (anonim)",
+          "kind": "remix",
+          "is_official": false,
+          "created_date": "2021-04-27",
+          "videos": 7798,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "6973980385348683777",
+          "title": "Rampampam (French Version)",
+          "author": "Minelli",
+          "kind": "official",
+          "is_official": true,
+          "created_date": "2021-06-15",
+          "videos": 3774,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "6964583390075734018",
+          "title": "Rampampam - Kean Dysso Remix",
+          "author": "alt cont (anonim)",
+          "kind": "remix",
+          "is_official": false,
+          "created_date": "2021-05-21",
+          "videos": 1834,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "6973980708930848769",
+          "title": "Rampampam",
+          "author": "Minelli",
+          "kind": "official",
+          "is_official": true,
+          "created_date": "2021-06-15",
+          "videos": 1504,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "6973980331037460481",
+          "title": "Rampampam (Kean Dysso Remix)",
+          "author": "alt cont (anonim)",
+          "kind": "remix",
+          "is_official": false,
+          "created_date": "2021-06-15",
+          "videos": 1090,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "6958559568058124289",
+          "title": "Rampampam - Filatov & Karas Remix",
+          "author": "alt cont (anonim)",
+          "kind": "remix",
+          "is_official": false,
+          "created_date": "2021-05-04",
+          "videos": 1007,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "6958559596411619329",
+          "title": "Rampampam - French Version",
+          "author": "Minelli",
+          "kind": "official",
+          "is_official": true,
+          "created_date": "2021-05-04",
+          "videos": 314,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "6981850305038141442",
+          "title": "Rampampam (Hayasa G x Kazu Remix)",
+          "author": "alt cont (anonim)",
+          "kind": "remix",
+          "is_official": false,
+          "created_date": "2021-07-06",
+          "videos": 5,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "6982881173764573185",
+          "title": "Rampampam - Get Better Remix",
+          "author": "alt cont (anonim)",
+          "kind": "remix",
+          "is_official": false,
+          "created_date": "2021-07-09",
+          "videos": 5,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "6982881170212816898",
+          "title": "Rampampam - DaWho Remix",
+          "author": "alt cont (anonim)",
+          "kind": "remix",
+          "is_official": false,
+          "created_date": "2021-07-09",
+          "videos": 2,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "7037492509680863234",
+          "title": "Rampampam (Karaoke Version Originally Performed by Minelli)",
+          "author": "alt cont (anonim)",
+          "kind": "other",
+          "is_official": false,
+          "created_date": "2021-12-03",
+          "videos": null,
+          "recent_clips": 0
+        }
+      ],
+      "timeline": [
+        {
+          "week": "2026-06-21",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-06-28",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-07-05",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-07-12",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-07-19",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-07-26",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-08-02",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-08-09",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-08-16",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-08-23",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-08-30",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-09-06",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-09-13",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-09-20",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-09-27",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-10-04",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-10-11",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-10-18",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-10-25",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-11-01",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-11-08",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-11-15",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-11-22",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-11-29",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-12-06",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-12-13",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        }
+      ],
+      "signals": [],
+      "example_posts": [
+        {
+          "post_id": "6993279634565582085",
+          "url": "https://www.tiktok.com/player/v1/6993279634565582085",
+          "created_date": "2021-08-06",
+          "views": 1100000,
+          "creator_bucket": "50k-500k"
+        },
+        {
+          "post_id": "7044582706138696965",
+          "url": "https://www.tiktok.com/player/v1/7044582706138696965",
+          "created_date": "2021-12-22",
+          "views": 952700,
+          "creator_bucket": "50k-500k"
+        }
+      ],
+      "_sample": {
+        "clips": 100,
+        "audience_clips": 2,
+        "region": "RO"
+      }
+    },
+    {
+      "track_id": "track-12",
+      "title": "Up",
+      "artist": "INNA",
+      "year": 2021,
+      "status": "quiet",
+      "alerts": [],
+      "early_score": 0,
+      "anomaly_z": -0.0,
+      "sounds_count": 6,
+      "total_videos": 1938837,
+      "unofficial_share": 0.0,
+      "sparkline": [
+        {
+          "date": "2026-10-25",
+          "value": 0
+        },
+        {
+          "date": "2026-11-01",
+          "value": 0
+        },
+        {
+          "date": "2026-11-08",
+          "value": 0
+        },
+        {
+          "date": "2026-11-15",
+          "value": 0
+        },
+        {
+          "date": "2026-11-22",
+          "value": 0
+        },
+        {
+          "date": "2026-11-29",
+          "value": 0
+        },
+        {
+          "date": "2026-12-06",
+          "value": 0
+        },
+        {
+          "date": "2026-12-13",
+          "value": 0
+        }
+      ],
+      "data_as_of": "2026-12-13",
+      "explanation": null,
+      "sounds": [
+        {
+          "sound_id": "7021922356348061698",
+          "title": "UP",
+          "author": "INNA",
+          "kind": "official",
+          "is_official": true,
+          "created_date": "2021-10-22",
+          "videos": 1834158,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "7023303675854456833",
+          "title": "UP",
+          "author": "INNA",
+          "kind": "official",
+          "is_official": true,
+          "created_date": "2021-10-26",
+          "videos": 103509,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "7089599058158815233",
+          "title": "Up Inna Yuh",
+          "author": "alt cont (anonim)",
+          "kind": "other",
+          "is_official": false,
+          "created_date": "2022-04-23",
+          "videos": 967,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "7075286473435531265",
+          "title": "UP (Kaluma Remix)",
+          "author": "alt cont (anonim)",
+          "kind": "remix",
+          "is_official": false,
+          "created_date": "2022-03-15",
+          "videos": 202,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "7696458647505242118",
+          "title": "Up Inna",
+          "author": "alt cont (anonim)",
+          "kind": "other",
+          "is_official": false,
+          "created_date": "2026-10-14",
+          "videos": 1,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "7415306216312997905",
+          "title": "Up Inna",
+          "author": "alt cont (anonim)",
+          "kind": "other",
+          "is_official": false,
+          "created_date": "2024-09-16",
+          "videos": null,
+          "recent_clips": 0
+        }
+      ],
+      "timeline": [
+        {
+          "week": "2026-06-21",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-06-28",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-07-05",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-07-12",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-07-19",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-07-26",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-08-02",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-08-09",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-08-16",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-08-23",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-08-30",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-09-06",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-09-13",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-09-20",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-09-27",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-10-04",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-10-11",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-10-18",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-10-25",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-11-01",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-11-08",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-11-15",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-11-22",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-11-29",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-12-06",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-12-13",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        }
+      ],
+      "signals": [],
+      "example_posts": [
+        {
+          "post_id": "7245249567350983941",
+          "url": "https://www.tiktok.com/player/v1/7245249567350983941",
+          "created_date": "2023-06-16",
+          "views": 2200000,
+          "creator_bucket": "50k-500k"
+        },
+        {
+          "post_id": "7080450038169750785",
+          "url": "https://www.tiktok.com/player/v1/7080450038169750785",
+          "created_date": "2022-03-29",
+          "views": 1400000,
+          "creator_bucket": "<10k"
+        },
+        {
+          "post_id": "7243278232928210181",
+          "url": "https://www.tiktok.com/player/v1/7243278232928210181",
+          "created_date": "2023-06-11",
+          "views": 628500,
+          "creator_bucket": "500k+"
+        }
+      ],
+      "_sample": {
+        "clips": 100,
+        "audience_clips": 3,
+        "region": "RO"
+      }
+    },
+    {
+      "track_id": "track-13",
+      "title": "Flashbacks",
+      "artist": "INNA",
+      "year": 2020,
+      "status": "quiet",
+      "alerts": [],
+      "early_score": 0,
+      "anomaly_z": -0.0,
+      "sounds_count": 13,
+      "total_videos": 80019,
+      "unofficial_share": 0.01,
+      "sparkline": [
+        {
+          "date": "2026-10-25",
+          "value": 0
+        },
+        {
+          "date": "2026-11-01",
+          "value": 0
+        },
+        {
+          "date": "2026-11-08",
+          "value": 0
+        },
+        {
+          "date": "2026-11-15",
+          "value": 0
+        },
+        {
+          "date": "2026-11-22",
+          "value": 0
+        },
+        {
+          "date": "2026-11-29",
+          "value": 0
+        },
+        {
+          "date": "2026-12-06",
+          "value": 0
+        },
+        {
+          "date": "2026-12-13",
+          "value": 0
+        }
+      ],
+      "data_as_of": "2026-12-13",
+      "explanation": null,
+      "sounds": [
+        {
+          "sound_id": "6899785471476369410",
+          "title": "Flashbacks",
+          "author": "Inna",
+          "kind": "official",
+          "is_official": true,
+          "created_date": "2020-11-27",
+          "videos": 78891,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "6955395580562507778",
+          "title": "Flashbacks - DFM Remix",
+          "author": "alt cont (anonim)",
+          "kind": "remix",
+          "is_official": false,
+          "created_date": "2021-04-26",
+          "videos": 541,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "6938026284920391682",
+          "title": "Flashbacks - Robert Cristian Remix",
+          "author": "alt cont (anonim)",
+          "kind": "remix",
+          "is_official": false,
+          "created_date": "2021-03-10",
+          "videos": 369,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "6971702188653430786",
+          "title": "Flashbacks - Frost & NitugaL Remix",
+          "author": "alt cont (anonim)",
+          "kind": "remix",
+          "is_official": false,
+          "created_date": "2021-06-09",
+          "videos": 58,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "6955395062670821377",
+          "title": "Flashbacks - Asher Remix",
+          "author": "alt cont (anonim)",
+          "kind": "remix",
+          "is_official": false,
+          "created_date": "2021-04-26",
+          "videos": 49,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "6943494532881188865",
+          "title": "Flashbacks - Syde X Nvrmind Remix",
+          "author": "alt cont (anonim)",
+          "kind": "remix",
+          "is_official": false,
+          "created_date": "2021-03-25",
+          "videos": 28,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "6972155769810585602",
+          "title": "Flashbacks - Ilkan Günüç x Emrah Turken Remix",
+          "author": "alt cont (anonim)",
+          "kind": "remix",
+          "is_official": false,
+          "created_date": "2021-06-10",
+          "videos": 28,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "6947963056761374721",
+          "title": "Flashbacks - Suark Remix",
+          "author": "alt cont (anonim)",
+          "kind": "remix",
+          "is_official": false,
+          "created_date": "2021-04-06",
+          "videos": 25,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "6956843307612538882",
+          "title": "Flashbacks - Dj Dark & Mentol Remix",
+          "author": "alt cont (anonim)",
+          "kind": "remix",
+          "is_official": false,
+          "created_date": "2021-04-30",
+          "videos": 12,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "6947963028960708609",
+          "title": "Flashbacks - GLDN, FIVE & LAST 60” Remix",
+          "author": "alt cont (anonim)",
+          "kind": "remix",
+          "is_official": false,
+          "created_date": "2021-04-06",
+          "videos": 6,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "6942922532203595778",
+          "title": "Flashbacks - DJ Tuncay Albayrak Remix",
+          "author": "alt cont (anonim)",
+          "kind": "remix",
+          "is_official": false,
+          "created_date": "2021-03-23",
+          "videos": 6,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "6952962356599080961",
+          "title": "Flashbacks - Danny Burg Remix",
+          "author": "alt cont (anonim)",
+          "kind": "remix",
+          "is_official": false,
+          "created_date": "2021-04-19",
+          "videos": 5,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "6942922534212143105",
+          "title": "Flashbacks - Nomad Digital Remix",
+          "author": "alt cont (anonim)",
+          "kind": "remix",
+          "is_official": false,
+          "created_date": "2021-03-23",
+          "videos": 1,
+          "recent_clips": 0
+        }
+      ],
+      "timeline": [
+        {
+          "week": "2026-06-21",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.15,
+          "anomaly_z": -0.15,
+          "early_score": 0
+        },
+        {
+          "week": "2026-06-28",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.1,
+          "anomaly_z": -0.1,
+          "early_score": 0
+        },
+        {
+          "week": "2026-07-05",
+          "clips": 1,
+          "small_creator_clips": 1,
+          "clip_views": 21900,
+          "expected_clips": 0.07,
+          "anomaly_z": 0.93,
+          "early_score": 9
+        },
+        {
+          "week": "2026-07-12",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.35,
+          "anomaly_z": -0.35,
+          "early_score": 0
+        },
+        {
+          "week": "2026-07-19",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.25,
+          "anomaly_z": -0.25,
+          "early_score": 0
+        },
+        {
+          "week": "2026-07-26",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.17,
+          "anomaly_z": -0.17,
+          "early_score": 0
+        },
+        {
+          "week": "2026-08-02",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.12,
+          "anomaly_z": -0.12,
+          "early_score": 0
+        },
+        {
+          "week": "2026-08-09",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.08,
+          "anomaly_z": -0.08,
+          "early_score": 0
+        },
+        {
+          "week": "2026-08-16",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.06,
+          "anomaly_z": -0.06,
+          "early_score": 0
+        },
+        {
+          "week": "2026-08-23",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.04,
+          "anomaly_z": -0.04,
+          "early_score": 0
+        },
+        {
+          "week": "2026-08-30",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.03,
+          "anomaly_z": -0.03,
+          "early_score": 0
+        },
+        {
+          "week": "2026-09-06",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.02,
+          "anomaly_z": -0.02,
+          "early_score": 0
+        },
+        {
+          "week": "2026-09-13",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.01,
+          "anomaly_z": -0.01,
+          "early_score": 0
+        },
+        {
+          "week": "2026-09-20",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.01,
+          "anomaly_z": -0.01,
+          "early_score": 0
+        },
+        {
+          "week": "2026-09-27",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.01,
+          "anomaly_z": -0.01,
+          "early_score": 0
+        },
+        {
+          "week": "2026-10-04",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-10-11",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-10-18",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-10-25",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-11-01",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-11-08",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-11-15",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-11-22",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-11-29",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-12-06",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-12-13",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        }
+      ],
+      "signals": [],
+      "example_posts": [
+        {
+          "post_id": "7162257951871274242",
+          "url": "https://www.tiktok.com/player/v1/7162257951871274242",
+          "created_date": "2022-11-04",
+          "views": 2100000,
+          "creator_bucket": "10k-50k"
+        },
+        {
+          "post_id": "7109488026375474434",
+          "url": "https://www.tiktok.com/player/v1/7109488026375474434",
+          "created_date": "2022-06-15",
+          "views": 663800,
+          "creator_bucket": "<10k"
+        },
+        {
+          "post_id": "7177434539977886982",
+          "url": "https://www.tiktok.com/player/v1/7177434539977886982",
+          "created_date": "2022-12-15",
+          "views": 325800,
+          "creator_bucket": "10k-50k"
+        },
+        {
+          "post_id": "7322559443609111813",
+          "url": "https://www.tiktok.com/player/v1/7322559443609111813",
+          "created_date": "2024-01-10",
+          "views": 175600,
+          "creator_bucket": "10k-50k"
+        },
+        {
+          "post_id": "7106115407215414529",
+          "url": "https://www.tiktok.com/player/v1/7106115407215414529",
+          "created_date": "2022-06-06",
+          "views": 140500,
+          "creator_bucket": "<10k"
+        },
+        {
+          "post_id": "6967621105506962693",
+          "url": "https://www.tiktok.com/player/v1/6967621105506962693",
+          "created_date": "2021-05-29",
+          "views": 97900,
+          "creator_bucket": "50k-500k"
+        }
+      ],
+      "_sample": {
+        "clips": 100,
+        "audience_clips": 14,
+        "region": "RO"
+      }
+    },
+    {
+      "track_id": "track-2",
+      "title": "I'll Be Waiting",
+      "artist": "INNA & R3HAB",
+      "year": 2025,
+      "status": "no_data",
+      "alerts": [],
+      "early_score": 0,
+      "anomaly_z": null,
+      "sounds_count": 0,
+      "total_videos": 0,
+      "unofficial_share": null,
+      "sparkline": [],
+      "data_as_of": "2026-12-13",
+      "explanation": null,
+      "sounds": [],
+      "timeline": [],
+      "signals": [],
+      "example_posts": []
+    },
+    {
+      "track_id": "track-3",
+      "title": "Mayana",
+      "artist": "INNA & MoBlack",
+      "year": 2025,
+      "status": "no_data",
+      "alerts": [],
+      "early_score": 0,
+      "anomaly_z": null,
+      "sounds_count": 0,
+      "total_videos": 0,
+      "unofficial_share": null,
+      "sparkline": [],
+      "data_as_of": "2026-12-13",
+      "explanation": null,
+      "sounds": [],
+      "timeline": [],
+      "signals": [],
+      "example_posts": []
+    },
+    {
+      "track_id": "track-4",
+      "title": "Nu te mai aștept",
+      "artist": "Alina Eremia",
+      "year": 2023,
+      "status": "no_data",
+      "alerts": [],
+      "early_score": 0,
+      "anomaly_z": null,
+      "sounds_count": 4,
+      "total_videos": 5474,
+      "unofficial_share": 0.01,
+      "sparkline": [],
+      "data_as_of": "2026-12-13",
+      "explanation": null,
+      "sounds": [
+        {
+          "sound_id": "7299878669651281921",
+          "title": "Nu te mai aștept",
+          "author": "Alina Eremia",
+          "kind": "official",
+          "is_official": true,
+          "created_date": "2023-11-10",
+          "videos": 4932,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "7312459196834105345",
+          "title": "Nu te mai aștept - Radio Edit",
+          "author": "Alina Eremia",
+          "kind": "official",
+          "is_official": true,
+          "created_date": "2023-12-14",
+          "videos": 508,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "7312438566448875521",
+          "title": "Nu te mai aștept - Chopin Remix",
+          "author": "alt cont (anonim)",
+          "kind": "remix",
+          "is_official": false,
+          "created_date": "2023-12-14",
+          "videos": 27,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "7312012032042944513",
+          "title": "Nu te mai aștept - Split X DJ Yaang Remix",
+          "author": "alt cont (anonim)",
+          "kind": "remix",
+          "is_official": false,
+          "created_date": "2023-12-13",
+          "videos": 7,
+          "recent_clips": 0
+        }
+      ],
+      "timeline": [],
+      "signals": [],
+      "example_posts": [],
+      "_sample": {
+        "clips": 0,
+        "audience_clips": 0,
+        "region": "RO"
+      }
+    },
+    {
+      "track_id": "track-5",
+      "title": "Dudadu",
+      "artist": "Irina Rimes",
+      "year": 2024,
+      "status": "no_data",
+      "alerts": [],
+      "early_score": 0,
+      "anomaly_z": null,
+      "sounds_count": 3,
+      "total_videos": 10712,
+      "unofficial_share": 0.32,
+      "sparkline": [],
+      "data_as_of": "2026-12-13",
+      "explanation": null,
+      "sounds": [
+        {
+          "sound_id": "7364403103381424144",
+          "title": "Dudadu",
+          "author": "Irina Rimes",
+          "kind": "official",
+          "is_official": true,
+          "created_date": "2024-05-02",
+          "videos": 6338,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "7502493332271499281",
+          "title": "Dudadu - Basstrick Remix",
+          "author": "alt cont (anonim)",
+          "kind": "remix",
+          "is_official": false,
+          "created_date": "2025-05-09",
+          "videos": 3441,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "7385710396207515664",
+          "title": "Dudadu Flip",
+          "author": "Goldcher & Irina Rimes",
+          "kind": "official",
+          "is_official": true,
+          "created_date": "2024-06-29",
+          "videos": 933,
+          "recent_clips": 0
+        }
+      ],
+      "timeline": [],
+      "signals": [],
+      "example_posts": [],
+      "_sample": {
+        "clips": 0,
+        "audience_clips": 0,
+        "region": "RO"
+      }
+    },
+    {
+      "track_id": "track-6",
+      "title": "Totul meu",
+      "artist": "ADI feat. Holy Molly",
+      "year": 2023,
+      "status": "no_data",
+      "alerts": [],
+      "early_score": 0,
+      "anomaly_z": null,
+      "sounds_count": 1,
+      "total_videos": 1,
+      "unofficial_share": 1.0,
+      "sparkline": [],
+      "data_as_of": "2026-12-13",
+      "explanation": null,
+      "sounds": [
+        {
+          "sound_id": "7585175572076496897",
+          "title": "Totul Meu by ADI, Holy Molly - Varianta De Craciun",
+          "author": "alt cont (anonim)",
+          "kind": "other",
+          "is_official": false,
+          "created_date": "2025-12-18",
+          "videos": 1,
+          "recent_clips": 0
+        }
+      ],
+      "timeline": [],
+      "signals": [],
+      "example_posts": [],
+      "_sample": {
+        "clips": 0,
+        "audience_clips": 0,
+        "region": "RO"
+      }
+    },
+    {
+      "track_id": "track-9",
+      "title": "HORA",
+      "artist": "Irina Rimes & Jerry Heil",
+      "year": 2025,
+      "status": "no_data",
+      "alerts": [],
+      "early_score": 0,
+      "anomaly_z": null,
+      "sounds_count": 0,
+      "total_videos": 0,
+      "unofficial_share": null,
+      "sparkline": [],
+      "data_as_of": "2026-12-13",
+      "explanation": null,
+      "sounds": [],
+      "timeline": [],
+      "signals": [],
+      "example_posts": []
+    },
+    {
+      "track_id": "track-10",
+      "title": "Talk To You Later",
+      "artist": "Holy Molly",
+      "year": 2025,
+      "status": "no_data",
+      "alerts": [],
+      "early_score": 0,
+      "anomaly_z": null,
+      "sounds_count": 2,
+      "total_videos": 23,
+      "unofficial_share": 0.0,
+      "sparkline": [],
+      "data_as_of": "2026-12-13",
+      "explanation": null,
+      "sounds": [
+        {
+          "sound_id": "7520421786908542993",
+          "title": "Talk To You Later",
+          "author": "Holy Molly",
+          "kind": "official",
+          "is_official": true,
+          "created_date": "2025-06-27",
+          "videos": 23,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "7524825015767238657",
+          "title": "Talk To You Later",
+          "author": "Holy Molly",
+          "kind": "official",
+          "is_official": true,
+          "created_date": "2025-07-08",
+          "videos": null,
+          "recent_clips": 0
+        }
+      ],
+      "timeline": [],
+      "signals": [],
+      "example_posts": [],
+      "_sample": {
+        "clips": 0,
+        "audience_clips": 0,
+        "region": "RO"
+      }
+    },
+    {
+      "track_id": "track-14",
+      "title": "Sub pielea mea",
+      "artist": "Carla's Dreams",
+      "year": 2016,
+      "status": "no_data",
+      "alerts": [],
+      "early_score": 0,
+      "anomaly_z": null,
+      "sounds_count": 5,
+      "total_videos": 9636,
+      "unofficial_share": 0.15,
+      "sparkline": [],
+      "data_as_of": "2026-12-13",
+      "explanation": null,
+      "sounds": [
+        {
+          "sound_id": "6709397367285614594",
+          "title": "Sub Pielea Mea | #Eroina",
+          "author": "Carla's Dreams",
+          "kind": "official",
+          "is_official": true,
+          "created_date": "2019-07-03",
+          "videos": 8157,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "7060812960163170306",
+          "title": "Sub pielea mea - Midi Culture Remix",
+          "author": "alt cont (anonim)",
+          "kind": "remix",
+          "is_official": false,
+          "created_date": "2022-02-04",
+          "videos": 1164,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "6959183195800406017",
+          "title": "Sub Pielea Mea - Robert Cristian Remix",
+          "author": "alt cont (anonim)",
+          "kind": "remix",
+          "is_official": false,
+          "created_date": "2021-05-06",
+          "videos": 260,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "7060803866468321282",
+          "title": "Sub pielea mea - Adrian Funk Remix",
+          "author": "alt cont (anonim)",
+          "kind": "remix",
+          "is_official": false,
+          "created_date": "2022-02-04",
+          "videos": 33,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "7060812879208908801",
+          "title": "Sub pielea mea - Dj Dark Remix",
+          "author": "alt cont (anonim)",
+          "kind": "remix",
+          "is_official": false,
+          "created_date": "2022-02-04",
+          "videos": 22,
+          "recent_clips": 0
+        }
+      ],
+      "timeline": [],
+      "signals": [],
+      "example_posts": [],
+      "_sample": {
+        "clips": 0,
+        "audience_clips": 0,
+        "region": "RO"
+      }
+    },
+    {
+      "track_id": "track-15",
+      "title": "Shot a friend",
+      "artist": "Holy Molly",
+      "year": 2021,
+      "status": "no_data",
+      "alerts": [],
+      "early_score": 0,
+      "anomaly_z": null,
+      "sounds_count": 3,
+      "total_videos": 1212,
+      "unofficial_share": 0.72,
+      "sparkline": [],
+      "data_as_of": "2026-12-13",
+      "explanation": null,
+      "sounds": [
+        {
+          "sound_id": "7040815502043187202",
+          "title": "Shot a Friend - Cosmo & Skoro x Lion Remix",
+          "author": "alt cont (anonim)",
+          "kind": "remix",
+          "is_official": false,
+          "created_date": "2021-12-12",
+          "videos": 870,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "7019010377031796737",
+          "title": "Shot a friend",
+          "author": "Holy Molly",
+          "kind": "official",
+          "is_official": true,
+          "created_date": "2021-10-14",
+          "videos": 303,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "7070611952413722626",
+          "title": "Shot a friend",
+          "author": "Holy Molly",
+          "kind": "official",
+          "is_official": true,
+          "created_date": "2022-03-02",
+          "videos": 39,
+          "recent_clips": 0
+        }
+      ],
+      "timeline": [],
+      "signals": [],
+      "example_posts": [],
+      "_sample": {
+        "clips": 0,
+        "audience_clips": 0,
+        "region": "RO"
+      }
+    }
+  ]
+}

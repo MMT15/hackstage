@@ -9,6 +9,8 @@ Nu redeschidem o decizie decât dacă echipa cere explicit.
 - **Ritmul normal (ML):** rată Poisson per piesă, medie mobilă exponențială (α = 0,3) învățată doar din săptămânile anterioare; anomalie = scor z. Primele 4 săptămâni doar învață.
 - **Alerte, pe ultimele 2 săptămâni, minim 5 clipuri recente:** A = piesă lansată în ultimii 2 ani (după `release_date`) cu scor early ≥ 60; B = piesă mai veche de 2 ani cu z ≥ 3; C = un sunet neoficial are mai multe clipuri recente decât toate sunetele oficiale.
 - **Scorul early al radarului:** creator mic cu views mari 30% (sub 10k followeri, ≥ 100k views), accelerare 25%, anomalie 30%, parte pe sunete neoficiale 15%.
+- **Ce sunete țin de piesă:** titlul sunetului începe cu titlul piesei și sunetul e creat cel devreme cu 60 de zile înainte de lansare. „Original sound”-urile fără titlul piesei nu se numără (nu le putem atribui sigur; ar da alerte C false). Clipuri cumpărăm doar pe sunete cu minim 500 de clipuri.
+- **Fără clipuri colectate → `no_data`**, nu „liniște”: nu afirmăm ce n-am măsurat.
 - **Public RO:** clipuri cu descriere în română (diacritice sau ≥ 2 cuvinte românești frecvente).
 - **GDPR:** titlurile „original sound - <user>” devin „original sound (fan)”, autorul neoficial devine „fan (anonim)”.
 - **Catalog:** 15 piese Global Records, fiecare cu dată de lansare și sursă (Apple Music / Shazam / Wikipedia): 6 existente (an corectat la „Nu te mai aștept”: 2023), 4 noi din 2025 și 5 hituri vechi pentru B (Rampampam, Up, Flashbacks, Sub pielea mea, Shot a friend). „I'll Be Waiting” e marcată de verificat (posibil retrasă).

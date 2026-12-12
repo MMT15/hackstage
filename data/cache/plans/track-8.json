@@ -1,0 +1,36 @@
+{
+  "track_id": "track-8",
+  "headline": "„Îmi place când” (Lazy Ed & Mario) e liniștită pe TikTok, fără nicio alertă: nu investim acum, doar monitorizăm cu praguri clare de declanșare.",
+  "situation": "Stare: quiet, fără alerte și fără semnale, scor early 0, anomalie z -0.21. Total 94.512 clipuri pe sunete, aproape toate pe sunetul oficial „Imi place cand ma suna” (92.945), plus 1.566 pe „Îmi place când - From \"Situationship\"” și 1 pe un remix neoficial. Partea neoficială e 0.0. Niciun sunet nu are clipuri recente. În ultimele 6 săptămâni a apărut un singur clip nou (săptămâna 2026-11-29), iar ritmul așteptat e sub 1 clip pe săptămână. Eșantionul recent e practic zero, deci nu există nicio tendință de citit: piesa și-a consumat valul și acum e în repaus.",
+  "actions": [
+    {
+      "who": "marketing",
+      "what": "Ținem piesa în monitorizare săptămânală pe radar. Prag de acțiune: cel puțin 20 de clipuri noi într-o săptămână sau z peste 3 două săptămâni la rând (posibilă alertă B, redescoperire).",
+      "when": "verificare săptămânală, de luni"
+    },
+    {
+      "who": "marketing",
+      "what": "Urmărim separat sunetul „Remix” și orice sunet nou neoficial (sped up, original sound). Dacă un sunet neoficial strânge mai multe clipuri noi decât cel oficial, escaladăm ca alertă C.",
+      "when": "continuu, raport săptămânal"
+    },
+    {
+      "who": "label",
+      "what": "Pregătim din timp, fără să lansăm, o versiune oficială sped up a piesei, ca s-o putem urca rapid dacă apare un trend pe un format neoficial.",
+      "when": "în 2 săptămâni, apoi ținută în rezervă"
+    },
+    {
+      "who": "artist",
+      "what": "Fără campanie dedicată acum. Opțional, un clip organic de tip „amintire” pe contul artistului, ca test ieftin de interes.",
+      "when": "oricând în următoarele 2 săptămâni"
+    }
+  ],
+  "artist_video": {
+    "idea": "Clip simplu, organic: Lazy Ed & Mario reacționează la câteva dintre clipurile vechi făcute de fani pe sunetul oficial și le mulțumesc. E un test de reactivare fără buget, nu o campanie.",
+    "hook": "Primele 3 secunde: artistul arată ecranul cu sunetul oficial și întreabă direct camera „Voi mai știți piesa asta?”"
+  },
+  "sound_to_push": "Dacă se face vreo împingere, doar „Imi place cand ma suna” (oficial). Concentrează aproape toate cele 94.512 clipuri, deci acolo se strâng orice clipuri noi. Nu împingem remixul neoficial: are un singur clip și nu e sunetul nostru.",
+  "risks": "Datele recente sunt aproape zero (1 clip în 6 săptămâni), așa că orice mică mișcare poate fi zgomot. De aceea cerem pragul de două săptămâni la rând înainte de acțiune. Dacă remixul neoficial sau alte versiuni de fani prind tracțiune, drepturile lor nu sunt clare: răspundem cu versiunea oficială, nu promovăm sunetul altcuiva.",
+  "generated_by_ai": true,
+  "cached": false,
+  "_key": "Îmi place când|Lazy Ed & Mario|2026-12-13|[]"
+}
