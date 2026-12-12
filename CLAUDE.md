@@ -5,6 +5,7 @@ Proiect: **Trend Radar**, un radar de trenduri timpurii pentru artiști și case
 Echipa: 2 oameni, ambii full-stack. Comunicăm în **română**.
 
 ## Citește întâi
+- **`plan-radar.md`: planul activ (D19, Radarul catalogului) de după feedback-ul juriului. Începe cu el.**
 - `context.md`: hackathonul, regulamentul, jurizarea și constrângerile.
 - `decizii.md`: ce am decis deja. **Nu redeschide aceste decizii** decât dacă utilizatorul cere.
 - `intrebari-deschise.md`: ce nu s-a decis încă.
