@@ -16,8 +16,10 @@ export default function DashboardPage() {
 
 async function Dashboard() {
   const trends = await getTrends();
-  const leads = trends.map((t) => t.lead_time_days).filter((d): d is number => d != null);
-  const avgLead = leads.length ? Math.round(leads.reduce((a, b) => a + b, 0) / leads.length) : null;
+  // Fără medie: pe 3 cazuri nu spune mare lucru. Arătăm fiecare avans, de la cel mai mare.
+  const leads = trends
+    .filter((t): t is TrendSummary & { lead_time_days: number } => t.lead_time_days != null)
+    .sort((a, b) => b.lead_time_days - a.lead_time_days);
   const golden = trends.filter((t) => t.status === "golden_window").length;
 
   return (
@@ -34,11 +36,23 @@ async function Dashboard() {
           </p>
           <dl className="flex flex-wrap gap-8 pt-2">
             <Kpi label="Trenduri urmărite" value={String(trends.length)} />
-            <Kpi
-              label="Avans mediu față de vârf"
-              value={avgLead != null ? `${avgLead} zile` : "—"}
-              accent
-            />
+            <div>
+              <dt className="text-xs text-muted-foreground">Alertă înainte de vârf</dt>
+              <dd className="flex flex-wrap items-baseline gap-x-5 gap-y-1">
+                {leads.length ? (
+                  leads.map((t) => (
+                    <span key={t.id} className="flex items-baseline gap-1.5">
+                      <span className="font-mono text-3xl font-semibold tabular-nums text-radar">
+                        {t.lead_time_days}
+                      </span>
+                      <span className="text-xs text-muted-foreground">zile · {t.name}</span>
+                    </span>
+                  ))
+                ) : (
+                  <span className="font-mono text-3xl font-semibold">—</span>
+                )}
+              </dd>
+            </div>
             <Kpi label="În fereastra de aur" value={String(golden)} />
           </dl>
         </div>
@@ -62,11 +76,11 @@ async function Dashboard() {
   );
 }
 
-function Kpi({ label, value, accent }: { label: string; value: string; accent?: boolean }) {
+function Kpi({ label, value }: { label: string; value: string }) {
   return (
     <div>
       <dt className="text-xs text-muted-foreground">{label}</dt>
-      <dd className={`font-mono text-3xl font-semibold tabular-nums ${accent ? "text-radar" : ""}`}>{value}</dd>
+      <dd className="font-mono text-3xl font-semibold tabular-nums">{value}</dd>
     </div>
   );
 }
