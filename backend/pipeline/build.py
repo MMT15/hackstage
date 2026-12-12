@@ -219,15 +219,16 @@ def build_trend(cfg: dict) -> dict:
     window = {date.fromisoformat(t["week"]) for t in timeline}
     window |= {max(window) + timedelta(weeks=k) for k in range(1, 5)} if window else set()
     peak_date, peak_source = None, None
-    for curve, label in ((google, "Google Trends"), (wiki, "Wikipedia")):
+    glabel = cfg.get("google_trends_label", "Google Trends")
+    for curve, label in ((google, glabel), (wiki, "Wikipedia")):
         in_window = {w: v for w, v in curve.items() if w in window}
         if in_window:
             peak_date, peak_source = max(in_window, key=in_window.get), label
             break
-    if peak_source == "Google Trends" and wiki:
+    if peak_source == glabel and wiki:
         in_window = {w: v for w, v in wiki.items() if w in window}
         if in_window and max(in_window, key=in_window.get) == peak_date:
-            peak_source = "Google Trends + Wikipedia"
+            peak_source = f"{glabel} + Wikipedia"
 
     lead = (peak_date - alert_date).days if alert_date and peak_date and peak_date > alert_date else None
     before_peak = [t for t in timeline if not peak_date or date.fromisoformat(t["week"]) <= peak_date]
