@@ -1,6 +1,6 @@
 import { Suspense } from "react";
 import { FadeIn } from "@/components/fade-in";
-import { RadarSweep } from "@/components/radar-sweep";
+import { RadarSweep, type RadarBlip } from "@/components/radar-sweep";
 import { TrendCard } from "@/components/trend-card";
 import { Skeleton } from "@/components/ui/skeleton";
 import { getTrends } from "@/lib/api";
@@ -24,7 +24,7 @@ async function Dashboard() {
 
   return (
     <div className="flex flex-col gap-10">
-      <section className="grid items-center gap-8 md:grid-cols-[1fr_280px]">
+      <section className="grid items-center gap-8 md:grid-cols-[1fr_340px]">
         <div className="flex flex-col gap-5">
           <p className="font-mono text-xs uppercase tracking-[0.2em] text-radar">Radar de trenduri timpurii</p>
           <h1 className="text-4xl font-semibold tracking-tight text-balance sm:text-5xl">
@@ -56,7 +56,12 @@ async function Dashboard() {
             <Kpi label="În fereastra de aur" value={String(golden)} />
           </dl>
         </div>
-        <RadarSweep className="mx-auto w-56 md:w-full" blips={blipsFor(trends)} />
+        <RadarSweep
+          className="mx-auto w-64 md:w-full"
+          blips={blipsFor(trends)}
+          threshold={scoreToDistance(ALERT_THRESHOLD)}
+          thresholdLabel={`prag ${ALERT_THRESHOLD}`}
+        />
       </section>
 
       <section className="flex flex-col gap-4">
@@ -85,17 +90,24 @@ function Kpi({ label, value }: { label: string; value: string }) {
   );
 }
 
-/** Scor mare → aproape de centru. Unghiul e fix pe index, ca poziția să fie stabilă. */
-function blipsFor(trends: TrendSummary[]) {
-  return trends.map((t, i) => {
-    const angle = (i * 137.5 * Math.PI) / 180;
-    const dist = 8 + (100 - t.early_score) * 0.35;
-    return {
-      x: 50 + Math.cos(angle) * dist,
-      y: 50 + Math.sin(angle) * dist,
-      hot: t.status === "golden_window",
-    };
-  });
+/** Pragul de alertă al scorului early (backend/pipeline/build.py, THRESHOLD). */
+const ALERT_THRESHOLD = 60;
+
+/** Scor mare → aproape de centru (100 = centru, 0 = margine). */
+function scoreToDistance(score: number) {
+  return 0.1 + ((100 - score) / 100) * 0.88;
+}
+
+/** Unghiul e fix pe index (unghiul de aur), ca pozițiile să fie stabile și împrăștiate. */
+function blipsFor(trends: TrendSummary[]): RadarBlip[] {
+  return trends.map((t, i) => ({
+    angle: (40 + i * 137.5) % 360,
+    distance: scoreToDistance(t.early_score),
+    hot: t.status === "golden_window",
+    label: t.name,
+    detail: `scor ${t.early_score}`,
+    href: `/trends/${t.id}`,
+  }));
 }
 
 function DashboardSkeleton() {

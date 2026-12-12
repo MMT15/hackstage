@@ -29,10 +29,11 @@ export const SLIDES: SlideDef[] = [
         <RadarSweep
           className="w-full"
           blips={[
-            { x: 62, y: 38, hot: true },
-            { x: 35, y: 60 },
-            { x: 70, y: 70 },
+            { angle: 40, distance: 0.1, hot: true },
+            { angle: 177, distance: 0.29 },
+            { angle: 315, distance: 0.39 },
           ]}
+          threshold={0.45}
         />
       </div>
     ),
