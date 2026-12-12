@@ -1135,17 +1135,17 @@
       "data_as_of": "2026-12-13"
     },
     {
-      "track_id": "track-11",
-      "title": "Rampampam",
-      "artist": "Minelli",
-      "year": 2021,
+      "track_id": "track-1",
+      "title": "Să nu uiți cât te-am iubit",
+      "artist": "Irina Rimes",
+      "year": 2025,
       "status": "quiet",
       "alerts": [],
       "early_score": 4,
-      "anomaly_z": -0.0,
-      "sounds_count": 15,
-      "total_videos": 716830,
-      "unofficial_share": 0.12,
+      "anomaly_z": -0.1,
+      "sounds_count": 2,
+      "total_videos": 39593,
+      "unofficial_share": 0.0,
       "sparkline": [
         {
           "date": "2026-10-25",
@@ -1157,7 +1157,7 @@
         },
         {
           "date": "2026-11-08",
-          "value": 0
+          "value": 1
         },
         {
           "date": "2026-11-15",
@@ -1183,17 +1183,17 @@
       "data_as_of": "2026-12-13"
     },
     {
-      "track_id": "track-1",
-      "title": "Să nu uiți cât te-am iubit",
-      "artist": "Irina Rimes",
-      "year": 2025,
+      "track_id": "track-11",
+      "title": "Rampampam",
+      "artist": "Minelli",
+      "year": 2021,
       "status": "quiet",
       "alerts": [],
-      "early_score": 0,
-      "anomaly_z": -0.1,
-      "sounds_count": 2,
-      "total_videos": 39593,
-      "unofficial_share": 0.0,
+      "early_score": 4,
+      "anomaly_z": -0.0,
+      "sounds_count": 15,
+      "total_videos": 716830,
+      "unofficial_share": 0.12,
       "sparkline": [
         {
           "date": "2026-10-25",
@@ -1205,7 +1205,7 @@
         },
         {
           "date": "2026-11-08",
-          "value": 1
+          "value": 0
         },
         {
           "date": "2026-11-15",
@@ -1469,7 +1469,7 @@
     "year": 2025,
     "status": "quiet",
     "alerts": [],
-    "early_score": 0,
+    "early_score": 4,
     "anomaly_z": -0.1,
     "sounds_count": 2,
     "total_videos": 39593,
@@ -1519,7 +1519,7 @@
         "is_official": true,
         "created_date": "2025-02-11",
         "videos": 39575,
-        "recent_clips": 0
+        "recent_clips": 8
       },
       {
         "sound_id": "7481663644969453569",
@@ -1768,58 +1768,66 @@
         "early_score": 0
       }
     ],
-    "signals": [],
+    "signals": [
+      {
+        "key": "recent_window",
+        "label": "Clipuri noi (ultimele 14 zile)",
+        "value": "11 găsite: 8 pe oficial, 3 pe neoficiale",
+        "date": "2026-12-12",
+        "weight": 0.15
+      }
+    ],
     "example_posts": [
       {
-        "post_id": "7707036361940929814",
-        "url": "https://www.tiktok.com/player/v1/7707036361940929814",
-        "created_date": "2026-11-11",
-        "views": 2500000,
-        "creator_bucket": "<10k"
-      },
-      {
-        "post_id": "7473888035025751318",
-        "url": "https://www.tiktok.com/player/v1/7473888035025751318",
-        "created_date": "2025-02-21",
-        "views": 2200000,
-        "creator_bucket": "500k+"
-      },
-      {
-        "post_id": "7694941784484367638",
-        "url": "https://www.tiktok.com/player/v1/7694941784484367638",
-        "created_date": "2026-10-10",
-        "views": 1200000,
-        "creator_bucket": "500k+"
-      },
-      {
-        "post_id": "7479542442128051478",
-        "url": "https://www.tiktok.com/player/v1/7479542442128051478",
-        "created_date": "2025-03-08",
-        "views": 922100,
-        "creator_bucket": "500k+"
-      },
-      {
-        "post_id": "7479479704936893751",
-        "url": "https://www.tiktok.com/player/v1/7479479704936893751",
-        "created_date": "2025-03-08",
-        "views": 878700,
-        "creator_bucket": "<10k"
-      },
-      {
-        "post_id": "7553735564705418518",
-        "url": "https://www.tiktok.com/player/v1/7553735564705418518",
-        "created_date": "2025-10-01",
-        "views": 874700,
+        "post_id": "7715921380574776598",
+        "url": "https://www.tiktok.com/player/v1/7715921380574776598",
+        "created_date": "2026-12-05",
+        "views": 51892,
         "creator_bucket": "50k-500k"
+      },
+      {
+        "post_id": "7715948862371892502",
+        "url": "https://www.tiktok.com/player/v1/7715948862371892502",
+        "created_date": "2026-12-05",
+        "views": 19631,
+        "creator_bucket": "<10k"
+      },
+      {
+        "post_id": "7715724045450235154",
+        "url": "https://www.tiktok.com/player/v1/7715724045450235154",
+        "created_date": "2026-12-05",
+        "views": 11650,
+        "creator_bucket": "50k-500k"
+      },
+      {
+        "post_id": "7718367506842291458",
+        "url": "https://www.tiktok.com/player/v1/7718367506842291458",
+        "created_date": "2026-12-12",
+        "views": 3144,
+        "creator_bucket": "<10k"
+      },
+      {
+        "post_id": "7715558350477397250",
+        "url": "https://www.tiktok.com/player/v1/7715558350477397250",
+        "created_date": "2026-12-04",
+        "views": 1144,
+        "creator_bucket": "10k-50k"
+      },
+      {
+        "post_id": "7718193240851205415",
+        "url": "https://www.tiktok.com/player/v1/7718193240851205415",
+        "created_date": "2026-12-11",
+        "views": 872,
+        "creator_bucket": "<10k"
       }
     ],
     "recent_window": {
-      "clips": 0,
-      "official_clips": 0,
-      "unofficial_clips": 0,
+      "clips": 11,
+      "official_clips": 8,
+      "unofficial_clips": 3,
       "window_days": 14,
       "searched": 50,
-      "ro_share": null
+      "ro_share": 0.45
     }
   },
   "POST /plan": {

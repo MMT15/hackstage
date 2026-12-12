@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T00:48:30",
+  "generated_at": "2026-12-13T00:56:47",
   "data_as_of": "2026-12-13",
   "tracks": [
     {
@@ -521,7 +521,7 @@
           "is_official": true,
           "created_date": "2025-03-14",
           "videos": 91858,
-          "recent_clips": 1
+          "recent_clips": 3
         },
         {
           "sound_id": "7488970080795215873",
@@ -531,7 +531,7 @@
           "is_official": true,
           "created_date": "2025-04-03",
           "videos": 59032,
-          "recent_clips": 0
+          "recent_clips": 2
         },
         {
           "sound_id": "7507216657166714896",
@@ -887,28 +887,436 @@
           "value": "6.342 followeri → 137.000 views",
           "date": "2026-12-10",
           "weight": 0.3
+        },
+        {
+          "key": "recent_window",
+          "label": "Clipuri noi (ultimele 14 zile)",
+          "value": "5 găsite: 5 pe oficial, 0 pe neoficiale",
+          "date": "2026-12-10",
+          "weight": 0.15
         }
       ],
       "example_posts": [
         {
-          "post_id": "7717638906807717142",
-          "url": "https://www.tiktok.com/player/v1/7717638906807717142",
+          "post_id": "7717752374202223894",
+          "url": "https://www.tiktok.com/player/v1/7717752374202223894",
           "created_date": "2026-12-10",
-          "views": 137000,
+          "views": 120651,
+          "creator_bucket": "500k+"
+        },
+        {
+          "post_id": "7717588769896992033",
+          "url": "https://www.tiktok.com/player/v1/7717588769896992033",
+          "created_date": "2026-12-10",
+          "views": 4183,
+          "creator_bucket": "10k-50k"
+        },
+        {
+          "post_id": "7717435569592225046",
+          "url": "https://www.tiktok.com/player/v1/7717435569592225046",
+          "created_date": "2026-12-09",
+          "views": 3919,
+          "creator_bucket": "500k+"
+        },
+        {
+          "post_id": "7716233833355431186",
+          "url": "https://www.tiktok.com/player/v1/7716233833355431186",
+          "created_date": "2026-12-06",
+          "views": 1090,
+          "creator_bucket": "10k-50k"
+        },
+        {
+          "post_id": "7717313629694987542",
+          "url": "https://www.tiktok.com/player/v1/7717313629694987542",
+          "created_date": "2026-12-09",
+          "views": 844,
           "creator_bucket": "<10k"
         }
       ],
       "recent_window": {
-        "clips": 0,
-        "official_clips": 0,
+        "clips": 5,
+        "official_clips": 5,
         "unofficial_clips": 0,
         "window_days": 14,
         "searched": 50,
-        "ro_share": null
+        "ro_share": 0.4
       },
       "_sample": {
         "clips": 100,
         "audience_clips": 42,
+        "region": "RO"
+      }
+    },
+    {
+      "track_id": "track-1",
+      "title": "Să nu uiți cât te-am iubit",
+      "artist": "Irina Rimes",
+      "year": 2025,
+      "status": "quiet",
+      "alerts": [],
+      "early_score": 4,
+      "anomaly_z": -0.1,
+      "sounds_count": 2,
+      "total_videos": 39593,
+      "unofficial_share": 0.0,
+      "sparkline": [
+        {
+          "date": "2026-10-25",
+          "value": 0
+        },
+        {
+          "date": "2026-11-01",
+          "value": 0
+        },
+        {
+          "date": "2026-11-08",
+          "value": 1
+        },
+        {
+          "date": "2026-11-15",
+          "value": 0
+        },
+        {
+          "date": "2026-11-22",
+          "value": 0
+        },
+        {
+          "date": "2026-11-29",
+          "value": 0
+        },
+        {
+          "date": "2026-12-06",
+          "value": 0
+        },
+        {
+          "date": "2026-12-13",
+          "value": 0
+        }
+      ],
+      "data_as_of": "2026-12-13",
+      "explanation": null,
+      "sounds": [
+        {
+          "sound_id": "7470219209975498753",
+          "title": "Să nu uiți cât te-am iubit",
+          "author": "Irina Rimes",
+          "kind": "official",
+          "is_official": true,
+          "created_date": "2025-02-11",
+          "videos": 39575,
+          "recent_clips": 8
+        },
+        {
+          "sound_id": "7481663644969453569",
+          "title": "Să nu uiți cât te-am iubit - Live Piano Version",
+          "author": "Irina Rimes",
+          "kind": "official",
+          "is_official": true,
+          "created_date": "2025-03-14",
+          "videos": 18,
+          "recent_clips": 0
+        }
+      ],
+      "timeline": [
+        {
+          "week": "2026-06-21",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.04,
+          "anomaly_z": -0.04,
+          "early_score": 0
+        },
+        {
+          "week": "2026-06-28",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.02,
+          "anomaly_z": -0.02,
+          "early_score": 0
+        },
+        {
+          "week": "2026-07-05",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.02,
+          "anomaly_z": -0.02,
+          "early_score": 0
+        },
+        {
+          "week": "2026-07-12",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.01,
+          "anomaly_z": -0.01,
+          "early_score": 0
+        },
+        {
+          "week": "2026-07-19",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.01,
+          "anomaly_z": -0.01,
+          "early_score": 0
+        },
+        {
+          "week": "2026-07-26",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.01,
+          "anomaly_z": -0.01,
+          "early_score": 0
+        },
+        {
+          "week": "2026-08-02",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-08-09",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-08-16",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-08-23",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-08-30",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-09-06",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-09-13",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-09-20",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-09-27",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-10-04",
+          "clips": 2,
+          "small_creator_clips": 1,
+          "clip_views": 1788800,
+          "expected_clips": 0.0,
+          "anomaly_z": 2.0,
+          "early_score": 35
+        },
+        {
+          "week": "2026-10-11",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.6,
+          "anomaly_z": -0.6,
+          "early_score": 0
+        },
+        {
+          "week": "2026-10-18",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.42,
+          "anomaly_z": -0.42,
+          "early_score": 0
+        },
+        {
+          "week": "2026-10-25",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.29,
+          "anomaly_z": -0.29,
+          "early_score": 0
+        },
+        {
+          "week": "2026-11-01",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.21,
+          "anomaly_z": -0.21,
+          "early_score": 0
+        },
+        {
+          "week": "2026-11-08",
+          "clips": 1,
+          "small_creator_clips": 1,
+          "clip_views": 2500000,
+          "expected_clips": 0.14,
+          "anomaly_z": 0.86,
+          "early_score": 24
+        },
+        {
+          "week": "2026-11-15",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.4,
+          "anomaly_z": -0.4,
+          "early_score": 0
+        },
+        {
+          "week": "2026-11-22",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.28,
+          "anomaly_z": -0.28,
+          "early_score": 0
+        },
+        {
+          "week": "2026-11-29",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.2,
+          "anomaly_z": -0.2,
+          "early_score": 0
+        },
+        {
+          "week": "2026-12-06",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.14,
+          "anomaly_z": -0.14,
+          "early_score": 0
+        },
+        {
+          "week": "2026-12-13",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.1,
+          "anomaly_z": -0.1,
+          "early_score": 0
+        }
+      ],
+      "signals": [
+        {
+          "key": "recent_window",
+          "label": "Clipuri noi (ultimele 14 zile)",
+          "value": "11 găsite: 8 pe oficial, 3 pe neoficiale",
+          "date": "2026-12-12",
+          "weight": 0.15
+        }
+      ],
+      "example_posts": [
+        {
+          "post_id": "7715921380574776598",
+          "url": "https://www.tiktok.com/player/v1/7715921380574776598",
+          "created_date": "2026-12-05",
+          "views": 51892,
+          "creator_bucket": "50k-500k"
+        },
+        {
+          "post_id": "7715948862371892502",
+          "url": "https://www.tiktok.com/player/v1/7715948862371892502",
+          "created_date": "2026-12-05",
+          "views": 19631,
+          "creator_bucket": "<10k"
+        },
+        {
+          "post_id": "7715724045450235154",
+          "url": "https://www.tiktok.com/player/v1/7715724045450235154",
+          "created_date": "2026-12-05",
+          "views": 11650,
+          "creator_bucket": "50k-500k"
+        },
+        {
+          "post_id": "7718367506842291458",
+          "url": "https://www.tiktok.com/player/v1/7718367506842291458",
+          "created_date": "2026-12-12",
+          "views": 3144,
+          "creator_bucket": "<10k"
+        },
+        {
+          "post_id": "7715558350477397250",
+          "url": "https://www.tiktok.com/player/v1/7715558350477397250",
+          "created_date": "2026-12-04",
+          "views": 1144,
+          "creator_bucket": "10k-50k"
+        },
+        {
+          "post_id": "7718193240851205415",
+          "url": "https://www.tiktok.com/player/v1/7718193240851205415",
+          "created_date": "2026-12-11",
+          "views": 872,
+          "creator_bucket": "<10k"
+        }
+      ],
+      "recent_window": {
+        "clips": 11,
+        "official_clips": 8,
+        "unofficial_clips": 3,
+        "window_days": 14,
+        "searched": 50,
+        "ro_share": 0.45
+      },
+      "_sample": {
+        "clips": 100,
+        "audience_clips": 31,
         "region": "RO"
       }
     },
@@ -1412,371 +1820,6 @@
       "_sample": {
         "clips": 100,
         "audience_clips": 2,
-        "region": "RO"
-      }
-    },
-    {
-      "track_id": "track-1",
-      "title": "Să nu uiți cât te-am iubit",
-      "artist": "Irina Rimes",
-      "year": 2025,
-      "status": "quiet",
-      "alerts": [],
-      "early_score": 0,
-      "anomaly_z": -0.1,
-      "sounds_count": 2,
-      "total_videos": 39593,
-      "unofficial_share": 0.0,
-      "sparkline": [
-        {
-          "date": "2026-10-25",
-          "value": 0
-        },
-        {
-          "date": "2026-11-01",
-          "value": 0
-        },
-        {
-          "date": "2026-11-08",
-          "value": 1
-        },
-        {
-          "date": "2026-11-15",
-          "value": 0
-        },
-        {
-          "date": "2026-11-22",
-          "value": 0
-        },
-        {
-          "date": "2026-11-29",
-          "value": 0
-        },
-        {
-          "date": "2026-12-06",
-          "value": 0
-        },
-        {
-          "date": "2026-12-13",
-          "value": 0
-        }
-      ],
-      "data_as_of": "2026-12-13",
-      "explanation": null,
-      "sounds": [
-        {
-          "sound_id": "7470219209975498753",
-          "title": "Să nu uiți cât te-am iubit",
-          "author": "Irina Rimes",
-          "kind": "official",
-          "is_official": true,
-          "created_date": "2025-02-11",
-          "videos": 39575,
-          "recent_clips": 0
-        },
-        {
-          "sound_id": "7481663644969453569",
-          "title": "Să nu uiți cât te-am iubit - Live Piano Version",
-          "author": "Irina Rimes",
-          "kind": "official",
-          "is_official": true,
-          "created_date": "2025-03-14",
-          "videos": 18,
-          "recent_clips": 0
-        }
-      ],
-      "timeline": [
-        {
-          "week": "2026-06-21",
-          "clips": 0,
-          "small_creator_clips": 0,
-          "clip_views": 0,
-          "expected_clips": 0.04,
-          "anomaly_z": -0.04,
-          "early_score": 0
-        },
-        {
-          "week": "2026-06-28",
-          "clips": 0,
-          "small_creator_clips": 0,
-          "clip_views": 0,
-          "expected_clips": 0.02,
-          "anomaly_z": -0.02,
-          "early_score": 0
-        },
-        {
-          "week": "2026-07-05",
-          "clips": 0,
-          "small_creator_clips": 0,
-          "clip_views": 0,
-          "expected_clips": 0.02,
-          "anomaly_z": -0.02,
-          "early_score": 0
-        },
-        {
-          "week": "2026-07-12",
-          "clips": 0,
-          "small_creator_clips": 0,
-          "clip_views": 0,
-          "expected_clips": 0.01,
-          "anomaly_z": -0.01,
-          "early_score": 0
-        },
-        {
-          "week": "2026-07-19",
-          "clips": 0,
-          "small_creator_clips": 0,
-          "clip_views": 0,
-          "expected_clips": 0.01,
-          "anomaly_z": -0.01,
-          "early_score": 0
-        },
-        {
-          "week": "2026-07-26",
-          "clips": 0,
-          "small_creator_clips": 0,
-          "clip_views": 0,
-          "expected_clips": 0.01,
-          "anomaly_z": -0.01,
-          "early_score": 0
-        },
-        {
-          "week": "2026-08-02",
-          "clips": 0,
-          "small_creator_clips": 0,
-          "clip_views": 0,
-          "expected_clips": 0.0,
-          "anomaly_z": -0.0,
-          "early_score": 0
-        },
-        {
-          "week": "2026-08-09",
-          "clips": 0,
-          "small_creator_clips": 0,
-          "clip_views": 0,
-          "expected_clips": 0.0,
-          "anomaly_z": -0.0,
-          "early_score": 0
-        },
-        {
-          "week": "2026-08-16",
-          "clips": 0,
-          "small_creator_clips": 0,
-          "clip_views": 0,
-          "expected_clips": 0.0,
-          "anomaly_z": -0.0,
-          "early_score": 0
-        },
-        {
-          "week": "2026-08-23",
-          "clips": 0,
-          "small_creator_clips": 0,
-          "clip_views": 0,
-          "expected_clips": 0.0,
-          "anomaly_z": -0.0,
-          "early_score": 0
-        },
-        {
-          "week": "2026-08-30",
-          "clips": 0,
-          "small_creator_clips": 0,
-          "clip_views": 0,
-          "expected_clips": 0.0,
-          "anomaly_z": -0.0,
-          "early_score": 0
-        },
-        {
-          "week": "2026-09-06",
-          "clips": 0,
-          "small_creator_clips": 0,
-          "clip_views": 0,
-          "expected_clips": 0.0,
-          "anomaly_z": -0.0,
-          "early_score": 0
-        },
-        {
-          "week": "2026-09-13",
-          "clips": 0,
-          "small_creator_clips": 0,
-          "clip_views": 0,
-          "expected_clips": 0.0,
-          "anomaly_z": -0.0,
-          "early_score": 0
-        },
-        {
-          "week": "2026-09-20",
-          "clips": 0,
-          "small_creator_clips": 0,
-          "clip_views": 0,
-          "expected_clips": 0.0,
-          "anomaly_z": -0.0,
-          "early_score": 0
-        },
-        {
-          "week": "2026-09-27",
-          "clips": 0,
-          "small_creator_clips": 0,
-          "clip_views": 0,
-          "expected_clips": 0.0,
-          "anomaly_z": -0.0,
-          "early_score": 0
-        },
-        {
-          "week": "2026-10-04",
-          "clips": 2,
-          "small_creator_clips": 1,
-          "clip_views": 1788800,
-          "expected_clips": 0.0,
-          "anomaly_z": 2.0,
-          "early_score": 35
-        },
-        {
-          "week": "2026-10-11",
-          "clips": 0,
-          "small_creator_clips": 0,
-          "clip_views": 0,
-          "expected_clips": 0.6,
-          "anomaly_z": -0.6,
-          "early_score": 0
-        },
-        {
-          "week": "2026-10-18",
-          "clips": 0,
-          "small_creator_clips": 0,
-          "clip_views": 0,
-          "expected_clips": 0.42,
-          "anomaly_z": -0.42,
-          "early_score": 0
-        },
-        {
-          "week": "2026-10-25",
-          "clips": 0,
-          "small_creator_clips": 0,
-          "clip_views": 0,
-          "expected_clips": 0.29,
-          "anomaly_z": -0.29,
-          "early_score": 0
-        },
-        {
-          "week": "2026-11-01",
-          "clips": 0,
-          "small_creator_clips": 0,
-          "clip_views": 0,
-          "expected_clips": 0.21,
-          "anomaly_z": -0.21,
-          "early_score": 0
-        },
-        {
-          "week": "2026-11-08",
-          "clips": 1,
-          "small_creator_clips": 1,
-          "clip_views": 2500000,
-          "expected_clips": 0.14,
-          "anomaly_z": 0.86,
-          "early_score": 24
-        },
-        {
-          "week": "2026-11-15",
-          "clips": 0,
-          "small_creator_clips": 0,
-          "clip_views": 0,
-          "expected_clips": 0.4,
-          "anomaly_z": -0.4,
-          "early_score": 0
-        },
-        {
-          "week": "2026-11-22",
-          "clips": 0,
-          "small_creator_clips": 0,
-          "clip_views": 0,
-          "expected_clips": 0.28,
-          "anomaly_z": -0.28,
-          "early_score": 0
-        },
-        {
-          "week": "2026-11-29",
-          "clips": 0,
-          "small_creator_clips": 0,
-          "clip_views": 0,
-          "expected_clips": 0.2,
-          "anomaly_z": -0.2,
-          "early_score": 0
-        },
-        {
-          "week": "2026-12-06",
-          "clips": 0,
-          "small_creator_clips": 0,
-          "clip_views": 0,
-          "expected_clips": 0.14,
-          "anomaly_z": -0.14,
-          "early_score": 0
-        },
-        {
-          "week": "2026-12-13",
-          "clips": 0,
-          "small_creator_clips": 0,
-          "clip_views": 0,
-          "expected_clips": 0.1,
-          "anomaly_z": -0.1,
-          "early_score": 0
-        }
-      ],
-      "signals": [],
-      "example_posts": [
-        {
-          "post_id": "7707036361940929814",
-          "url": "https://www.tiktok.com/player/v1/7707036361940929814",
-          "created_date": "2026-11-11",
-          "views": 2500000,
-          "creator_bucket": "<10k"
-        },
-        {
-          "post_id": "7473888035025751318",
-          "url": "https://www.tiktok.com/player/v1/7473888035025751318",
-          "created_date": "2025-02-21",
-          "views": 2200000,
-          "creator_bucket": "500k+"
-        },
-        {
-          "post_id": "7694941784484367638",
-          "url": "https://www.tiktok.com/player/v1/7694941784484367638",
-          "created_date": "2026-10-10",
-          "views": 1200000,
-          "creator_bucket": "500k+"
-        },
-        {
-          "post_id": "7479542442128051478",
-          "url": "https://www.tiktok.com/player/v1/7479542442128051478",
-          "created_date": "2025-03-08",
-          "views": 922100,
-          "creator_bucket": "500k+"
-        },
-        {
-          "post_id": "7479479704936893751",
-          "url": "https://www.tiktok.com/player/v1/7479479704936893751",
-          "created_date": "2025-03-08",
-          "views": 878700,
-          "creator_bucket": "<10k"
-        },
-        {
-          "post_id": "7553735564705418518",
-          "url": "https://www.tiktok.com/player/v1/7553735564705418518",
-          "created_date": "2025-10-01",
-          "views": 874700,
-          "creator_bucket": "50k-500k"
-        }
-      ],
-      "recent_window": {
-        "clips": 0,
-        "official_clips": 0,
-        "unofficial_clips": 0,
-        "window_days": 14,
-        "searched": 50,
-        "ro_share": null
-      },
-      "_sample": {
-        "clips": 100,
-        "audience_clips": 31,
         "region": "RO"
       }
     },

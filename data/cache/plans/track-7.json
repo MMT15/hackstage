@@ -1,40 +1,35 @@
 {
   "track_id": "track-7",
-  "headline": "„Cel mai fericit de pe pământ” (rareș) e liniștită, fără alertă: o monitorizăm și pregătim Xmas Edition ca să putem reacționa repede dacă sezonul o pornește.",
-  "situation": "Starea piesei este „quiet”, fără alerte. Scorul early este 21, iar anomalia z este 0,58, deci nimic ieșit din ritmul normal. Pe toate sunetele sunt 151.264 de clipuri în total, aproape toate pe cele două sunete oficiale: 91.858 și 59.032 de clipuri. Partea neoficială este 0. În ultimele 6 săptămâni au apărut între 0 și 1 clipuri pe săptămână, cu 0,18–0,6 așteptate, iar z-ul a stat între -0,6 și 0,82. Avem un singur clip recent, pe sunetul oficial din 2025-03-14. Singurul semnal: pe 2026-12-10, un creator cu 6.342 de followeri a ajuns la 137.000 de views. E un singur clip, deci eșantionul e foarte mic și nu arată un trend. Xmas Edition oficială are 21 de clipuri și niciunul recent.",
+  "headline": "„Cel mai fericit de pe pământ” (rareș) e liniștită, fără alertă: o monitorizăm săptămânal, cu atenție la un clip de creator mic care a prins 137.000 de views și la versiunea Xmas Edition, aflată în sezonul ei.",
+  "situation": "Starea piesei este „quiet”, fără alerte. Scorul early este 21, iar anomalia z este 0,58, deci nu iese din ritmul normal. Pe toate sunetele există 151.264 de clipuri în total. Aproape toate sunt pe cele două sunete oficiale: 91.858 și 59.032. Partea neoficială e 0,0. În ultimele 14 zile am găsit 5 clipuri noi din 50 căutate, toate 5 pe oficial și 0 pe neoficiale; 0,4 dintre ele sunt în română. Eșantionul e foarte mic: în ultimele 6 săptămâni au apărut între 0 și 1 clipuri pe săptămână, aproape de valorile așteptate (z între -0,6 și 0,82). Singurul semnal notabil e un creator cu 6.342 de followeri care a ajuns la 137.000 de views (2026-12-10). Sunetul oficial „Xmas Edition”, creat pe 2025-11-17, are doar 21 de clipuri și 0 recente, deși suntem în decembrie.",
   "actions": [
     {
       "who": "marketing",
-      "what": "Urmăriți zilnic clipurile noi pe cele două sunete oficiale și pe Xmas Edition. Pragul de acțiune: cel puțin 5 clipuri noi într-o săptămână sau un z săptămânal peste 2.",
-      "when": "zilnic, până pe 2027-01-06"
-    },
-    {
-      "who": "marketing",
-      "what": "Analizați clipul creatorului mic (137.000 views, 2026-12-10): formatul, ce secundă din piesă folosește și comentariile. Verificați dacă au apărut clipuri care îl copiază.",
+      "what": "Identifică clipul creatorului cu 6.342 de followeri și 137.000 de views. Notează ce format a folosit și pe ce sunet. Dacă e potrivit, contactează-l pentru o eventuală colaborare.",
       "when": "în 48h"
     },
     {
+      "who": "marketing",
+      "what": "Rulează radarul săptămânal pe toate sunetele. Prag de acțiune: z peste 2 două săptămâni la rând, peste 5 clipuri noi pe săptămână în eșantion sau un sunet neoficial cu mai multe clipuri recente decât cele oficiale.",
+      "when": "săptămânal, până în ianuarie"
+    },
+    {
       "who": "label",
-      "what": "Verificați că Xmas Edition e corect legată de piesă și ușor de găsit ca sunet. Pregătiți-o ca sunet principal de promovat dacă se atinge pragul.",
+      "what": "Verifică dacă sunetul oficial „Xmas Edition” e corect legat de piesă și ușor de găsit pe TikTok. Acum are 21 de clipuri. Fereastra sezonieră se închide după sărbători.",
       "when": "în 72h"
     },
     {
       "who": "artist",
-      "what": "Rareș lasă un comentariu sau un duet la clipul creatorului mic. E un gest cu cost mic, care poate readuce atenția pe piesă.",
-      "when": "în 48h"
-    },
-    {
-      "who": "label",
-      "what": "Dacă pragul e atins: buget mic de promovare pe sunetul care crește și contact cu creatorul de pe 2026-12-10 pentru o colaborare.",
-      "when": "în 24h de la atingerea pragului"
+      "what": "Postează un clip organic cu sunetul oficial principal. Scopul e să testăm dacă există reacție, fără buget de promovare.",
+      "when": "în această săptămână"
     }
   ],
   "artist_video": {
-    "idea": "Rareș reacționează pe ecran la clipul creatorului care a ajuns la 137.000 views, apoi face propria variantă a aceluiași format, într-un decor de sărbători. Clipul folosește sunetul Xmas Edition oficial.",
-    "hook": "Primele 3 secunde: Rareș arată pe telefon clipul creatorului și scrie pe ecran „Ați făcut asta pe piesa mea? Acum e rândul meu.”"
+    "idea": "rareș filmează acasă, în decor de sărbători, un clip scurt cu piesa pe sunetul oficial. Îi invită pe fani să arate momentul în care s-au simțit „cel mai fericit de pe pământ” anul acesta.",
+    "hook": "Primele 3 secunde: rareș privește direct în cameră și spune: „Arată-mi momentul tău de anul ăsta în care ai fost cel mai fericit de pe pământ.”"
   },
-  "sound_to_push": "Sunetul oficial din 2025-03-14 (91.858 clipuri). E cel mai folosit și singurul cu un clip recent. Xmas Edition oficială (21 clipuri) se ține în rezervă pentru sezon, dar acum nu are nicio tracțiune care să justifice împingerea ei.",
-  "risks": "Semnalul de pe 2026-12-10 e un singur clip și poate fi un noroc izolat, fără niciun val în spate. Sezonul de sărbători e scurt: dacă pragul nu e atins până la începutul lui ianuarie, orice push pe Xmas Edition se pierde.",
+  "sound_to_push": "Sunetul oficial creat pe 2025-03-14 (91.858 de clipuri, 3 recente). E cel mai folosit și adună cele mai multe clipuri noi, deci nu fragmentăm traficul. Xmas Edition poate fi testat sezonier doar ca secundar.",
+  "risks": "Eșantionul e foarte mic (5 clipuri în 14 zile, 0–1 pe săptămână), deci clipul viral izolat poate fi o întâmplare, nu un trend. Fereastra de Crăciun e scurtă, iar orice efort pe Xmas Edition expiră după sărbători.",
   "generated_by_ai": true,
   "cached": false,
   "_key": "Cel mai fericit de pe pământ|rareș|2026-12-13|[]"
