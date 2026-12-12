@@ -3,6 +3,7 @@
 // Contract: shared/api.md
 
 import mock from "@shared/mock_trends.json";
+import catalog from "@shared/catalog.json";
 import type {
   Backtest,
   Brief,
@@ -79,7 +80,8 @@ export async function getBacktest(id: string): Promise<Backtest> {
 }
 
 export async function getCatalog(): Promise<Track[]> {
-  if (USING_MOCK) return M["GET /catalog"] as Track[];
+  // Piesele reale din shared/catalog.json, și pe mock (D17).
+  if (USING_MOCK) return catalog as Track[];
   return get<Track[]>("/catalog");
 }
 
