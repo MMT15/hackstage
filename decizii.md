@@ -5,6 +5,11 @@ Nu redeschidem o decizie decât dacă echipa cere explicit.
 
 ## 2026-12-12
 
+### D19. „Radarul catalogului”: doar piese Global Records, cu toate sunetele lor
+Radarul urmărește piesele Global Records (noi și vechi) și toate sunetele lor de pe TikTok (oficiale, sped-up/remix, „original sound” de la fani) și dă trei tipuri de alertă: **A** piesă nouă care pornește, **B** piesă veche redescoperită, **C** versiunea neoficială preia trendul. Fiecare alertă vine cu dovezile și cu un plan de acțiune pentru label (`POST /plan`). Backtest-ul se reface pe piese Global Records virale în trecut (candidat verificat: Minelli – „Rampampam”, 2021). Datele se colectează înainte de demo; fără analiză live pe scenă.
+**Motiv:** feedback-ul juriului: nu mai „mutăm” piese GR peste sunetele altora (pe TikTok trendul este sunetul). Rămâne în tema înscrisă (D18): anticipăm ce devine viral, cu ML (ritmul normal învățat + anomalii).
+
+
 ### D18. Tema de la înscriere rămâne neschimbată (altfel riscăm descalificarea)
 Tema înscrisă: **„Un algoritm inteligent care procesează Big Data în cloud și folosește Machine Learning pentru a anticipa ce va deveni viral, înainte ca trendul să ajungă în feedul tău.”**
 Orice îmbunătățire după feedback-ul juriului trebuie să rămână în această temă: anticipăm ce devine viral, cu un algoritm (ML), pe date colectate și procesate în cloud.

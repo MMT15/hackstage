@@ -865,5 +865,139 @@
     "risks": "[MOCK] Trendul poate satura rapid.",
     "generated_by_ai": true,
     "cached": true
+  },
+  "_DRAFT GET /radar": [
+    {
+      "track_id": "track-1",
+      "title": "[EXEMPLU] Titlu piesă",
+      "artist": "[EXEMPLU] Artist",
+      "year": 2024,
+      "status": "alert",
+      "alerts": [
+        {
+          "type": "C",
+          "label": "Versiunea neoficială preia trendul",
+          "date": "2026-12-07"
+        }
+      ],
+      "early_score": 64,
+      "anomaly_z": 3.1,
+      "sounds_count": 5,
+      "total_videos": 182000,
+      "unofficial_share": 0.71,
+      "sparkline": [
+        {
+          "date": "2026-11-23",
+          "value": 2
+        },
+        {
+          "date": "2026-11-30",
+          "value": 9
+        }
+      ],
+      "data_as_of": "2026-12-12"
+    }
+  ],
+  "_DRAFT GET /radar/track-1": {
+    "track_id": "track-1",
+    "title": "[EXEMPLU] Titlu piesă",
+    "artist": "[EXEMPLU] Artist",
+    "year": 2024,
+    "status": "alert",
+    "alerts": [
+      {
+        "type": "C",
+        "label": "Versiunea neoficială preia trendul",
+        "date": "2026-12-07"
+      }
+    ],
+    "early_score": 64,
+    "anomaly_z": 3.1,
+    "sounds_count": 5,
+    "total_videos": 182000,
+    "unofficial_share": 0.71,
+    "sparkline": [
+      {
+        "date": "2026-11-23",
+        "value": 2
+      },
+      {
+        "date": "2026-11-30",
+        "value": 9
+      }
+    ],
+    "data_as_of": "2026-12-12",
+    "explanation": "Ce se întâmplă cu piesa (generat cu AI) sau null.",
+    "sounds": [
+      {
+        "sound_id": "7...",
+        "title": "[EXEMPLU] Titlu (sped up)",
+        "author": "[EXEMPLU] fan",
+        "kind": "original_sound",
+        "is_official": false,
+        "created_date": "2026-11-20",
+        "videos": 130000,
+        "recent_clips": 14
+      }
+    ],
+    "timeline": [
+      {
+        "week": "2026-11-30",
+        "clips": 9,
+        "small_creator_clips": 6,
+        "clip_views": 4100000,
+        "expected_clips": 2.0,
+        "anomaly_z": 3.1,
+        "early_score": 64
+      }
+    ],
+    "signals": [
+      {
+        "key": "unofficial_overtakes",
+        "label": "Sunetul neoficial crește mai repede",
+        "value": "14 clipuri noi vs. 3 pe oficial",
+        "date": "2026-12-07",
+        "weight": 0.3
+      }
+    ],
+    "example_posts": [
+      {
+        "post_id": "7...",
+        "url": "https://www.tiktok.com/@x/video/7...",
+        "created_date": "2026-12-05",
+        "views": 1200000,
+        "creator_bucket": "<10k"
+      }
+    ]
+  },
+  "_DRAFT POST /plan": {
+    "track_id": "track-1",
+    "headline": "[EXEMPLU] Fanii au mutat piesa pe un sunet sped-up: urcați versiunea oficială acum.",
+    "situation": "Ce arată datele, cu cifrele din radar (fără cifre inventate).",
+    "actions": [
+      {
+        "who": "label",
+        "what": "Urcă versiunea oficială sped-up pe TikTok",
+        "when": "în 48h"
+      },
+      {
+        "who": "artist",
+        "what": "Clip propriu pe sunetul care crește, în formatul folosit de fani",
+        "when": "săptămâna asta"
+      },
+      {
+        "who": "marketing",
+        "what": "Mută bugetul de promovare pe această piesă",
+        "when": "acum"
+      }
+    ],
+    "artist_video": {
+      "idea": "…",
+      "hook": "…"
+    },
+    "sound_to_push": "Sunetul pe care să-l promoveze label-ul și de ce.",
+    "risks": "…",
+    "generated_by_ai": true,
+    "cached": false
   }
 }
