@@ -162,3 +162,94 @@ Același input (și `?fresh=true`). Răspunsul e `text/event-stream`:
 
 ## Erori
 `{"detail": "mesaj"}` cu status 404 (trend sau piesă inexistentă), 502 (eroare la AI) sau 500.
+
+---
+
+# Radarul catalogului (D19): DRAFT, în lucru pe Pista A
+
+Radarul urmărește **doar piese Global Records** (din `shared/catalog.json`), cu **toate sunetele lor** de pe TikTok
+(oficiale, sped-up/remix, „original sound” urcat de fani). Nu mai „mutăm” piese peste trendurile altora.
+Până e gata backend-ul, exemplele sunt în `shared/mock_trends.json` sub cheile `_DRAFT ...`
+(cheile cu `_` nu sunt comparate cu API-ul). **Valorile din draft sunt inventate, marcate `[EXEMPLU]`: nu ajung pe slide-uri.**
+Când endpoint-ul e gata, cheia devine `GET /radar` etc. și se compară automat cu API-ul.
+
+Tipuri de alertă (aceeași regulă pentru toate piesele, fără reglaj după rezultat):
+- `"A"` **piesă nouă care pornește**: lansată în ultimii ~2 ani; scorul early trece pragul în ultimele 2 săptămâni.
+- `"B"` **piesă veche redescoperită**: mai veche de ~2 ani; clipurile din ultimele 2 săptămâni sunt mult peste ritmul ei normal (anomalie).
+- `"C"` **versiunea neoficială preia trendul**: un sunet neoficial (sped-up, remix de fan, „original sound”) are mai multe clipuri noi în ultimele 2 săptămâni decât sunetul oficial.
+
+## `GET /radar`
+Lista pieselor din catalog, sortată: întâi cele cu alertă, apoi după `early_score`.
+```json
+[
+  {
+    "track_id": "track-1",
+    "title": "[EXEMPLU] Titlu piesă",
+    "artist": "[EXEMPLU] Artist",
+    "year": 2024,
+    "status": "alert",
+    "alerts": [{"type": "C", "label": "Versiunea neoficială preia trendul", "date": "2026-12-07"}],
+    "early_score": 64,
+    "anomaly_z": 3.1,
+    "sounds_count": 5,
+    "total_videos": 182000,
+    "unofficial_share": 0.71,
+    "sparkline": [{"date": "2026-11-23", "value": 2}, {"date": "2026-11-30", "value": 9}],
+    "data_as_of": "2026-12-12"
+  }
+]
+```
+- `status`: `"alert"` (cel puțin o alertă), `"watch"` (semnal, sub prag), `"quiet"` sau `"no_data"` (n-am găsit sunete).
+- `alerts`: listă (o piesă poate avea și A, și C); goală dacă nu e alertă.
+- `anomaly_z`: cât de neobișnuită e ultima săptămână față de ritmul normal al piesei (abateri standard), sau `null`.
+- `unofficial_share`: ce parte din clipuri sunt pe sunete neoficiale (0–1).
+- `data_as_of`: ziua colectării. Datele **nu** sunt live; le colectăm înainte de demo.
+
+## `GET /radar/{track_id}`
+Toate câmpurile din `GET /radar`, plus:
+```json
+{
+  "explanation": "Ce se întâmplă cu piesa (generat cu AI) sau null.",
+  "sounds": [
+    {"sound_id": "7...", "title": "[EXEMPLU] Titlu (sped up)", "author": "[EXEMPLU] fan", "kind": "original_sound",
+     "is_official": false, "created_date": "2026-11-20", "videos": 130000, "recent_clips": 14}
+  ],
+  "timeline": [
+    {"week": "2026-11-30", "clips": 9, "small_creator_clips": 6, "clip_views": 4100000,
+     "expected_clips": 2.0, "anomaly_z": 3.1, "early_score": 64}
+  ],
+  "signals": [
+    {"key": "unofficial_overtakes", "label": "Sunetul neoficial crește mai repede", "value": "14 clipuri noi vs. 3 pe oficial",
+     "date": "2026-12-07", "weight": 0.3}
+  ],
+  "example_posts": [
+    {"post_id": "7...", "url": "https://www.tiktok.com/@x/video/7...", "created_date": "2026-12-05", "views": 1200000, "creator_bucket": "<10k"}
+  ]
+}
+```
+- `sounds[].kind`: ca la `/trends/{id}`. `is_official`: sunet urcat de artist/label. `recent_clips`: clipuri în ultimele 2 săptămâni (din eșantion).
+- `timeline[].expected_clips`: ritmul normal învățat (ML) pentru săptămâna respectivă; `anomaly_z`: abaterea față de el.
+- `example_posts`: fără username (GDPR), ca la `/trends/{id}`.
+
+## `POST /plan` și `POST /plan/stream`
+Planul de acțiune pentru label, pe o piesă din radar (înlocuiește brief-ul „trend + piesă”).
+Cerere: `{"track_id": "track-1"}` (`?fresh=true` generează din nou). Stream-ul are același format SSE ca `/brief/stream` (`delta`, apoi `done` sau `error`).
+```json
+{
+  "track_id": "track-1",
+  "headline": "[EXEMPLU] Fanii au mutat piesa pe un sunet sped-up: urcați versiunea oficială acum.",
+  "situation": "Ce arată datele, cu cifrele din radar (fără cifre inventate).",
+  "actions": [
+    {"who": "label", "what": "Urcă versiunea oficială sped-up pe TikTok", "when": "în 48h"},
+    {"who": "artist", "what": "Clip propriu pe sunetul care crește, în formatul folosit de fani", "when": "săptămâna asta"},
+    {"who": "marketing", "what": "Mută bugetul de promovare pe această piesă", "when": "acum"}
+  ],
+  "artist_video": {"idea": "…", "hook": "…"},
+  "sound_to_push": "Sunetul pe care să-l promoveze label-ul și de ce.",
+  "risks": "…",
+  "generated_by_ai": true,
+  "cached": false
+}
+```
+- `actions[].who`: `"label" | "artist" | "marketing"`.
+- Erorile sunt ca la `/brief`: 404 piesă inexistentă, 502 AI indisponibil și fără cache.
