@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
 import { AlertTriangle, Clapperboard, Hash, Loader2, Music2, Sparkles, Timer, Wand2 } from "lucide-react";
 import { AiLabel } from "@/components/ai-label";
@@ -8,7 +8,7 @@ import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Skeleton } from "@/components/ui/skeleton";
-import { postBrief } from "@/lib/api";
+import { partialBrief, streamBrief } from "@/lib/brief-stream";
 import type { Brief, Track, TrendSummary } from "@/lib/types";
 
 export function BriefGenerator({
@@ -25,7 +25,9 @@ export function BriefGenerator({
   );
   const [trackId, setTrackId] = useState<string | null>(tracks[0]?.id ?? null);
   const [brief, setBrief] = useState<Brief | null>(null);
+  const [streamText, setStreamText] = useState("");
   const [loading, setLoading] = useState(false);
+  const abortRef = useRef<AbortController | null>(null);
   const [error, setError] = useState<string | null>(null);
 
   const trendItems = trends.map((t) => ({ value: t.id, label: `${t.name} · ${t.artist}` }));
@@ -36,12 +38,17 @@ export function BriefGenerator({
     setLoading(true);
     setError(null);
     setBrief(null);
+    setStreamText("");
+    abortRef.current?.abort();
+    const ctrl = new AbortController();
+    abortRef.current = ctrl;
     try {
-      setBrief(await postBrief({ trend_id: trendId, track_id: trackId }));
+      setBrief(await streamBrief({ trend_id: trendId, track_id: trackId }, setStreamText, ctrl.signal));
     } catch (e) {
+      if (ctrl.signal.aborted) return;
       setError(e instanceof Error ? e.message : "Nu am putut genera brief-ul.");
     } finally {
-      setLoading(false);
+      if (abortRef.current === ctrl) setLoading(false);
     }
   }
 
@@ -91,9 +98,13 @@ export function BriefGenerator({
 
       <div className="min-w-0">
         <AnimatePresence mode="wait">
-          {loading ? (
+          {loading && !streamText ? (
             <motion.div key="loading" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}>
               <BriefSkeleton />
+            </motion.div>
+          ) : loading ? (
+            <motion.div key="brief" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}>
+              <StreamingView text={streamText} />
             </motion.div>
           ) : brief ? (
             <motion.div
@@ -136,27 +147,73 @@ function TrackMeta({ track }: { track?: Track }) {
   );
 }
 
-function BriefView({ brief }: { brief: Brief }) {
+/** Textul vine ca JSON: îl afișăm deja structurat. Dacă nu e JSON, arătăm textul brut. */
+function StreamingView({ text }: { text: string }) {
+  const partial = partialBrief(text);
+  if (Object.keys(partial).length === 0 && !text.trimStart().startsWith("{")) {
+    return (
+      <Card className="ring-chart-4/25">
+        <CardHeader>
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <CardTitle className="text-xl">Brief de conținut</CardTitle>
+            <AiLabel />
+          </div>
+        </CardHeader>
+        <CardContent>
+          <p className="whitespace-pre-wrap text-muted-foreground">
+            {text}
+            <Caret />
+          </p>
+        </CardContent>
+      </Card>
+    );
+  }
+  return <BriefView brief={partial} streaming />;
+}
+
+function Caret() {
+  return <span className="ml-0.5 inline-block h-[1em] w-[2px] translate-y-[2px] animate-pulse bg-radar" />;
+}
+
+function Writing({ value, className }: { value?: string; className?: string }) {
+  if (value == null) return <Skeleton className="h-5 w-3/4" />;
+  return <p className={className}>{value}</p>;
+}
+
+function BriefView({ brief, streaming = false }: { brief: Partial<Brief>; streaming?: boolean }) {
   return (
     <Card className="ring-chart-4/25">
       <CardHeader>
         <div className="flex flex-wrap items-center justify-between gap-2">
-          <CardTitle className="text-xl">Brief de conținut</CardTitle>
-          {brief.generated_by_ai && <AiLabel cached={brief.cached} />}
+          <CardTitle className="flex items-center gap-2 text-xl">
+            Brief de conținut
+            {streaming && (
+              <span className="flex items-center gap-1.5 font-mono text-[11px] font-normal text-radar">
+                <span className="size-1.5 animate-pulse rounded-full bg-radar" />
+                se scrie
+              </span>
+            )}
+          </CardTitle>
+          {(streaming || brief.generated_by_ai) && <AiLabel cached={brief.cached} />}
         </div>
       </CardHeader>
       <CardContent className="flex flex-col gap-6">
         <Section icon={<Sparkles />} title="Ideea video">
-          <p className="text-lg leading-relaxed text-pretty">{brief.video_idea}</p>
+          <Writing value={brief.video_idea} className="text-lg leading-relaxed text-pretty" />
         </Section>
 
         <Section icon={<Timer />} title="Hook-ul (primele 3 secunde)">
-          <p className="rounded-lg border-l-2 border-radar bg-radar/5 px-3 py-2 leading-relaxed">{brief.hook}</p>
+          {brief.hook == null ? (
+            <Skeleton className="h-10 w-full" />
+          ) : (
+            <p className="rounded-lg border-l-2 border-radar bg-radar/5 px-3 py-2 leading-relaxed">{brief.hook}</p>
+          )}
         </Section>
 
         <Section icon={<Clapperboard />} title="Script, cadru cu cadru">
-          <ol className="flex flex-col divide-y rounded-lg border">
-            {brief.script.map((beat, i) => (
+          {!brief.script?.length && <Skeleton className="h-24 w-full" />}
+          <ol className="flex flex-col divide-y rounded-lg border empty:hidden">
+            {brief.script?.map((beat, i) => (
               <li key={i} className="grid gap-1 p-3 sm:grid-cols-[72px_1fr_1fr] sm:gap-4">
                 <span className="font-mono text-xs text-radar">{beat.time}</span>
                 <span>{beat.shot}</span>
@@ -170,16 +227,17 @@ function BriefView({ brief }: { brief: Brief }) {
 
         <div className="grid gap-6 sm:grid-cols-2">
           <Section icon={<Music2 />} title="Cum folosim piesa">
-            <p className="text-muted-foreground">{brief.sound_usage}</p>
+            <Writing value={brief.sound_usage} className="text-muted-foreground" />
           </Section>
           <Section icon={<Timer />} title="De ce acum">
-            <p className="text-muted-foreground">{brief.why_now}</p>
+            <Writing value={brief.why_now} className="text-muted-foreground" />
           </Section>
         </div>
 
         <Section icon={<Hash />} title="Hashtag-uri">
-          <div className="flex flex-wrap gap-2">
-            {brief.hashtags.map((h) => (
+          {!brief.hashtags?.length && <Skeleton className="h-6 w-1/2" />}
+          <div className="flex flex-wrap gap-2 empty:hidden">
+            {brief.hashtags?.map((h) => (
               <span key={h} className="rounded-full bg-muted px-2.5 py-1 font-mono text-xs">
                 {h}
               </span>
@@ -188,7 +246,7 @@ function BriefView({ brief }: { brief: Brief }) {
         </Section>
 
         <Section icon={<AlertTriangle />} title="Riscuri">
-          <p className="text-muted-foreground">{brief.risks}</p>
+          <Writing value={brief.risks} className="text-muted-foreground" />
         </Section>
       </CardContent>
     </Card>
