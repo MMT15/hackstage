@@ -81,12 +81,16 @@ function SlideFrame({ slide, index, print }: { slide: SlideDef; index: number; p
         // eslint-disable-next-line @next/next/no-img-element
         <img src={slide.image.src} alt={slide.image.alt} className="absolute inset-0 size-full object-contain" />
       ) : (
-        <div className="slide-grid absolute inset-0 px-[7cqw] pt-[5cqw] pb-[7cqw]">{slide.body}</div>
+        <div className="slide-grid absolute inset-0 px-[7cqw] pt-[5cqw] pb-[7cqw]">
+          {print && slide.printBody ? slide.printBody : slide.body}
+        </div>
       )}
       {/* Graficele au deja sursa scrisă în ele: acolo nu punem footer. */}
       {!slide.image && (
         <footer className="absolute inset-x-[7cqw] bottom-[2.2cqw] flex items-end justify-between gap-[3cqw] text-[1.05cqw] text-muted-foreground/80">
-          <span className="text-pretty">{slide.source && `Sursa: ${slide.source}`}</span>
+          <span className="text-pretty">
+            {(print && slide.printSource) || slide.source ? `Sursa: ${(print && slide.printSource) || slide.source}` : null}
+          </span>
           <span className="shrink-0 font-mono tabular-nums">
             Trend Radar · {index + 1}/{SLIDES.length}
           </span>
