@@ -86,7 +86,7 @@ Data creării sunetului e decodată din ID. „Clipuri” = numărul de clipuri 
 - **Wikipedia pageviews: gratuit, oficial, istoric, zilnic.** Sursă: Wikimedia REST API. Curbele sunt salvate în `data/curbe/`.
   - Articolul „Connie Francis”, vizualizări pe săptămână: ~7–8k în martie → 15k (săpt. 14 apr) → 17k (21 apr) → 23k (28 apr) → 36k → 55k → **vârf ~70k în săpt. 19 mai** (~9× față de martie).
   - Articolul piesei „Pretty Little Baby” **a fost creat abia pe 17 mai 2025**, după ce trendul explodase. Încă un detaliu bun pentru pitch.
-- **Lead time (calculat):** primul semnal clar, cu un creator mic și milioane de views (22 apr), apare cu **27 de zile** înaintea săptămânii de vârf a atenției publice (19 mai).
+- **Lead time:** ~4 săptămâni. **Cifra oficială e cea din pipeline: 26 de zile** (22 apr → săptămâna din 18 mai, cu săptămâni duminică–sâmbătă, ca Google Trends). Analiza manuală inițială dădea 27 de zile, pe săptămâni luni–duminică.
 - **Google Trends** (căutarea „Pretty Little Baby”, la nivel mondial, pe săptămâni; `data/curbe/google_trends_pretty_little_baby.csv`). Confirmă curba de pe Wikipedia:
   - 0 până în săpt. 13 apr 2025;
   - **1** în săpt. 20 apr (exact săptămâna primului semnal TikTok, 22 apr);
@@ -95,7 +95,7 @@ Data creării sunetului e decodată din ID. „Clipuri” = numărul de clipuri 
 - **Două surse independente (Wikipedia și Google) dau același vârf: săptămâna 18–19 mai 2025.**
 
 ### Corelația: clipurile virale TikTok (Apify) vs. atenția publică (Google, Wikipedia)
-Date: 168 de clipuri unice (sunetul din 2022 + sunetul oficial), numărate pe săptămâna publicării.
+Date: 140 de clipuri unice (sunetul din 2022 + sunetul oficial), numărate pe săptămâna publicării.
 | Săpt. din | Clipuri virale | din care creatori mici | Views ale acestor clipuri | Google | Wikipedia |
 |---|---|---|---|---|---|
 | 13 apr | 1 | 0 | 7M | 0 | 14.797 |
@@ -113,6 +113,8 @@ Date: 168 de clipuri unice (sunetul din 2022 + sunetul oficial), numărate pe s�
 | 1 săpt. | 0,51 | 0,55 |
 | 2 săpt. | 0,80 | 0,79 |
 | **3 săpt.** | **0,88** | **0,85** |
+
+**Cifrele oficiale (pipeline, `GET /backtest/pretty-little-baby`):** r = 0,83 (Google) / 0,84 (Wikipedia) la 3 săptămâni; 0,09 / 0,25 în aceeași săptămână. Tabelul de mai sus e analiza manuală inițială (fereastră ușor diferită).
 
 **Concluzie:** activitatea virală de pe TikTok **precede** atenția publică cu ~2–3 săptămâni. În aceeași săptămână corelația e aproape zero; cu 3 săptămâni decalaj devine foarte puternică.
 - ⚠️ Limite: un singur trend, 17 săptămâni, eșantion format din cele mai populare clipuri (nu toate). E o **ilustrare**, nu o dovadă statistică.

@@ -5,7 +5,7 @@
 ## Trendul-poveste: datele reale pe care le avem (vezi `surse-date.md`)
 - 22 apr 2025: un creator cu 3.582 de followeri → 8,9 mil. views pe un sunet vechi din 2022.
 - 14 mai: apare sunetul oficial. 17 mai: apare articolul Wikipedia al piesei.
-- Atenția publică atinge vârful în săptămâna 18–19 mai (confirmat de Wikipedia **și** de Google Trends): **27 de zile după primul semnal**.
+- Atenția publică atinge vârful în săptămâna 18–19 mai (confirmat de Wikipedia **și** de Google Trends): **26 de zile după primul semnal** (calculat de pipeline: alertă 22 apr → vârf în săptămâna din 18 mai).
 - **Fraza-cheie:** *„În săptămâna în care radarul ar fi dat alerta, interesul de căutare pe Google era 1 din 100. Patru săptămâni mai târziu era 100.”*
 
 ## Structura

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "pretty-little-baby",
+    "name": "Pretty Little Baby",
+    "artist": "Connie Francis",
+    "title_match": "pretty little baby",
+    "main_official_sound": "7504108759648995345",
+    "clip_files": ["plb_2022_500.json", "test_sunete.json"],
+    "clip_sounds": ["7146370280443627521", "7504108759648995345"],
+    "google_trends_csv": "google_trends_pretty_little_baby.csv",
+    "wikipedia_csv": "wikipedia_Connie_Francis.csv"
+  },
+  {
+    "id": "dame-un-grrr",
+    "name": "Dame Un Grrr",
+    "artist": "Fantomel & Kate Linn",
+    "title_match": "dame un grrr",
+    "main_official_sound": "7514238209585448977",
+    "clip_files": ["test_sunete.json"],
+    "clip_sounds": ["7514238209585448977", "7506848319139678998"],
+    "extra_sounds": [
+      {"sound_id": "7506848319139678998", "title": "sunet original", "author": "Fantomel", "kind": "original_sound"}
+    ],
+    "google_trends_csv": null,
+    "wikipedia_csv": null
+  },
+  {
+    "id": "anxiety",
+    "name": "Anxiety",
+    "artist": "Doechii",
+    "title_match": "anxiety",
+    "main_official_sound": "7474209817062574850",
+    "clip_files": ["test_sunete.json"],
+    "clip_sounds": ["7474209817062574850"],
+    "google_trends_csv": null,
+    "wikipedia_csv": "wikipedia_Doechii.csv"
+  }
+]

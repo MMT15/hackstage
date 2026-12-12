@@ -1,0 +1,1471 @@
+{
+  "generated_at": "2026-12-12T11:43:05",
+  "trends": [
+    {
+      "id": "pretty-little-baby",
+      "name": "Pretty Little Baby",
+      "artist": "Connie Francis",
+      "platforms": [
+        "tiktok"
+      ],
+      "status": "peaked",
+      "early_score": 100,
+      "alert_date": "2025-04-22",
+      "peak_date": "2025-05-18",
+      "peak_source": "Google Trends + Wikipedia",
+      "lead_time_days": 26,
+      "sounds_count": 4,
+      "total_videos": 3722175,
+      "sparkline": [
+        {
+          "date": "2025-03-16",
+          "value": 0
+        },
+        {
+          "date": "2025-03-23",
+          "value": 1
+        },
+        {
+          "date": "2025-03-30",
+          "value": 0
+        },
+        {
+          "date": "2025-04-06",
+          "value": 0
+        },
+        {
+          "date": "2025-04-13",
+          "value": 1
+        },
+        {
+          "date": "2025-04-20",
+          "value": 12
+        },
+        {
+          "date": "2025-04-27",
+          "value": 22
+        },
+        {
+          "date": "2025-05-04",
+          "value": 37
+        },
+        {
+          "date": "2025-05-11",
+          "value": 27
+        },
+        {
+          "date": "2025-05-18",
+          "value": 12
+        },
+        {
+          "date": "2025-05-25",
+          "value": 8
+        },
+        {
+          "date": "2025-06-01",
+          "value": 3
+        },
+        {
+          "date": "2025-06-08",
+          "value": 3
+        },
+        {
+          "date": "2025-06-15",
+          "value": 2
+        },
+        {
+          "date": "2025-06-22",
+          "value": 2
+        },
+        {
+          "date": "2025-06-29",
+          "value": 1
+        },
+        {
+          "date": "2025-07-06",
+          "value": 0
+        },
+        {
+          "date": "2025-07-13",
+          "value": 0
+        }
+      ],
+      "explanation": null,
+      "sounds": [
+        {
+          "sound_id": "7504108759648995345",
+          "title": "Pretty Little Baby",
+          "author": "Connie Francis",
+          "kind": "official",
+          "created_date": "2025-05-14",
+          "videos": 2542428,
+          "is_early": false
+        },
+        {
+          "sound_id": "7146370280443627521",
+          "title": "Pretty Little Baby",
+          "author": "Connie Francis",
+          "kind": "official",
+          "created_date": "2022-09-23",
+          "videos": 1151394,
+          "is_early": true
+        },
+        {
+          "sound_id": "7510023153583654913",
+          "title": "Pretty Little Baby",
+          "author": "Connie Francis & LIZOT",
+          "kind": "remix",
+          "created_date": "2025-05-30",
+          "videos": 27122,
+          "is_early": false
+        },
+        {
+          "sound_id": "7024293431699343362",
+          "title": "Pretty Little Baby (可愛いベイビー) - Japanese Version - Japanese Version",
+          "author": "Connie Francis",
+          "kind": "other_language",
+          "created_date": "2021-10-29",
+          "videos": 1231,
+          "is_early": false
+        }
+      ],
+      "timeline": [
+        {
+          "week": "2025-03-16",
+          "viral_clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "early_score": 0,
+          "google_trends": 0.0,
+          "wikipedia_views": 7546
+        },
+        {
+          "week": "2025-03-23",
+          "viral_clips": 1,
+          "small_creator_clips": 0,
+          "clip_views": 5300000,
+          "early_score": 38,
+          "google_trends": 0.0,
+          "wikipedia_views": 8332
+        },
+        {
+          "week": "2025-03-30",
+          "viral_clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "early_score": 0,
+          "google_trends": 0.0,
+          "wikipedia_views": 10822
+        },
+        {
+          "week": "2025-04-06",
+          "viral_clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "early_score": 0,
+          "google_trends": 0.0,
+          "wikipedia_views": 8446
+        },
+        {
+          "week": "2025-04-13",
+          "viral_clips": 1,
+          "small_creator_clips": 0,
+          "clip_views": 7300000,
+          "early_score": 38,
+          "google_trends": 0.0,
+          "wikipedia_views": 14797
+        },
+        {
+          "week": "2025-04-20",
+          "viral_clips": 12,
+          "small_creator_clips": 4,
+          "clip_views": 151800000,
+          "early_score": 100,
+          "google_trends": 1.0,
+          "wikipedia_views": 10309
+        },
+        {
+          "week": "2025-04-27",
+          "viral_clips": 22,
+          "small_creator_clips": 6,
+          "clip_views": 482500000,
+          "early_score": 99,
+          "google_trends": 5.0,
+          "wikipedia_views": 28676
+        },
+        {
+          "week": "2025-05-04",
+          "viral_clips": 37,
+          "small_creator_clips": 16,
+          "clip_views": 1288800000,
+          "early_score": 96,
+          "google_trends": 28.0,
+          "wikipedia_views": 31453
+        },
+        {
+          "week": "2025-05-11",
+          "viral_clips": 27,
+          "small_creator_clips": 8,
+          "clip_views": 686700000,
+          "early_score": 59,
+          "google_trends": 72.0,
+          "wikipedia_views": 53684
+        },
+        {
+          "week": "2025-05-18",
+          "viral_clips": 12,
+          "small_creator_clips": 4,
+          "clip_views": 272500000,
+          "early_score": 0,
+          "google_trends": 100.0,
+          "wikipedia_views": 68681
+        },
+        {
+          "week": "2025-05-25",
+          "viral_clips": 8,
+          "small_creator_clips": 3,
+          "clip_views": 164700000,
+          "early_score": 35,
+          "google_trends": 99.0,
+          "wikipedia_views": 67629
+        },
+        {
+          "week": "2025-06-01",
+          "viral_clips": 3,
+          "small_creator_clips": 2,
+          "clip_views": 119900000,
+          "early_score": 36,
+          "google_trends": 90.0,
+          "wikipedia_views": 65411
+        },
+        {
+          "week": "2025-06-08",
+          "viral_clips": 3,
+          "small_creator_clips": 0,
+          "clip_views": 107100000,
+          "early_score": 5,
+          "google_trends": 69.0,
+          "wikipedia_views": 58789
+        },
+        {
+          "week": "2025-06-15",
+          "viral_clips": 2,
+          "small_creator_clips": 1,
+          "clip_views": 41000000,
+          "early_score": 23,
+          "google_trends": 62.0,
+          "wikipedia_views": 36142
+        },
+        {
+          "week": "2025-06-22",
+          "viral_clips": 2,
+          "small_creator_clips": 0,
+          "clip_views": 107600000,
+          "early_score": 8,
+          "google_trends": 50.0,
+          "wikipedia_views": 32357
+        },
+        {
+          "week": "2025-06-29",
+          "viral_clips": 1,
+          "small_creator_clips": 0,
+          "clip_views": 29700000,
+          "early_score": 9,
+          "google_trends": 39.0,
+          "wikipedia_views": 44593
+        },
+        {
+          "week": "2025-07-06",
+          "viral_clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "early_score": 0,
+          "google_trends": 33.0,
+          "wikipedia_views": 29628
+        },
+        {
+          "week": "2025-07-13",
+          "viral_clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "early_score": 0,
+          "google_trends": 66.0,
+          "wikipedia_views": 9347
+        }
+      ],
+      "signals": [
+        {
+          "key": "small_creator_breakout",
+          "label": "Creator mic cu milioane de views",
+          "value": "3.582 followeri → 8,9 mil. views",
+          "date": "2025-04-22",
+          "weight": 0.35
+        },
+        {
+          "key": "acceleration",
+          "label": "Accelerare clipuri virale",
+          "value": "0 → 1 → 12 clipuri virale / săptămână",
+          "date": "2025-04-20",
+          "weight": 0.3
+        },
+        {
+          "key": "pre_official_sound",
+          "label": "Trend înaintea sunetului oficial principal",
+          "value": "sunetul oficial principal apare pe 2025-05-14",
+          "date": "2025-04-20",
+          "weight": 0.2
+        },
+        {
+          "key": "low_saturation",
+          "label": "Atenția publică încă mică",
+          "value": "Google Trends: 1/100",
+          "date": "2025-04-20",
+          "weight": 0.15
+        }
+      ],
+      "example_posts": [
+        {
+          "post_id": "7485119992262872351",
+          "url": "https://www.tiktok.com/player/v1/7485119992262872351",
+          "created_date": "2025-03-23",
+          "views": 5300000,
+          "creator_bucket": "50k-500k"
+        },
+        {
+          "post_id": "7493668069554851102",
+          "url": "https://www.tiktok.com/player/v1/7493668069554851102",
+          "created_date": "2025-04-15",
+          "views": 7300000,
+          "creator_bucket": "50k-500k"
+        },
+        {
+          "post_id": "7495533830313430318",
+          "url": "https://www.tiktok.com/player/v1/7495533830313430318",
+          "created_date": "2025-04-20",
+          "views": 17100000,
+          "creator_bucket": "50k-500k"
+        },
+        {
+          "post_id": "7495858301050047775",
+          "url": "https://www.tiktok.com/player/v1/7495858301050047775",
+          "created_date": "2025-04-21",
+          "views": 12600000,
+          "creator_bucket": "50k-500k"
+        },
+        {
+          "post_id": "7495645091667774740",
+          "url": "https://www.tiktok.com/player/v1/7495645091667774740",
+          "created_date": "2025-04-21",
+          "views": 7600000,
+          "creator_bucket": "50k-500k"
+        },
+        {
+          "post_id": "7496134175284612370",
+          "url": "https://www.tiktok.com/player/v1/7496134175284612370",
+          "created_date": "2025-04-22",
+          "views": 8900000,
+          "creator_bucket": "<10k"
+        }
+      ],
+      "backtest": {
+        "trend_id": "pretty-little-baby",
+        "alert_date": "2025-04-22",
+        "peak_date": "2025-05-18",
+        "peak_source": "Google Trends + Wikipedia",
+        "lead_time_days": 26,
+        "threshold": 60,
+        "series": [
+          {
+            "week": "2025-03-16",
+            "early_score": 0,
+            "google_trends": 0.0,
+            "wikipedia_views": 7546
+          },
+          {
+            "week": "2025-03-23",
+            "early_score": 38,
+            "google_trends": 0.0,
+            "wikipedia_views": 8332
+          },
+          {
+            "week": "2025-03-30",
+            "early_score": 0,
+            "google_trends": 0.0,
+            "wikipedia_views": 10822
+          },
+          {
+            "week": "2025-04-06",
+            "early_score": 0,
+            "google_trends": 0.0,
+            "wikipedia_views": 8446
+          },
+          {
+            "week": "2025-04-13",
+            "early_score": 38,
+            "google_trends": 0.0,
+            "wikipedia_views": 14797
+          },
+          {
+            "week": "2025-04-20",
+            "early_score": 100,
+            "google_trends": 1.0,
+            "wikipedia_views": 10309
+          },
+          {
+            "week": "2025-04-27",
+            "early_score": 99,
+            "google_trends": 5.0,
+            "wikipedia_views": 28676
+          },
+          {
+            "week": "2025-05-04",
+            "early_score": 96,
+            "google_trends": 28.0,
+            "wikipedia_views": 31453
+          },
+          {
+            "week": "2025-05-11",
+            "early_score": 59,
+            "google_trends": 72.0,
+            "wikipedia_views": 53684
+          },
+          {
+            "week": "2025-05-18",
+            "early_score": 0,
+            "google_trends": 100.0,
+            "wikipedia_views": 68681
+          },
+          {
+            "week": "2025-05-25",
+            "early_score": 35,
+            "google_trends": 99.0,
+            "wikipedia_views": 67629
+          },
+          {
+            "week": "2025-06-01",
+            "early_score": 36,
+            "google_trends": 90.0,
+            "wikipedia_views": 65411
+          },
+          {
+            "week": "2025-06-08",
+            "early_score": 5,
+            "google_trends": 69.0,
+            "wikipedia_views": 58789
+          },
+          {
+            "week": "2025-06-15",
+            "early_score": 23,
+            "google_trends": 62.0,
+            "wikipedia_views": 36142
+          },
+          {
+            "week": "2025-06-22",
+            "early_score": 8,
+            "google_trends": 50.0,
+            "wikipedia_views": 32357
+          },
+          {
+            "week": "2025-06-29",
+            "early_score": 9,
+            "google_trends": 39.0,
+            "wikipedia_views": 44593
+          },
+          {
+            "week": "2025-07-06",
+            "early_score": 0,
+            "google_trends": 33.0,
+            "wikipedia_views": 29628
+          },
+          {
+            "week": "2025-07-13",
+            "early_score": 0,
+            "google_trends": 66.0,
+            "wikipedia_views": 9347
+          }
+        ],
+        "lag_correlation": [
+          {
+            "lag_weeks": 0,
+            "google_r": 0.09,
+            "wikipedia_r": 0.25
+          },
+          {
+            "lag_weeks": 1,
+            "google_r": 0.47,
+            "wikipedia_r": 0.57
+          },
+          {
+            "lag_weeks": 2,
+            "google_r": 0.75,
+            "wikipedia_r": 0.79
+          },
+          {
+            "lag_weeks": 3,
+            "google_r": 0.83,
+            "wikipedia_r": 0.84
+          }
+        ],
+        "notes": "Eșantion: 140 dintre cele mai populare clipuri servite de TikTok, nu toate clipurile."
+      },
+      "_sample_size": 140
+    },
+    {
+      "id": "dame-un-grrr",
+      "name": "Dame Un Grrr",
+      "artist": "Fantomel & Kate Linn",
+      "platforms": [
+        "tiktok"
+      ],
+      "status": "golden_window",
+      "early_score": 71,
+      "alert_date": "2025-06-23",
+      "peak_date": null,
+      "peak_source": null,
+      "lead_time_days": null,
+      "sounds_count": 2,
+      "total_videos": 4154099,
+      "sparkline": [
+        {
+          "date": "2025-05-11",
+          "value": 0
+        },
+        {
+          "date": "2025-05-18",
+          "value": 1
+        },
+        {
+          "date": "2025-05-25",
+          "value": 0
+        },
+        {
+          "date": "2025-06-01",
+          "value": 0
+        },
+        {
+          "date": "2025-06-08",
+          "value": 5
+        },
+        {
+          "date": "2025-06-15",
+          "value": 18
+        },
+        {
+          "date": "2025-06-22",
+          "value": 21
+        },
+        {
+          "date": "2025-06-29",
+          "value": 15
+        },
+        {
+          "date": "2025-07-06",
+          "value": 8
+        },
+        {
+          "date": "2025-07-13",
+          "value": 1
+        },
+        {
+          "date": "2025-07-20",
+          "value": 3
+        },
+        {
+          "date": "2025-07-27",
+          "value": 1
+        },
+        {
+          "date": "2025-08-03",
+          "value": 0
+        },
+        {
+          "date": "2025-08-10",
+          "value": 0
+        },
+        {
+          "date": "2025-08-17",
+          "value": 3
+        },
+        {
+          "date": "2025-08-24",
+          "value": 0
+        },
+        {
+          "date": "2025-08-31",
+          "value": 1
+        },
+        {
+          "date": "2025-09-07",
+          "value": 0
+        }
+      ],
+      "explanation": null,
+      "sounds": [
+        {
+          "sound_id": "7506848319139678998",
+          "title": "sunet original",
+          "author": "Fantomel",
+          "kind": "original_sound",
+          "created_date": "2025-05-21",
+          "videos": 3000000,
+          "is_early": true
+        },
+        {
+          "sound_id": "7514238209585448977",
+          "title": "Dame Un Grrr",
+          "author": "Fantomel & Kate Linn",
+          "kind": "official",
+          "created_date": "2025-06-10",
+          "videos": 1154099,
+          "is_early": false
+        }
+      ],
+      "timeline": [
+        {
+          "week": "2025-05-11",
+          "viral_clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "early_score": 0,
+          "google_trends": null,
+          "wikipedia_views": null
+        },
+        {
+          "week": "2025-05-18",
+          "viral_clips": 1,
+          "small_creator_clips": 0,
+          "clip_views": 71900000,
+          "early_score": 30,
+          "google_trends": null,
+          "wikipedia_views": null
+        },
+        {
+          "week": "2025-05-25",
+          "viral_clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "early_score": 0,
+          "google_trends": null,
+          "wikipedia_views": null
+        },
+        {
+          "week": "2025-06-01",
+          "viral_clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "early_score": 0,
+          "google_trends": null,
+          "wikipedia_views": null
+        },
+        {
+          "week": "2025-06-08",
+          "viral_clips": 5,
+          "small_creator_clips": 0,
+          "clip_views": 72200000,
+          "early_score": 42,
+          "google_trends": null,
+          "wikipedia_views": null
+        },
+        {
+          "week": "2025-06-15",
+          "viral_clips": 18,
+          "small_creator_clips": 0,
+          "clip_views": 396400000,
+          "early_score": 38,
+          "google_trends": null,
+          "wikipedia_views": null
+        },
+        {
+          "week": "2025-06-22",
+          "viral_clips": 21,
+          "small_creator_clips": 5,
+          "clip_views": 623400000,
+          "early_score": 71,
+          "google_trends": null,
+          "wikipedia_views": null
+        },
+        {
+          "week": "2025-06-29",
+          "viral_clips": 15,
+          "small_creator_clips": 1,
+          "clip_views": 231600000,
+          "early_score": 8,
+          "google_trends": null,
+          "wikipedia_views": null
+        },
+        {
+          "week": "2025-07-06",
+          "viral_clips": 8,
+          "small_creator_clips": 1,
+          "clip_views": 108400000,
+          "early_score": 25,
+          "google_trends": null,
+          "wikipedia_views": null
+        },
+        {
+          "week": "2025-07-13",
+          "viral_clips": 1,
+          "small_creator_clips": 0,
+          "clip_views": 3900000,
+          "early_score": 8,
+          "google_trends": null,
+          "wikipedia_views": null
+        },
+        {
+          "week": "2025-07-20",
+          "viral_clips": 3,
+          "small_creator_clips": 1,
+          "clip_views": 37500000,
+          "early_score": 8,
+          "google_trends": null,
+          "wikipedia_views": null
+        },
+        {
+          "week": "2025-07-27",
+          "viral_clips": 1,
+          "small_creator_clips": 0,
+          "clip_views": 5800000,
+          "early_score": 8,
+          "google_trends": null,
+          "wikipedia_views": null
+        },
+        {
+          "week": "2025-08-03",
+          "viral_clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "early_score": 0,
+          "google_trends": null,
+          "wikipedia_views": null
+        },
+        {
+          "week": "2025-08-10",
+          "viral_clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "early_score": 0,
+          "google_trends": null,
+          "wikipedia_views": null
+        },
+        {
+          "week": "2025-08-17",
+          "viral_clips": 3,
+          "small_creator_clips": 0,
+          "clip_views": 12404700,
+          "early_score": 16,
+          "google_trends": null,
+          "wikipedia_views": null
+        },
+        {
+          "week": "2025-08-24",
+          "viral_clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "early_score": 0,
+          "google_trends": null,
+          "wikipedia_views": null
+        },
+        {
+          "week": "2025-08-31",
+          "viral_clips": 1,
+          "small_creator_clips": 0,
+          "clip_views": 5200000,
+          "early_score": 8,
+          "google_trends": null,
+          "wikipedia_views": null
+        },
+        {
+          "week": "2025-09-07",
+          "viral_clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "early_score": 0,
+          "google_trends": null,
+          "wikipedia_views": null
+        }
+      ],
+      "signals": [
+        {
+          "key": "small_creator_breakout",
+          "label": "Creator mic cu milioane de views",
+          "value": "6.077 followeri → 5,2 mil. views",
+          "date": "2025-06-23",
+          "weight": 0.35
+        },
+        {
+          "key": "acceleration",
+          "label": "Accelerare clipuri virale",
+          "value": "5 → 18 → 21 clipuri virale / săptămână",
+          "date": "2025-06-22",
+          "weight": 0.3
+        }
+      ],
+      "example_posts": [
+        {
+          "post_id": "7506848294463769879",
+          "url": "https://www.tiktok.com/player/v1/7506848294463769879",
+          "created_date": "2025-05-21",
+          "views": 71900000,
+          "creator_bucket": "500k+"
+        },
+        {
+          "post_id": "7513731412625870086",
+          "url": "https://www.tiktok.com/player/v1/7513731412625870086",
+          "created_date": "2025-06-08",
+          "views": 6300000,
+          "creator_bucket": "50k-500k"
+        },
+        {
+          "post_id": "7515309368816979206",
+          "url": "https://www.tiktok.com/player/v1/7515309368816979206",
+          "created_date": "2025-06-13",
+          "views": 3700000,
+          "creator_bucket": "50k-500k"
+        },
+        {
+          "post_id": "7515856942896614664",
+          "url": "https://www.tiktok.com/player/v1/7515856942896614664",
+          "created_date": "2025-06-14",
+          "views": 30800000,
+          "creator_bucket": "500k+"
+        },
+        {
+          "post_id": "7515728500746128662",
+          "url": "https://www.tiktok.com/player/v1/7515728500746128662",
+          "created_date": "2025-06-14",
+          "views": 23800000,
+          "creator_bucket": "50k-500k"
+        },
+        {
+          "post_id": "7515757480727694600",
+          "url": "https://www.tiktok.com/player/v1/7515757480727694600",
+          "created_date": "2025-06-14",
+          "views": 7600000,
+          "creator_bucket": "50k-500k"
+        }
+      ],
+      "backtest": {
+        "trend_id": "dame-un-grrr",
+        "alert_date": "2025-06-23",
+        "peak_date": null,
+        "peak_source": null,
+        "lead_time_days": null,
+        "threshold": 60,
+        "series": [
+          {
+            "week": "2025-05-11",
+            "early_score": 0,
+            "google_trends": null,
+            "wikipedia_views": null
+          },
+          {
+            "week": "2025-05-18",
+            "early_score": 30,
+            "google_trends": null,
+            "wikipedia_views": null
+          },
+          {
+            "week": "2025-05-25",
+            "early_score": 0,
+            "google_trends": null,
+            "wikipedia_views": null
+          },
+          {
+            "week": "2025-06-01",
+            "early_score": 0,
+            "google_trends": null,
+            "wikipedia_views": null
+          },
+          {
+            "week": "2025-06-08",
+            "early_score": 42,
+            "google_trends": null,
+            "wikipedia_views": null
+          },
+          {
+            "week": "2025-06-15",
+            "early_score": 38,
+            "google_trends": null,
+            "wikipedia_views": null
+          },
+          {
+            "week": "2025-06-22",
+            "early_score": 71,
+            "google_trends": null,
+            "wikipedia_views": null
+          },
+          {
+            "week": "2025-06-29",
+            "early_score": 8,
+            "google_trends": null,
+            "wikipedia_views": null
+          },
+          {
+            "week": "2025-07-06",
+            "early_score": 25,
+            "google_trends": null,
+            "wikipedia_views": null
+          },
+          {
+            "week": "2025-07-13",
+            "early_score": 8,
+            "google_trends": null,
+            "wikipedia_views": null
+          },
+          {
+            "week": "2025-07-20",
+            "early_score": 8,
+            "google_trends": null,
+            "wikipedia_views": null
+          },
+          {
+            "week": "2025-07-27",
+            "early_score": 8,
+            "google_trends": null,
+            "wikipedia_views": null
+          },
+          {
+            "week": "2025-08-03",
+            "early_score": 0,
+            "google_trends": null,
+            "wikipedia_views": null
+          },
+          {
+            "week": "2025-08-10",
+            "early_score": 0,
+            "google_trends": null,
+            "wikipedia_views": null
+          },
+          {
+            "week": "2025-08-17",
+            "early_score": 16,
+            "google_trends": null,
+            "wikipedia_views": null
+          },
+          {
+            "week": "2025-08-24",
+            "early_score": 0,
+            "google_trends": null,
+            "wikipedia_views": null
+          },
+          {
+            "week": "2025-08-31",
+            "early_score": 8,
+            "google_trends": null,
+            "wikipedia_views": null
+          },
+          {
+            "week": "2025-09-07",
+            "early_score": 0,
+            "google_trends": null,
+            "wikipedia_views": null
+          }
+        ],
+        "lag_correlation": [
+          {
+            "lag_weeks": 0,
+            "google_r": null,
+            "wikipedia_r": null
+          },
+          {
+            "lag_weeks": 1,
+            "google_r": null,
+            "wikipedia_r": null
+          },
+          {
+            "lag_weeks": 2,
+            "google_r": null,
+            "wikipedia_r": null
+          },
+          {
+            "lag_weeks": 3,
+            "google_r": null,
+            "wikipedia_r": null
+          }
+        ],
+        "notes": "Eșantion: 80 dintre cele mai populare clipuri servite de TikTok, nu toate clipurile."
+      },
+      "_sample_size": 80
+    },
+    {
+      "id": "anxiety",
+      "name": "Anxiety",
+      "artist": "Doechii",
+      "platforms": [
+        "tiktok"
+      ],
+      "status": "peaked",
+      "early_score": 57,
+      "alert_date": null,
+      "peak_date": "2025-03-09",
+      "peak_source": "Wikipedia",
+      "lead_time_days": null,
+      "sounds_count": 4,
+      "total_videos": 4902293,
+      "sparkline": [
+        {
+          "date": "2025-02-16",
+          "value": 0
+        },
+        {
+          "date": "2025-02-23",
+          "value": 1
+        },
+        {
+          "date": "2025-03-02",
+          "value": 7
+        },
+        {
+          "date": "2025-03-09",
+          "value": 9
+        },
+        {
+          "date": "2025-03-16",
+          "value": 5
+        },
+        {
+          "date": "2025-03-23",
+          "value": 5
+        },
+        {
+          "date": "2025-03-30",
+          "value": 3
+        },
+        {
+          "date": "2025-04-06",
+          "value": 4
+        },
+        {
+          "date": "2025-04-13",
+          "value": 1
+        },
+        {
+          "date": "2025-04-20",
+          "value": 0
+        },
+        {
+          "date": "2025-04-27",
+          "value": 2
+        },
+        {
+          "date": "2025-05-04",
+          "value": 0
+        },
+        {
+          "date": "2025-05-11",
+          "value": 1
+        },
+        {
+          "date": "2025-05-18",
+          "value": 0
+        },
+        {
+          "date": "2025-05-25",
+          "value": 0
+        },
+        {
+          "date": "2025-06-01",
+          "value": 0
+        },
+        {
+          "date": "2025-06-08",
+          "value": 0
+        },
+        {
+          "date": "2025-06-15",
+          "value": 0
+        }
+      ],
+      "explanation": null,
+      "sounds": [
+        {
+          "sound_id": "7474209817062574850",
+          "title": "Anxiety",
+          "author": "Doechii",
+          "kind": "official",
+          "created_date": "2025-02-22",
+          "videos": 4206462,
+          "is_early": false
+        },
+        {
+          "sound_id": "7471355364306668310",
+          "title": "Anxiety",
+          "author": "Doechii",
+          "kind": "official",
+          "created_date": "2025-02-14",
+          "videos": 482703,
+          "is_early": true
+        },
+        {
+          "sound_id": "7478072813246990353",
+          "title": "Anxiety",
+          "author": "Doechii",
+          "kind": "official",
+          "created_date": "2025-03-04",
+          "videos": 211586,
+          "is_early": false
+        },
+        {
+          "sound_id": "7476580210985437998",
+          "title": "Anxiety Doechii Full Version",
+          "author": "Doechii",
+          "kind": "other_language",
+          "created_date": "2025-02-28",
+          "videos": 1542,
+          "is_early": false
+        }
+      ],
+      "timeline": [
+        {
+          "week": "2025-02-16",
+          "viral_clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "early_score": 0,
+          "google_trends": null,
+          "wikipedia_views": 136180
+        },
+        {
+          "week": "2025-02-23",
+          "viral_clips": 1,
+          "small_creator_clips": 0,
+          "clip_views": 11300000,
+          "early_score": 10,
+          "google_trends": null,
+          "wikipedia_views": 114220
+        },
+        {
+          "week": "2025-03-02",
+          "viral_clips": 7,
+          "small_creator_clips": 0,
+          "clip_views": 156100000,
+          "early_score": 27,
+          "google_trends": null,
+          "wikipedia_views": 144302
+        },
+        {
+          "week": "2025-03-09",
+          "viral_clips": 9,
+          "small_creator_clips": 2,
+          "clip_views": 553800000,
+          "early_score": 57,
+          "google_trends": null,
+          "wikipedia_views": 203318
+        },
+        {
+          "week": "2025-03-16",
+          "viral_clips": 5,
+          "small_creator_clips": 0,
+          "clip_views": 213800000,
+          "early_score": 8,
+          "google_trends": null,
+          "wikipedia_views": 170789
+        },
+        {
+          "week": "2025-03-23",
+          "viral_clips": 5,
+          "small_creator_clips": 2,
+          "clip_views": 81100000,
+          "early_score": 42,
+          "google_trends": null,
+          "wikipedia_views": 110483
+        },
+        {
+          "week": "2025-03-30",
+          "viral_clips": 3,
+          "small_creator_clips": 1,
+          "clip_views": 55400000,
+          "early_score": 8,
+          "google_trends": null,
+          "wikipedia_views": 83868
+        },
+        {
+          "week": "2025-04-06",
+          "viral_clips": 4,
+          "small_creator_clips": 0,
+          "clip_views": 90400000,
+          "early_score": 8,
+          "google_trends": null,
+          "wikipedia_views": 67518
+        },
+        {
+          "week": "2025-04-13",
+          "viral_clips": 1,
+          "small_creator_clips": 0,
+          "clip_views": 13300000,
+          "early_score": 8,
+          "google_trends": null,
+          "wikipedia_views": 73304
+        },
+        {
+          "week": "2025-04-20",
+          "viral_clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "early_score": 0,
+          "google_trends": null,
+          "wikipedia_views": 75158
+        },
+        {
+          "week": "2025-04-27",
+          "viral_clips": 2,
+          "small_creator_clips": 1,
+          "clip_views": 39900000,
+          "early_score": 30,
+          "google_trends": null,
+          "wikipedia_views": 55955
+        },
+        {
+          "week": "2025-05-04",
+          "viral_clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "early_score": 0,
+          "google_trends": null,
+          "wikipedia_views": 76703
+        },
+        {
+          "week": "2025-05-11",
+          "viral_clips": 1,
+          "small_creator_clips": 0,
+          "clip_views": 10800000,
+          "early_score": 8,
+          "google_trends": null,
+          "wikipedia_views": 51937
+        },
+        {
+          "week": "2025-05-18",
+          "viral_clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "early_score": 0,
+          "google_trends": null,
+          "wikipedia_views": 35895
+        },
+        {
+          "week": "2025-05-25",
+          "viral_clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "early_score": 0,
+          "google_trends": null,
+          "wikipedia_views": 34575
+        },
+        {
+          "week": "2025-06-01",
+          "viral_clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "early_score": 0,
+          "google_trends": null,
+          "wikipedia_views": 31151
+        },
+        {
+          "week": "2025-06-08",
+          "viral_clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "early_score": 0,
+          "google_trends": null,
+          "wikipedia_views": 52120
+        },
+        {
+          "week": "2025-06-15",
+          "viral_clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "early_score": 0,
+          "google_trends": null,
+          "wikipedia_views": 26022
+        }
+      ],
+      "signals": [],
+      "example_posts": [
+        {
+          "post_id": "7476871122412195103",
+          "url": "https://www.tiktok.com/player/v1/7476871122412195103",
+          "created_date": "2025-03-01",
+          "views": 11300000,
+          "creator_bucket": "50k-500k"
+        },
+        {
+          "post_id": "7477646071997402423",
+          "url": "https://www.tiktok.com/player/v1/7477646071997402423",
+          "created_date": "2025-03-03",
+          "views": 12300000,
+          "creator_bucket": "50k-500k"
+        },
+        {
+          "post_id": "7478447721750285573",
+          "url": "https://www.tiktok.com/player/v1/7478447721750285573",
+          "created_date": "2025-03-05",
+          "views": 14400000,
+          "creator_bucket": "500k+"
+        },
+        {
+          "post_id": "7478695813363846442",
+          "url": "https://www.tiktok.com/player/v1/7478695813363846442",
+          "created_date": "2025-03-06",
+          "views": 22100000,
+          "creator_bucket": "500k+"
+        },
+        {
+          "post_id": "7478486883937324331",
+          "url": "https://www.tiktok.com/player/v1/7478486883937324331",
+          "created_date": "2025-03-06",
+          "views": 20200000,
+          "creator_bucket": "500k+"
+        },
+        {
+          "post_id": "7478958193532603670",
+          "url": "https://www.tiktok.com/player/v1/7478958193532603670",
+          "created_date": "2025-03-07",
+          "views": 25400000,
+          "creator_bucket": "500k+"
+        }
+      ],
+      "backtest": {
+        "trend_id": "anxiety",
+        "alert_date": null,
+        "peak_date": "2025-03-09",
+        "peak_source": "Wikipedia",
+        "lead_time_days": null,
+        "threshold": 60,
+        "series": [
+          {
+            "week": "2025-02-16",
+            "early_score": 0,
+            "google_trends": null,
+            "wikipedia_views": 136180
+          },
+          {
+            "week": "2025-02-23",
+            "early_score": 10,
+            "google_trends": null,
+            "wikipedia_views": 114220
+          },
+          {
+            "week": "2025-03-02",
+            "early_score": 27,
+            "google_trends": null,
+            "wikipedia_views": 144302
+          },
+          {
+            "week": "2025-03-09",
+            "early_score": 57,
+            "google_trends": null,
+            "wikipedia_views": 203318
+          },
+          {
+            "week": "2025-03-16",
+            "early_score": 8,
+            "google_trends": null,
+            "wikipedia_views": 170789
+          },
+          {
+            "week": "2025-03-23",
+            "early_score": 42,
+            "google_trends": null,
+            "wikipedia_views": 110483
+          },
+          {
+            "week": "2025-03-30",
+            "early_score": 8,
+            "google_trends": null,
+            "wikipedia_views": 83868
+          },
+          {
+            "week": "2025-04-06",
+            "early_score": 8,
+            "google_trends": null,
+            "wikipedia_views": 67518
+          },
+          {
+            "week": "2025-04-13",
+            "early_score": 8,
+            "google_trends": null,
+            "wikipedia_views": 73304
+          },
+          {
+            "week": "2025-04-20",
+            "early_score": 0,
+            "google_trends": null,
+            "wikipedia_views": 75158
+          },
+          {
+            "week": "2025-04-27",
+            "early_score": 30,
+            "google_trends": null,
+            "wikipedia_views": 55955
+          },
+          {
+            "week": "2025-05-04",
+            "early_score": 0,
+            "google_trends": null,
+            "wikipedia_views": 76703
+          },
+          {
+            "week": "2025-05-11",
+            "early_score": 8,
+            "google_trends": null,
+            "wikipedia_views": 51937
+          },
+          {
+            "week": "2025-05-18",
+            "early_score": 0,
+            "google_trends": null,
+            "wikipedia_views": 35895
+          },
+          {
+            "week": "2025-05-25",
+            "early_score": 0,
+            "google_trends": null,
+            "wikipedia_views": 34575
+          },
+          {
+            "week": "2025-06-01",
+            "early_score": 0,
+            "google_trends": null,
+            "wikipedia_views": 31151
+          },
+          {
+            "week": "2025-06-08",
+            "early_score": 0,
+            "google_trends": null,
+            "wikipedia_views": 52120
+          },
+          {
+            "week": "2025-06-15",
+            "early_score": 0,
+            "google_trends": null,
+            "wikipedia_views": 26022
+          }
+        ],
+        "lag_correlation": [
+          {
+            "lag_weeks": 0,
+            "google_r": null,
+            "wikipedia_r": 0.77
+          },
+          {
+            "lag_weeks": 1,
+            "google_r": null,
+            "wikipedia_r": 0.74
+          },
+          {
+            "lag_weeks": 2,
+            "google_r": null,
+            "wikipedia_r": 0.36
+          },
+          {
+            "lag_weeks": 3,
+            "google_r": null,
+            "wikipedia_r": 0.06
+          }
+        ],
+        "notes": "Eșantion: 40 dintre cele mai populare clipuri servite de TikTok, nu toate clipurile."
+      },
+      "_sample_size": 40
+    }
+  ]
+}
