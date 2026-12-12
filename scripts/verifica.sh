@@ -50,6 +50,14 @@ else
 fi
 kill $UV 2>/dev/null; wait $UV 2>/dev/null
 
+echo "4b. Cifrele și graficele pentru slide-uri sunt la zi cu datele"
+if [ -f scripts/grafice_slide.py ]; then
+  if $PY scripts/grafice_slide.py >/dev/null 2>&1; then
+    if [ -z "$(git status --porcelain pitch/)" ] || ! git ls-files --error-unmatch pitch/grafice >/dev/null 2>&1; then ok "graficele se generează și corespund datelor"
+    else bad "graficele din pitch/ erau vechi: le-am regenerat, fă commit"; fi
+  else bad "scripts/grafice_slide.py dă eroare"; fi
+fi
+
 echo "5. Frontend (dacă există)"
 if [ -f frontend/package.json ]; then
   if (cd frontend && npm run -s build >/tmp/verifica_frontend.log 2>&1); then ok "frontend: npm run build trece"; else bad "frontend: build pică (vezi /tmp/verifica_frontend.log)"; fi

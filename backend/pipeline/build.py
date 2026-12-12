@@ -253,7 +253,10 @@ def build_trend(cfg: dict) -> dict:
                             "value": f"sunetul oficial principal apare pe {sound_created(cfg['main_official_sound']).isoformat()}",
                             "date": alert["week"], "weight": WEIGHTS["pre_official"]})
         if alert["google_trends"] is not None:
-            signals.append({"key": "low_saturation", "label": "Atenția publică încă mică",
+            g_alert = alert["google_trends"]
+            # Eticheta trebuie să spună adevărul despre cifră: peste 25/100 atenția nu mai e „mică”.
+            sat_label = "Atenția publică încă mică" if g_alert <= 25 else "Atenția publică deja în creștere"
+            signals.append({"key": "low_saturation", "label": sat_label,
                             "value": f"Google Trends: {alert['google_trends']:.0f}/100", "date": alert["week"],
                             "weight": WEIGHTS["low_saturation"]})
 
