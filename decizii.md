@@ -5,6 +5,11 @@ Nu redeschidem o decizie decât dacă echipa cere explicit.
 
 ## 2026-12-12
 
+### D17. Demo-ul rulează pe laptopul lui Matei; brief-ul doar pe piesele din catalog
+Backend-ul, cheia API (`.env`) și datele sunt pe acest laptop. Brief-ul AI se face doar pe piesele din `shared/catalog.json` (3–5 piese Global Records), cu brief-urile generate dinainte și salvate în cache. Fără câmp „orice piesă”.
+**Motiv:** demo sigur, instant și care merge și fără internet; cost mic din creditul API.
+
+
 ### D16. Backend-ul AI (brief + explanation) îl face Pista A; Pista B face UI-ul și slide-urile
 Pista A: `backend/app/brief.py` (`POST /brief`, `POST /brief/stream`) și `backend/pipeline/explica.py` („De ce crește”). Pista B: UI-ul brief-ului (cu streaming, deja gata) și slide-urile v1. Înlocuiește partea din D15 care dădea brief-ul pe Pista B.
 **Motiv:** Pista B are UI + slide-uri până la draft-ul de la 20:00; Pista A era înaintea programului, iar codul stă în `backend/`.
