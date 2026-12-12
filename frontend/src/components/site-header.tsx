@@ -19,6 +19,9 @@ export function SiteHeader() {
           <Link href="/backtest/pretty-little-baby" className="transition-colors hover:text-foreground">
             Backtest
           </Link>
+          <Link href="/predictie" className="transition-colors hover:text-foreground">
+            Predicție
+          </Link>
           <Link href="/brief" className="transition-colors hover:text-foreground">
             Brief
           </Link>

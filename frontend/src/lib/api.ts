@@ -4,10 +4,12 @@
 
 import mock from "@shared/mock_trends.json";
 import catalog from "@shared/catalog.json";
+import controlData from "../../../data/processed/control.json";
 import type {
   Backtest,
   Brief,
   BriefRequest,
+  ControlResult,
   Track,
   TrendDetail,
   TrendSummary,
@@ -100,4 +102,12 @@ export async function postBrief(req: BriefRequest): Promise<Brief> {
     throw new ApiError(res.status, body.detail ?? `Eroare ${res.status} la /brief`);
   }
   return res.json() as Promise<Brief>;
+}
+
+/**
+ * Grupul de control. API-ul nu are încă endpoint pentru el, așa că îl citim direct din
+ * data/processed/control.json (date reale, generate de backend/pipeline/control.py), și pe mock, și pe API.
+ */
+export async function getControls(): Promise<ControlResult[]> {
+  return controlData as ControlResult[];
 }

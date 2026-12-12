@@ -116,7 +116,7 @@ function Blip({ blip }: { blip: RadarBlip }) {
   );
 
   const pos = { left: `${left}%`, top: `${top}%` };
-  const base = "group absolute size-2.5 -translate-x-1/2 -translate-y-1/2 rounded-full";
+  const base = "group absolute size-2.5 -translate-x-1/2 -translate-y-1/2 rounded-full transition-[left,top] duration-500 ease-out";
   return blip.href ? (
     <Link
       href={blip.href}
