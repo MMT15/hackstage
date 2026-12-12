@@ -39,8 +39,8 @@ for i in $(seq 1 20); do curl -s "localhost:$PORT/health" >/dev/null && break; s
 if curl -s "localhost:$PORT/health" | grep -q '"ok":true'; then
   ok "API pornește (/health)"
   OUT=$($PY scripts/compara_mock_api.py "http://localhost:$PORT" shared/mock_trends.json 2>&1); RC=$?
-  echo "$OUT" | grep -E '❌|în |API răspunde|verificate|Error|No such' | sed 's/^/     /'
-  if [ $RC -eq 0 ]; then ok "mock = API pe toate GET-urile"; else bad "mock și API diferă SAU comparația n-a putut rula"; fi
+  echo "$OUT" | grep -E '❌|în |valori diferite|API răspunde|verificate|Error|No such' | sed 's/^/     /'
+  if [ $RC -eq 0 ]; then ok "mock = API pe toate GET-urile (formă și valori)"; else bad "mock și API diferă SAU comparația n-a putut rula"; fi
   CORS=$(curl -s -D - -o /dev/null -H "Origin: http://localhost:3000" "localhost:$PORT/trends" | grep -ci 'access-control-allow-origin: http://localhost:3000')
   [ "$CORS" = "1" ] && ok "CORS pentru localhost:3000" || bad "CORS lipsește"
   CODE=$(curl -s -o /dev/null -w '%{http_code}' "localhost:$PORT/trends/nu-exista")
