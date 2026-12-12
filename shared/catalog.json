@@ -1,6 +1,33 @@
 [
   {
     "id": "track-1",
+    "title": "Să nu uiți cât te-am iubit",
+    "artist": "Irina Rimes",
+    "genre": "pop, baladă",
+    "mood": "romantic, melancolic",
+    "bpm": null,
+    "youtube_url": null
+  },
+  {
+    "id": "track-2",
+    "title": "I'll Be Waiting",
+    "artist": "INNA & R3HAB",
+    "genre": "dance",
+    "mood": null,
+    "bpm": null,
+    "youtube_url": null
+  },
+  {
+    "id": "track-3",
+    "title": "Mayana",
+    "artist": "INNA & MoBlack",
+    "genre": "afro house",
+    "mood": null,
+    "bpm": null,
+    "youtube_url": null
+  },
+  {
+    "id": "track-4",
     "title": "Nu te mai aștept",
     "artist": "Alina Eremia",
     "year": 2024,
@@ -11,7 +38,7 @@
     "note": "#1 TV România 2024 (Media Forest, de reverificat). Artistă numită ca Global Records în MBW (feb 2026)."
   },
   {
-    "id": "track-2",
+    "id": "track-5",
     "title": "Dudadu",
     "artist": "Irina Rimes",
     "year": 2024,
@@ -22,7 +49,7 @@
     "note": "#1 radio România 2 săptămâni în 2024 (Media Forest). Artistă numită ca Global Records în MBW (feb 2026)."
   },
   {
-    "id": "track-3",
+    "id": "track-6",
     "title": "Totul meu",
     "artist": "ADI feat. Holy Molly",
     "year": 2023,

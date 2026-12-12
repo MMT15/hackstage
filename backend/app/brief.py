@@ -148,18 +148,27 @@ def _cache_path(trend_id: str, track_id: str) -> Path:
     return CACHE_DIR / f"{safe(trend_id)}__{safe(track_id)}.json"
 
 
+def _track_key(track_id: str) -> str:
+    """Ce piesă e de fapt în spatele ID-ului. Dacă se schimbă catalogul, brief-ul vechi nu mai e valid."""
+    t = _find_track(track_id)
+    return f"{t.get('title')}|{t.get('artist')}"
+
+
 def _read_cache(req: BriefRequest) -> dict | None:
     p = _cache_path(req.trend_id, req.track_id)
     if not p.exists():
         return None
     data = json.loads(p.read_text(encoding="utf-8"))
+    if data.pop("_track_key", None) != _track_key(req.track_id):
+        return None  # brief făcut pentru altă piesă cu același ID: nu-l arătăm
     return {**data, "cached": True}
 
 
 def _write_cache(brief: dict) -> None:
     CACHE_DIR.mkdir(parents=True, exist_ok=True)
     p = _cache_path(brief["trend_id"], brief["track_id"])
-    p.write_text(json.dumps({**brief, "cached": False}, ensure_ascii=False, indent=2), encoding="utf-8")
+    data = {**brief, "cached": False, "_track_key": _track_key(brief["track_id"])}
+    p.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
 
 
 def _finish(req: BriefRequest, text: str) -> dict:

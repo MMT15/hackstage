@@ -1,41 +1,42 @@
 {
   "trend_id": "pretty-little-baby",
   "track_id": "track-1",
-  "video_idea": "Varianta „nostalgie + tandrețe” a formatului Pretty Little Baby, pe piesa Alinei: Alina arată o fotografie sau un clip din copilăria ei (doar cu ea în cadru), apoi face tranziția la ea în prezent, pe un moment ales din „Nu te mai aștept” (de ex. refrenul). Emoția vine din contrastul „atunci vs. acum”, nu din sunetul trendului.",
-  "hook": "Primul cadru: Alina ține în fața camerei o poză din copilărie, cu textul „Mica Alina nu știa ce o așteaptă…”. Piesa pornește direct din momentul ales de ea.",
+  "video_idea": "Varianta Irinei Rimes a formatului nostalgic-tandru din „Pretty Little Baby”, filmată doar cu artista. Irina răsfoiește un album vechi, cu filtru retro de home-video, și se oprește la o poză din copilărie. Pe refrenul ales din „Să nu uiți cât te-am iubit” mesajul devine o scrisoare către cineva drag, de exemplu „mama”, „bunica” sau „eu de la 5 ani”. Pentru că trendul a trecut deja de vârf, nu copiem sunetul lui. Păstrăm doar codul emoțional (nostalgie, tandrețe, filtru vintage) și îl mutăm pe piesa noastră.",
+  "hook": "Prim-plan pe mâinile Irinei care deschid un album foto vechi, cu filtru VHS/vintage. Text mare pe ecran: „Pentru cineva care nu mai e lângă mine 🤍”.",
   "script": [
     {
       "time": "0-3s",
-      "shot": "Prim-plan: mâinile Alinei țin o fotografie printată din copilăria ei (doar ea în poză), pe un fundal cald, cu lumină naturală. Pornește momentul ales din „Nu te mai aștept”.",
-      "on_screen_text": "Mica Alina nu știa ce o așteaptă…"
+      "shot": "Prim-plan, lumină caldă și filtru retro. Mâinile Irinei deschid încet un album foto vechi. Încă nu se aude vocea, doar începutul fragmentului ales din piesă.",
+      "on_screen_text": "Pentru cineva care nu mai e lângă mine 🤍"
     },
     {
-      "time": "3-8s",
-      "shot": "Zoom lent pe poză sau 2-3 poze/clipuri scurte din copilărie, cu tăieturi pe ritmul piesei.",
-      "on_screen_text": "visa la scenă din sufragerie"
+      "time": "3-9s",
+      "shot": "Cadru mediu: Irina, la o masă lângă fereastră, ține în mână o poză din copilăria ei (fața din poză se vede doar parțial, neclar). Zâmbește ușor, privind poza.",
+      "on_screen_text": "Eu, la 5 ani, habar n-aveam ce înseamnă dorul"
     },
     {
-      "time": "8-14s",
-      "shot": "Tranziție (poza coboară sau mâna trece prin fața camerei): apare Alina azi, în același unghi, zâmbind spre cameră, apoi cântă în lip-sync momentul ales din piesă.",
-      "on_screen_text": "…și acum cântă „Nu te mai aștept”"
+      "time": "9-18s",
+      "shot": "Intră refrenul piesei. Irina se uită direct în cameră și cântă live (lip-sync) refrenul, cu poza ținută lângă inimă. Camera se apropie lent, cu un zoom de mână.",
+      "on_screen_text": "Să nu uiți cât te-am iubit"
     },
     {
-      "time": "14-20s",
-      "shot": "Alina ține poza lângă față, privește camera și închide cu un gest tandru (zâmbet sau cu ochiul).",
-      "on_screen_text": "Arată-mi-o pe mica ta versiune 👇 #NuTeMaiAstept"
+      "time": "18-25s",
+      "shot": "Cadru final: albumul se închide pe masă, iar mâna Irinei rămâne pe copertă. Piesa continuă până la finalul frazei din refren.",
+      "on_screen_text": "Spune-i azi. Tag-uiește pe cine ai suna acum 👇"
     }
   ],
-  "sound_usage": "Se folosește exclusiv sunetul oficial „Nu te mai aștept” – Alina Eremia, urcat din contul artistei, cu un moment ales de ea (refrenul sau partea cea mai recognoscibilă). Nu folosiți sunetul Connie Francis. Preluăm doar formatul (nostalgie, imagini tandre din copilărie), ca alți creatori să poată refolosi sunetul Alinei pentru propriile poze.",
+  "sound_usage": "Folosim exclusiv sunetul oficial „Să nu uiți cât te-am iubit” – Irina Rimes, urcat din contul artistei. Nu folosim audio din „Pretty Little Baby”. Artista alege refrenul sau cel mai emoționant moment al piesei, iar clipul se taie pe acel fragment. Același clip, cu același sunet, se urcă și pe Reels.",
   "hashtags": [
+    "#IrinaRimes",
+    "#SăNuUițiCâtTeAmIubit",
     "#prettylittlebaby",
-    "#nutemaiastept",
-    "#alinaeremia",
-    "#throwback",
-    "#copilarie",
-    "#muzicaromaneasca"
+    "#nostalgia",
+    "#muzicaromaneasca",
+    "#dor"
   ],
-  "why_now": "Trendul a avut semnale timpurii clare: pe 22 aprilie 2025 un creator cu 3.582 de followeri a strâns 8,9 mil. views, iar clipurile virale au urcat de la 0 la 1 și apoi la 12 pe săptămână. Sunetul oficial principal, creat pe 14 mai 2025, are 2.542.428 de clipuri. Starea trendului este însă „peaked”, cu vârful pe 18 mai 2025, deci nu mai prindem creșterea. Formatul nostalgic este cunoscut publicului, așa că valoarea lui stă în varianta proprie, pe sunetul Alinei, nu în a călări valul.",
-  "risks": "Saturare: trendul a trecut de vârf, așa că o simplă referință la el poate părea întârziată, iar clipul trebuie să funcționeze și singur, ca „throwback” cu piesa Alinei. Ton: dacă piesa are o stare apăsată, contrastul cu formatul tandru poate deruta; textele de pe ecran trebuie alese de artistă în acord cu momentul folosit.",
+  "why_now": "Semnalele arată că trendul nu mai e la început. Starea lui este „peaked”, cu vârful pe 2025-05-18, după alerta din 2025-04-22. Sunetul oficial principal, creat pe 2025-05-14, a ajuns la 2.542.428 de clipuri, iar cel din 2022 la 1.151.394. Un remix apărut pe 2025-05-30 are deja 27.122 de clipuri. Asta înseamnă că formatul nostalgic-tandru e încă recunoscut de public. Totuși, nu mai prindem creșterea, ci doar valul de după vârf. Brief-ul folosește tonul emoțional al formatului ca să lanseze sunetul propriu al piesei, nu ca să călărească trendul.",
+  "risks": "1) Saturare: trendul a trecut de vârf, așa că o simplă referință la „Pretty Little Baby” poate părea întârziată. Clipul trebuie să stea în picioare singur, ca moment emoțional al piesei. 2) Drepturi și persoane: nu folosim audio Connie Francis și nu arătăm alte persoane identificabile. Poza este a artistei din copilărie, iar fața se arată doar parțial, cu acordul ei.",
   "generated_by_ai": true,
-  "cached": false
+  "cached": false,
+  "_track_key": "Să nu uiți cât te-am iubit|Irina Rimes"
 }

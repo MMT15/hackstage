@@ -1,41 +1,42 @@
 {
   "trend_id": "pretty-little-baby",
   "track_id": "track-3",
-  "video_idea": "Formatul „Pretty Little Baby” (clipuri tandre, nostalgice, cu cineva drag: copil, partener, părinte, animal de companie, filmate ca un mic montaj de momente dulci), refăcut cu „Totul meu” de ADI feat. Holy Molly. Artistul arată „cine e totul meu”: un montaj cald de momente reale cu persoana sau animalul lui drag, pe secțiunea aleasă din piesă (de ex. refrenul). Fără sunetul Connie Francis, doar formatul vizual și emoția.",
-  "hook": "Primul cadru: artistul privește direct în cameră, zâmbește și întoarce camera spre „totul lui”. Text: „Când cineva întreabă cine e totul meu…”",
+  "video_idea": "Varianta afro house a formatului „Pretty Little Baby”: trendul viral a fost un moment tandru, retro, de tip „lip-sync dulce, apoi privire în cameră”, folosit pentru clipuri cu cei dragi, bebeluși, animale sau amintiri. INNA preia structura (cadru calm, intim, apoi un gest spre cameră), dar pe „Mayana”: începe cu o secvență liniștită, aproape nostalgică, apoi taie pe momentul ales din piesă (refrenul sau primul drop) și trece la dans și energie de vară. Ideea: „vibe-ul dulce din trend, dus pe ringul de dans”.",
+  "hook": "Primele 3 secunde: INNA, prim-plan, lumină caldă, zâmbește timid spre cameră ca în clipurile din trend, cu textul „când trendul dulce primește un beat de vară…”.",
   "script": [
     {
       "time": "0-3s",
-      "shot": "Selfie cadru strâns, lumină caldă de fereastră. Artistul privește în cameră, ridică din sprâncene, apoi întoarce telefonul. Pornește momentul ales din „Totul meu” (ex. începutul refrenului).",
-      "on_screen_text": "Când cineva întreabă cine e totul meu…"
+      "shot": "Prim-plan INNA, lumină caldă de apus sau lampă, cadru static, ușor retro (filtru vintage discret). Privește în cameră, își duce o mână la față, zâmbește. Se aude începutul piesei „Mayana”, din porțiunea aleasă de artistă.",
+      "on_screen_text": "când trendul dulce primește un beat de vară…"
     },
     {
-      "time": "3-10s",
-      "shot": "Montaj rapid, 3-4 clipuri scurte de 1-2s: persoana sau animalul drag râzând, o îmbrățișare, mâini împreunate, un moment banal de acasă. Filmat vertical, handheld, natural.",
-      "on_screen_text": "…e simplu"
+      "time": "3-8s",
+      "shot": "Camera se depărtează lent și dezvăluie că INNA e pe o terasă sau într-un spațiu de dans. Ține un ritm discret cu umerii și așteaptă momentul ales din piesă.",
+      "on_screen_text": "stai…"
     },
     {
-      "time": "10-18s",
-      "shot": "Cadru lent, apropiat: un moment tandru (o privire, un sărut pe frunte, mângâierea unui animal). Tranziție pe un accent ales din piesă.",
-      "on_screen_text": "Totul meu 🤍"
+      "time": "8-18s",
+      "shot": "Tăietură exact pe refren sau pe primul drop: cadru larg, INNA dansează liber, eventual cu 1–2 prieteni sau dansatori din echipă. Mișcare de cameră handheld, energică.",
+      "on_screen_text": "Mayana 🌍☀️"
     },
     {
       "time": "18-25s",
-      "shot": "Artistul și persoana sau animalul drag împreună în cadru, cântând sau doar zâmbind spre cameră. Final cu un gest spre cameră.",
-      "on_screen_text": "Arată-ne și tu cine e totul tău 👇 | ADI feat. Holy Molly – „Totul meu”"
+      "shot": "Revenire la prim-plan, aceeași lumină caldă ca la început. INNA trimite o bezea sau face cu ochiul în cameră, închizând bucla trendului.",
+      "on_screen_text": "INNA & MoBlack – Mayana"
     }
   ],
-  "sound_usage": "Se folosește exclusiv „Totul meu” (ADI feat. Holy Molly), urcată ca sunet oficial din contul artistului sau al Global Records, pe secțiunea aleasă de artist (refrenul sau cel mai recognoscibil moment). Nu se folosește audio din „Pretty Little Baby”; se preia doar formatul vizual (montaj tandru cu cei dragi).",
+  "sound_usage": "Se folosește exclusiv sunetul oficial „Mayana” (INNA & MoBlack), nu sunetul lui Connie Francis. Din trend se preia doar formatul vizual (moment tandru, privire în cameră, apoi schimbare). Artista alege porțiunea din piesă (refrenul sau primul drop) și o încarcă drept sunet oficial, ca alții să-l poată refolosi.",
   "hashtags": [
+    "#Mayana",
+    "#INNA",
+    "#MoBlack",
+    "#afrohouse",
     "#prettylittlebaby",
-    "#totulmeu",
-    "#ADI",
-    "#HolyMolly",
-    "#muzicaromaneasca",
-    "#cineetotultau"
+    "#trendchallenge"
   ],
-  "why_now": "Radarul a alertat pe 22 aprilie 2025: un creator cu 3.582 de followeri a strâns 8,9 mil. views, iar clipurile virale au urcat de la 0 la 1 la 12 pe săptămână. Vârful a fost pe 18 mai 2025, iar sunetul oficial principal (din 14 mai 2025) are peste 2,5 mil. clipuri. Starea trendului este „peaked”, deci formatul e încă ușor de recunoscut de public, dar fereastra se închide: valoarea vine din a prelua formatul emoțional acum, cu un sunet propriu, nu din a intra în valul inițial.",
-  "risks": "Trendul a trecut de vârf (stare „peaked”), deci există risc de saturare și reach mai mic decât în faza de creștere; formatul trebuie să stea pe propriile picioare prin emoție autentică. Dacă apar alte persoane decât artistul (copii, partener), e nevoie de acordul lor explicit pentru filmare și publicare.",
+  "why_now": "Atenție: radarul marchează trendul ca „peaked”. Alerta a venit pe 22 aprilie 2025, iar vârful a fost pe 18 mai 2025. Semnalele timpurii au fost un creator cu 3.582 de followeri care a strâns 8,9 mil. views și o creștere de la 0 la 1 la 12 clipuri virale pe săptămână. Sunetul oficial principal (creat pe 14 mai 2025) a adunat 2.542.428 de clipuri, iar un remix apărut pe 30 mai 2025 avea deja 27.122. Asta arată că formatul se mută acum spre reinterpretări. Nu mai suntem în faza de creștere, deci clipul are sens doar ca twist rapid (din tandru în dans), nu ca intrare timpurie în trend.",
+  "risks": "1) Saturare: trendul a trecut de vârf, iar riscul de reach scăzut e real, așa că filmarea și postarea trebuie făcute imediat sau ideea poate fi abandonată. 2) Nepotrivire de ton: trendul e retro și duios, piesa e afro house de club, iar dacă tranziția nu e clară, publicul nu leagă clipul de trend; hashtagul trendului poate părea forțat.",
   "generated_by_ai": true,
-  "cached": false
+  "cached": false,
+  "_track_key": "Mayana|INNA & MoBlack"
 }
