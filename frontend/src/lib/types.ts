@@ -67,11 +67,8 @@ export interface ExamplePost {
   creator_bucket: CreatorBucket;
 }
 
-export type PeakSource =
-  | "Google Trends + Wikipedia"
-  | "Google Trends"
-  | "Wikipedia"
-  | null;
+/** Text liber, cu regiunea, de ex. "Google Trends (mondial) + Wikipedia" sau "Google Trends (România)". */
+export type PeakSource = string | null;
 
 export interface TrendDetail extends TrendSummary {
   explanation: string | null;

@@ -8,8 +8,15 @@ FAIL=0
 ok()   { echo "  ✅ $1"; }
 bad()  { echo "  ❌ $1"; FAIL=1; }
 PORT=8099
-PY=.venv/bin/python
-[ -x "$PY" ] || PY=python3
+# Python: venv (Mac/Linux sau Windows), apoi python3, apoi python.
+# Pe Windows, „python3” poate fi doar scurtătura către Microsoft Store, care nu rulează nimic.
+PY=""
+for c in .venv/bin/python .venv/Scripts/python.exe python3 python; do
+  if "$c" -c "import sys" >/dev/null 2>&1; then PY=$c; break; fi
+done
+[ -n "$PY" ] || { echo "  ❌ nu găsesc Python"; exit 1; }
+# Pe Windows consola implicită e cp1252: fără asta, print-urile cu ✅ și diacritice pică.
+export PYTHONUTF8=1 PYTHONIOENCODING=utf-8
 
 echo "1. Secrete și date personale în ce urmează să fie urcat"
 FILES=$(git ls-files; git diff --cached --name-only --diff-filter=AM)
