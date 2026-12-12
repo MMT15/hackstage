@@ -1,0 +1,42 @@
+{
+  "trend_id": "pretty-little-baby",
+  "track_id": "track-3",
+  "video_idea": "Varianta afro house a formatului „Pretty Little Baby”: trendul viral a fost un moment tandru, retro, de tip „lip-sync dulce, apoi privire în cameră”, folosit pentru clipuri cu cei dragi, bebeluși, animale sau amintiri. INNA preia structura (cadru calm, intim, apoi un gest spre cameră), dar pe „Mayana”: începe cu o secvență liniștită, aproape nostalgică, apoi taie pe momentul ales din piesă (refrenul sau primul drop) și trece la dans și energie de vară. Ideea: „vibe-ul dulce din trend, dus pe ringul de dans”.",
+  "hook": "Primele 3 secunde: INNA, prim-plan, lumină caldă, zâmbește timid spre cameră ca în clipurile din trend, cu textul „când trendul dulce primește un beat de vară…”.",
+  "script": [
+    {
+      "time": "0-3s",
+      "shot": "Prim-plan INNA, lumină caldă de apus sau lampă, cadru static, ușor retro (filtru vintage discret). Privește în cameră, își duce o mână la față, zâmbește. Se aude începutul piesei „Mayana”, din porțiunea aleasă de artistă.",
+      "on_screen_text": "când trendul dulce primește un beat de vară…"
+    },
+    {
+      "time": "3-8s",
+      "shot": "Camera se depărtează lent și dezvăluie că INNA e pe o terasă sau într-un spațiu de dans. Ține un ritm discret cu umerii și așteaptă momentul ales din piesă.",
+      "on_screen_text": "stai…"
+    },
+    {
+      "time": "8-18s",
+      "shot": "Tăietură exact pe refren sau pe primul drop: cadru larg, INNA dansează liber, eventual cu 1–2 prieteni sau dansatori din echipă. Mișcare de cameră handheld, energică.",
+      "on_screen_text": "Mayana 🌍☀️"
+    },
+    {
+      "time": "18-25s",
+      "shot": "Revenire la prim-plan, aceeași lumină caldă ca la început. INNA trimite o bezea sau face cu ochiul în cameră, închizând bucla trendului.",
+      "on_screen_text": "INNA & MoBlack – Mayana"
+    }
+  ],
+  "sound_usage": "Se folosește exclusiv sunetul oficial „Mayana” (INNA & MoBlack), nu sunetul lui Connie Francis. Din trend se preia doar formatul vizual (moment tandru, privire în cameră, apoi schimbare). Artista alege porțiunea din piesă (refrenul sau primul drop) și o încarcă drept sunet oficial, ca alții să-l poată refolosi.",
+  "hashtags": [
+    "#Mayana",
+    "#INNA",
+    "#MoBlack",
+    "#afrohouse",
+    "#prettylittlebaby",
+    "#trendchallenge"
+  ],
+  "why_now": "Atenție: radarul marchează trendul ca „peaked”. Alerta a venit pe 22 aprilie 2025, iar vârful a fost pe 18 mai 2025. Semnalele timpurii au fost un creator cu 3.582 de followeri care a strâns 8,9 mil. views și o creștere de la 0 la 1 la 12 clipuri virale pe săptămână. Sunetul oficial principal (creat pe 14 mai 2025) a adunat 2.542.428 de clipuri, iar un remix apărut pe 30 mai 2025 avea deja 27.122. Asta arată că formatul se mută acum spre reinterpretări. Nu mai suntem în faza de creștere, deci clipul are sens doar ca twist rapid (din tandru în dans), nu ca intrare timpurie în trend.",
+  "risks": "1) Saturare: trendul a trecut de vârf, iar riscul de reach scăzut e real, așa că filmarea și postarea trebuie făcute imediat sau ideea poate fi abandonată. 2) Nepotrivire de ton: trendul e retro și duios, piesa e afro house de club, iar dacă tranziția nu e clară, publicul nu leagă clipul de trend; hashtagul trendului poate părea forțat.",
+  "generated_by_ai": true,
+  "cached": false,
+  "_track_key": "Mayana|INNA & MoBlack"
+}

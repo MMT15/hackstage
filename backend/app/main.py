@@ -32,7 +32,7 @@ def load_trends() -> list[dict]:
     """Citit la fiecare cerere: după `build.py`, datele noi apar fără restart."""
     if not TRENDS_FILE.exists():
         raise HTTPException(500, "Lipsește data/processed/trends.json. Rulează backend/pipeline/build.py.")
-    trends = json.loads(TRENDS_FILE.read_text())["trends"]
+    trends = json.loads(TRENDS_FILE.read_text(encoding="utf-8"))["trends"]
     return sorted(trends, key=lambda t: t["early_score"], reverse=True)
 
 
@@ -61,7 +61,7 @@ def get_backtest(trend_id: str) -> dict:
 
 @app.get("/catalog")
 def get_catalog() -> list[dict]:
-    return json.loads(CATALOG_FILE.read_text()) if CATALOG_FILE.exists() else []
+    return json.loads(CATALOG_FILE.read_text(encoding="utf-8")) if CATALOG_FILE.exists() else []
 
 
 @app.get("/health")
@@ -69,11 +69,8 @@ def health() -> dict:
     return {"ok": True, "trends": len(load_trends())}
 
 
-# POST /brief și POST /brief/stream: Pista B (llm-engineer) le adaugă în backend/app/brief.py,
-# ca router FastAPI, apoi le include aici cu `app.include_router(brief.router)`.
-try:
-    from backend.app import brief  # noqa: E402
+# POST /brief și POST /brief/stream (backend/app/brief.py, Pista A, D16).
+# Import explicit: dacă brief.py are o eroare, API-ul NU pornește în tăcere fără brief.
+from backend.app import brief  # noqa: E402
 
-    app.include_router(brief.router)
-except ImportError:
-    pass
+app.include_router(brief.router)

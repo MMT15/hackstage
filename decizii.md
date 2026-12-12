@@ -5,6 +5,26 @@ Nu redeschidem o decizie decât dacă echipa cere explicit.
 
 ## 2026-12-12
 
+### D17. Demo-ul rulează pe laptopul lui Matei; brief-ul doar pe piesele din catalog
+Backend-ul, cheia API (`.env`) și datele sunt pe acest laptop. Brief-ul AI se face doar pe piesele din `shared/catalog.json` (3–5 piese Global Records), cu brief-urile generate dinainte și salvate în cache. Fără câmp „orice piesă”.
+**Motiv:** demo sigur, instant și care merge și fără internet; cost mic din creditul API.
+
+
+### D16. Backend-ul AI (brief + explanation) îl face Pista A; Pista B face UI-ul și slide-urile
+Pista A: `backend/app/brief.py` (`POST /brief`, `POST /brief/stream`) și `backend/pipeline/explica.py` („De ce crește”). Pista B: UI-ul brief-ului (cu streaming, deja gata) și slide-urile v1. Înlocuiește partea din D15 care dădea brief-ul pe Pista B.
+**Motiv:** Pista B are UI + slide-uri până la draft-ul de la 20:00; Pista A era înaintea programului, iar codul stă în `backend/`.
+
+
+### D15. Primul draft gata la 20:00, prezentat între 20:00 și 22:00
+Termen anunțat de organizatori. Draft = demo cap-coadă pe date reale (dashboard → trend → backtest → brief) + slide-uri v1. Designul „radar” trece după 22:00; feedback-ul primit se aplică 22:00–00:00.
+**Motiv:** primim feedback înainte de noapte; finisarea vizuală contează mai puțin decât un drum complet care merge.
+
+
+### D14. Lucrăm pe branch-uri: `pista-a` (date + API) și `pista-b` (UI + brief)
+În `main` intră doar ce e verificat (`scripts/verifica.sh`), prin merge la sync-uri (16:00, 20:00, 00:00), cu Pull Request pe GitHub.
+**Motiv:** `main` rămâne mereu funcțional pentru demo; fiecare pistă lucrează fără să o strice pe cealaltă.
+
+
 ### D11. Trendul-poveste: „Pretty Little Baby” (Connie Francis)
 **Motiv:** avem date reale care susțin povestea: semnale Apify din 22 apr, vârf Google și Wikipedia în 18–19 mai, lead time de 27 de zile, corelație de 0,88 cu 3 săptămâni decalaj.
 

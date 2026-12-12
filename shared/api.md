@@ -42,7 +42,7 @@ Detaliile pentru pagina trendului. Conține toate câmpurile din `GET /trends`, 
 
 ```json
 {
-  "explanation": "Text scurt: ce e trendul și de ce crește (generat cu AI sau null).",
+  "explanation": "Text scurt: ce e trendul și de ce crește (generat cu AI de backend/pipeline/explica.py, sau null).",
   "sounds": [
     {
       "sound_id": "7146370280443627521",
@@ -124,7 +124,9 @@ Piesele Global Records pentru generatorul de brief (fișier `shared/catalog.json
 ```
 
 ## `POST /brief`
-> Status: **în lucru, Pista B** (`backend/app/brief.py`). Până atunci API-ul răspunde 404; frontend-ul folosește mock-ul.
+> Status: **implementat, Pista A** (`backend/app/brief.py`, D16). Model: Claude Opus 5.5, JSON validat.
+> - Cache: fiecare brief reușit se salvează în `data/cache/briefs/`. Dacă AI-ul nu e disponibil (rețea, cheie), răspunsul vine din cache cu `cached: true`; fără cache → 502.
+> - `?fresh=true` ignoră cache-ul și generează din nou.
 
 Input:
 ```json
@@ -151,7 +153,12 @@ Output:
 - `cached: true` când răspunsul vine din cache-ul local (demo fără rețea).
 
 ## `POST /brief/stream`
-Același input. Răspunsul e `text/event-stream`: evenimente `data: {"delta": "…"}` cu textul pe măsură ce e generat, apoi `data: {"done": true, "brief": {…același obiect ca la /brief…}}`.
+Același input (și `?fresh=true`). Răspunsul e `text/event-stream`:
+- `data: {"delta": "…"}`: bucăți din **JSON-ul brief-ului** pe măsură ce e scris (câmpurile vin în ordinea `video_idea`, `hook`, `script`, `sound_usage`, `hashtags`, `why_now`, `risks`);
+- la final `data: {"done": true, "brief": {…același obiect ca la /brief…}}`;
+- la eroare în timpul stream-ului: `data: {"error": "mesaj"}` (dacă există cache, se trimite în schimb `done` cu brief-ul din cache).
+- Brief din cache: un singur `delta` cu tot JSON-ul, apoi `done`.
+- Trend sau piesă inexistentă: 404 JSON obișnuit, înainte să înceapă stream-ul.
 
 ## Erori
 `{"detail": "mesaj"}` cu status 404 (trend sau piesă inexistentă), 502 (eroare la AI) sau 500.

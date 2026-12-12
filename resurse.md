@@ -6,7 +6,7 @@ Cercetare făcută pe 10 dec 2026. Linkurile au fost găsite prin căutare web; 
 
 ### 1. „94% din piesele intrate în Billboard Global 200 în 2025 au devenit virale întâi pe TikTok”
 - În 2024 procentul era 84%.
-- Piesele cu un moment viral pe TikTok au stat în medie **8 săptămâni** în top, față de **2 săptămâni** pentru celelalte.
+- Piesele cu un moment viral pe TikTok au stat în medie **8 săptămâni** în top, față de **2 săptămâni** pentru celelalte. ⚠️ *(12 dec: Music Week spune doar „de 4 ori mai mult”; „8 vs. 2” nu apare acolo, iar „484 de piese” nici atât. Folosim „de 4 ori”.)*
 - Studiul a analizat 484 de piese intrate în top între 11 martie și 4 decembrie 2025.
 - **Sursa:** TikTok × Luminate, Music Impact Report 2026 (publicat pe 18 nov 2026), via [Music Business Worldwide](https://www.musicbusinessworldwide.com/tiktok-says-94-of-songs-that-entered-the-billboard-global-200-in-2025-went-viral-on-its-platform-first/), [Music Week](https://www.musicweek.com/digital/read/almost-all-2025-global-200-entries-went-viral-on-tiktok-first-says-report/095511).
 - ⚠️ Raportul e comandat de TikTok. Pe slide scriem „conform TikTok × Luminate”.
@@ -45,7 +45,7 @@ Cercetare făcută pe 10 dec 2026. Linkurile au fost găsite prin căutare web; 
 
 **Indiferent de alegere:** curba din demo trebuie calculată din date reale (Apify, scraper-ul de sunet TikTok, pe sunetul ales). Mai întâi verificăm cât de departe în trecut ajung postările returnate.
 
-Context Global Records: ~65 mil. € venituri în 2025; peste 60 mil. de clipuri create pe TikTok și Reels pe muzica artiștilor lor ([MBW](https://www.musicbusinessworldwide.com/with-40bn-streams-75m-revenues-last-year-and-double-digit-growth-forecast-for-2026-romanias-global-records-is-redefining-indie-success-in-central-and-eastern-europe)). Mai mult de jumătate din piesele cele mai difuzate la radio în 2025 sunt ale lor ([G4Media](https://www.g4media.ro/peste-jumatate-dintre-cele-mai-difuzate-piese-de-la-radio-in-2025-apartin-global-records.html)).
+Context Global Records: ~65 mil. € (~75 mil. $) venituri în 2025 și peste 40 mld. de streamuri (✅ verificat 12 dec). ⚠️ „60 mil. de clipuri pe TikTok și Reels” NU apare în articol: nu o folosim ([MBW](https://www.musicbusinessworldwide.com/with-40bn-streams-75m-revenues-last-year-and-double-digit-growth-forecast-for-2026-romanias-global-records-is-redefining-indie-success-in-central-and-eastern-europe)). Mai mult de jumătate din piesele cele mai difuzate la radio în 2025 sunt ale lor ([G4Media](https://www.g4media.ro/peste-jumatate-dintre-cele-mai-difuzate-piese-de-la-radio-in-2025-apartin-global-records.html)).
 
 ## B. Cât durează un trend (context; NU punem cifre exacte pe slide)
 - Nu există o cifră solidă. Estimările merg de la câteva zile la câteva săptămâni și vin mai ales din bloguri de marketing.

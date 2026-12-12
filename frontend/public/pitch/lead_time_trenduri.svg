@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<rect width="1600" height="900" fill="#191919"/>
+<text x="110.0" y="70.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="40" fill="#efefef" text-anchor="start" font-weight="700">Cu câte zile înaintea vârfului ar fi dat alerta Trend Radar</text>
+<text x="110.0" y="115.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="24" fill="#9c9c9c" text-anchor="start" font-weight="400">Backtest pe 3 trenduri din 2025: de la alertă până la săptămâna de vârf a căutărilor Google.</text>
+<text x="396.0" y="281.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="30" fill="#efefef" text-anchor="end" font-weight="700">Pretty Little Baby</text>
+<text x="396.0" y="315.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="22" fill="#9c9c9c" text-anchor="end" font-weight="400">Connie Francis</text>
+<rect x="420" y="230" width="710.0" height="110" rx="4" fill="#338ced"/>
+<text x="1150.0" y="299.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="40" fill="#efefef" text-anchor="start" font-weight="700">26 de zile</text>
+<text x="1150.0" y="331.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="20" fill="#9c9c9c" text-anchor="start" font-weight="400">alertă 22 apr → vârf 18 mai</text>
+<text x="396.0" y="461.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="30" fill="#efefef" text-anchor="end" font-weight="700">Anxiety</text>
+<text x="396.0" y="495.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="22" fill="#9c9c9c" text-anchor="end" font-weight="400">Doechii</text>
+<rect x="420" y="410" width="518.8" height="110" rx="4" fill="#338ced"/>
+<text x="958.8" y="479.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="40" fill="#efefef" text-anchor="start" font-weight="700">19 zile</text>
+<text x="958.8" y="511.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="20" fill="#9c9c9c" text-anchor="start" font-weight="400">alertă 25 feb → vârf 16 mar</text>
+<text x="396.0" y="641.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="30" fill="#efefef" text-anchor="end" font-weight="700">Dame Un Grrr</text>
+<text x="396.0" y="675.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="22" fill="#9c9c9c" text-anchor="end" font-weight="400">Fantomel &amp; Kate Linn</text>
+<rect x="420" y="590" width="163.8" height="110" rx="4" fill="#338ced"/>
+<text x="603.8" y="659.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="40" fill="#efefef" text-anchor="start" font-weight="700">6 zile</text>
+<text x="603.8" y="691.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="20" fill="#9c9c9c" text-anchor="start" font-weight="400">alertă 23 iun → vârf 29 iun</text>
+<text x="110.0" y="860.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="19" fill="#9c9c9c" text-anchor="start" font-weight="400">Surse: TikTok (eșantioane Apify, cele mai populare clipuri), Google Trends (mondial). Prag de alertă fix (60/100), același pentru toate trendurile.</text>
+</svg>

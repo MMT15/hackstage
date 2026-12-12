@@ -1,9 +1,9 @@
-"""Compară forma fiecărui răspuns din shared/mock_trends.json cu API-ul real. Iese cu 1 la orice diferență."""
+"""Compară forma ȘI valorile fiecărui răspuns din shared/mock_trends.json cu API-ul real. Iese cu 1 la orice diferență."""
 import json, sys, urllib.request
-BASE = sys.argv[1]; mock = json.load(open(sys.argv[2]))
+BASE = sys.argv[1]; mock = json.load(open(sys.argv[2], encoding="utf-8"))
 def get(path):
     try:
-        with urllib.request.urlopen(BASE + path) as r: return r.status, json.loads(r.read())
+        with urllib.request.urlopen(BASE + path) as r: return r.status, json.loads(r.read().decode("utf-8"))
     except urllib.error.HTTPError as e: return e.code, None
 def tname(v): return "null" if v is None else type(v).__name__.replace("float","number").replace("int","number")
 def diff(a, b, path, out):
@@ -27,8 +27,10 @@ for key, m in mock.items():
     status, api = get(path); out = []
     if status != 200: print(f"\n{key}: API răspunde {status}"); FAILED += 1; continue
     diff(m, api, "", out); CHECKED += 1
+    if not out and m != api:  # forma e aceeași, dar valorile diferă (ex. lead 27 în mock, 26 în API)
+        out.append("valori diferite față de API: regenerează mock-ul (scripts/regenereaza_mock.py)")
     if out: FAILED += 1
-    print(f"\n{key}: " + ("✅ aceeași formă" if not out else f"❌ {len(out)} diferențe"))
+    print(f"\n{key}: " + ("✅ aceeași formă și aceleași valori" if not out else f"❌ {len(out)} diferențe"))
     for o in out: print("   ", o)
 print(f"\nverificate: {CHECKED}, cu probleme: {FAILED}")
 sys.exit(1 if FAILED or CHECKED == 0 else 0)

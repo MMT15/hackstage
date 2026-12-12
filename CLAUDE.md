@@ -24,7 +24,8 @@ Echipa: 2 oameni, ambii full-stack. Comunicăm în **română**.
 3. **GDPR:** nu trimitem username-uri sau date personale reale la LLM. Le hash-uim sau le anonimizăm.
 4. Nu facem deepfake-uri și nu generăm vocea sau chipul unor persoane reale. Excepție: artiștii Global Records, în limitele stabilite de organizator. Conținutul generat cu AI se etichetează.
 5. **Nimic nu se urcă pe GitHub fără verificare.** Înainte de orice `git push` rulezi `bash scripts/verifica.sh` și urci doar dacă afișează „TOTUL OK”. Hook-ul `.githooks/pre-push` face asta automat; după clonare activează-l o dată cu `git config core.hooksPath .githooks`. Nu ocoli verificarea (`--no-verify` e interzis). Dacă adaugi ceva nou (de ex. frontend, `/brief`), adaugă și verificarea lui în script.
-6. Prioritatea în 24h este **demo-ul care funcționează**, nu perfecțiunea. Jurizarea: Impact 30%, Funcționalitate 25%, Originalitate 20%, Aplicabilitate 15%, Prezentare 10%.
+6. **Branch-uri:** Pista A lucrează pe `pista-a`, Pista B pe `pista-b`. Nu face commit direct în `main`. În `main` se intră doar prin merge (Pull Request) la sync-uri, după ce `scripts/verifica.sh` trece pe rezultatul merge-ului.
+7. Prioritatea în 24h este **demo-ul care funcționează**, nu perfecțiunea. Jurizarea: Impact 30%, Funcționalitate 25%, Originalitate 20%, Aplicabilitate 15%, Prezentare 10%.
 
 ## Cum lucrezi cu aceste fișiere
 - Când se ia o decizie nouă, o adaugi în `decizii.md` (dată, decizie, motiv). Dacă decizia rezolvă o întrebare din `intrebari-deschise.md`, o scoți de acolo.
