@@ -33,7 +33,8 @@ for f in shared/*.json data/processed/*.json backend/pipeline/*.json; do
 done
 
 echo "4. API-ul pornește și respectă contractul (mock = API)"
-$PY -m uvicorn backend.app.main:app --port $PORT >/tmp/verifica_uvicorn.log 2>&1 &
+# AI-ul e îndreptat spre o adresă inexistentă: verificarea nu face apeluri plătite la Anthropic.
+ANTHROPIC_API_KEY=verificare ANTHROPIC_BASE_URL=http://127.0.0.1:9 $PY -m uvicorn backend.app.main:app --port $PORT >/tmp/verifica_uvicorn.log 2>&1 &
 UV=$!
 for i in $(seq 1 20); do curl -s "localhost:$PORT/health" >/dev/null && break; sleep 0.5; done
 if curl -s "localhost:$PORT/health" | grep -q '"ok":true'; then
@@ -45,6 +46,15 @@ if curl -s "localhost:$PORT/health" | grep -q '"ok":true'; then
   [ "$CORS" = "1" ] && ok "CORS pentru localhost:3000" || bad "CORS lipsește"
   CODE=$(curl -s -o /dev/null -w '%{http_code}' "localhost:$PORT/trends/nu-exista")
   [ "$CODE" = "404" ] && ok "404 pentru trend inexistent" || bad "trend inexistent dă $CODE"
+  B='{"trend_id":"nu-exista","track_id":"track-1"}'
+  CODE=$(curl -s -o /dev/null -w '%{http_code}' -X POST -H 'content-type: application/json' -d "$B" "localhost:$PORT/brief")
+  [ "$CODE" = "404" ] && ok "/brief: 404 pentru trend inexistent" || bad "/brief cu trend inexistent dă $CODE"
+  T=$($PY -c "import json;print(json.load(open('shared/catalog.json',encoding='utf-8'))[0]['id'])" 2>/dev/null)
+  B="{\"trend_id\":\"pretty-little-baby\",\"track_id\":\"$T\"}"
+  CODE=$(curl -s -m 60 -o /tmp/verifica_brief.json -w '%{http_code}' -X POST -H 'content-type: application/json' -d "$B" "localhost:$PORT/brief")
+  if [ "$CODE" = "200" ] || { [ "$CODE" = "502" ] && grep -q '"detail"' /tmp/verifica_brief.json; }; then ok "/brief fără AI: răspuns curat ($CODE: din cache sau eroare explicată)"; else bad "/brief fără AI dă $CODE (vezi /tmp/verifica_uvicorn.log)"; fi
+  SSE=$(curl -s -m 60 -N -X POST -H 'content-type: application/json' -d "$B" "localhost:$PORT/brief/stream")
+  if echo "$SSE" | grep -qE '^data: \{"(done|error)"'; then ok "/brief/stream: se încheie cu done sau error"; else bad "/brief/stream nu se încheie corect"; fi
 else
   bad "API-ul nu pornește (vezi /tmp/verifica_uvicorn.log)"
 fi

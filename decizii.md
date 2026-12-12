@@ -5,6 +5,11 @@ Nu redeschidem o decizie decât dacă echipa cere explicit.
 
 ## 2026-12-12
 
+### D16. Backend-ul AI (brief + explanation) îl face Pista A; Pista B face UI-ul și slide-urile
+Pista A: `backend/app/brief.py` (`POST /brief`, `POST /brief/stream`) și `backend/pipeline/explica.py` („De ce crește”). Pista B: UI-ul brief-ului (cu streaming, deja gata) și slide-urile v1. Înlocuiește partea din D15 care dădea brief-ul pe Pista B.
+**Motiv:** Pista B are UI + slide-uri până la draft-ul de la 20:00; Pista A era înaintea programului, iar codul stă în `backend/`.
+
+
 ### D15. Primul draft gata la 20:00, prezentat între 20:00 și 22:00
 Termen anunțat de organizatori. Draft = demo cap-coadă pe date reale (dashboard → trend → backtest → brief) + slide-uri v1. Designul „radar” trece după 22:00; feedback-ul primit se aplică 22:00–00:00.
 **Motiv:** primim feedback înainte de noapte; finisarea vizuală contează mai puțin decât un drum complet care merge.

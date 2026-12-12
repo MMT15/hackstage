@@ -20,6 +20,7 @@ RAW = ROOT / "data" / "raw"
 CURVES = ROOT / "data" / "curbe"
 OUT = ROOT / "data" / "processed" / "trends.json"
 CONFIG = Path(__file__).with_name("trends_config.json")
+EXPLANATIONS = ROOT / "data" / "processed" / "explanations.json"  # generat de explica.py (AI), opțional
 
 SMALL_CREATOR = 50_000          # „creator mic”
 BREAKOUT_MAX_FANS = 10_000      # creator foarte mic...
@@ -276,7 +277,7 @@ def build_trend(cfg: dict) -> dict:
         "peak_source": peak_source, "lead_time_days": lead,
         "sounds_count": len(sounds), "total_videos": sum(s["videos"] or 0 for s in sounds),
         "sparkline": [{"date": t["week"], "value": t["viral_clips"]} for t in public_timeline],
-        "explanation": None, "sounds": sounds, "timeline": public_timeline, "signals": signals,
+        "explanation": (json.loads(EXPLANATIONS.read_text(encoding="utf-8")) if EXPLANATIONS.exists() else {}).get(cfg["id"]), "sounds": sounds, "timeline": public_timeline, "signals": signals,
         "example_posts": example_posts,
         "backtest": {
             "trend_id": cfg["id"], "alert_date": alert_date.isoformat() if alert_date else None,
