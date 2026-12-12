@@ -56,12 +56,7 @@ async function Dashboard() {
             <Kpi label="În fereastra de aur" value={String(golden)} />
           </dl>
         </div>
-        <RadarSweep
-          className="mx-auto w-64 md:w-full"
-          blips={blipsFor(trends)}
-          threshold={scoreToDistance(ALERT_THRESHOLD)}
-          thresholdLabel={`prag ${ALERT_THRESHOLD}`}
-        />
+        <RadarSweep className="mx-auto w-64 md:w-full" blips={blipsFor(trends)} />
       </section>
 
       <section className="flex flex-col gap-4">
@@ -89,9 +84,6 @@ function Kpi({ label, value }: { label: string; value: string }) {
     </div>
   );
 }
-
-/** Pragul de alertă al scorului early (backend/pipeline/build.py, THRESHOLD). */
-const ALERT_THRESHOLD = 60;
 
 /** Scor mare → aproape de centru (100 = centru, 0 = margine). */
 function scoreToDistance(score: number) {

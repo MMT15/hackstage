@@ -33,7 +33,6 @@ export const SLIDES: SlideDef[] = [
             { angle: 177, distance: 0.29 },
             { angle: 315, distance: 0.39 },
           ]}
-          threshold={0.45}
         />
       </div>
     ),
