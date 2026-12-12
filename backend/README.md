@@ -16,3 +16,9 @@ API: http://localhost:8000 · documentație: http://localhost:8000/docs · contr
 
 ## Brief (Pista B)
 `POST /brief` și `POST /brief/stream` intră în `backend/app/brief.py`, ca `router = APIRouter()`. `main.py` îl include automat.
+
+## Înainte de push (OBLIGATORIU)
+```bash
+git config core.hooksPath .githooks   # o singură dată după clonare
+bash scripts/verifica.sh              # rulează și automat la fiecare git push
+```

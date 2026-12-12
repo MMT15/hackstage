@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+# Rulat automat de git înainte de fiecare push. Dacă verificarea pică, push-ul e anulat.
+echo "pre-push: rulez scripts/verifica.sh ..."
+bash "$(git rev-parse --show-toplevel)/scripts/verifica.sh" || { echo "PUSH ANULAT: repară problemele de mai sus."; exit 1; }

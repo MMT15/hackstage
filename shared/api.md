@@ -85,7 +85,7 @@ Detaliile pentru pagina trendului. Conține toate câmpurile din `GET /trends`, 
   ]
 }
 ```
-- `peak_source`: de unde vine vârful: `"Google Trends + Wikipedia" | "Google Trends" | "Wikipedia" | null`.
+- `peak_source`: text liber, de unde vine vârful și pentru ce regiune, de ex. `"Google Trends (mondial) + Wikipedia"`, `"Google Trends (România)"`, `"Wikipedia"` sau `null`.
 - `sounds[].kind`: `"official" | "original_sound" | "remix" | "other_language" | "other"`.
 - `sounds[].is_early`: sunetul exista sau avea clipuri înainte de sunetul oficial principal.
 - `timeline[].google_trends` / `wikipedia_views`: `null` dacă nu avem curba pentru acel trend.

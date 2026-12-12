@@ -353,13 +353,13 @@
         "creator_bucket": "<10k"
       }
     ],
-    "peak_source": "Google Trends + Wikipedia"
+    "peak_source": "Google Trends (mondial) + Wikipedia"
   },
   "GET /backtest/pretty-little-baby": {
     "trend_id": "pretty-little-baby",
     "alert_date": "2025-04-22",
     "peak_date": "2025-05-18",
-    "peak_source": "Google Trends + Wikipedia",
+    "peak_source": "Google Trends (mondial) + Wikipedia",
     "lead_time_days": 27,
     "threshold": 60,
     "series": [
