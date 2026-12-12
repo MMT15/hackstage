@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { AlertBadge, RadarStatusBadge, SpotifyBadge } from "@/components/radar-badges";
+import { AlertBadge, RadarStatusBadge, SpotifyBadge, YouTubeBadge } from "@/components/radar-badges";
 import { Sparkline } from "@/components/sparkline";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { fmtCompact } from "@/lib/format";
@@ -32,6 +32,7 @@ export function RadarTrackCard({ track }: { track: RadarSummary }) {
         </CardHeader>
         <CardContent className="flex flex-col gap-3">
           {track.charts?.spotify_ro && <SpotifyBadge chart={track.charts.spotify_ro} className="w-fit" />}
+          {track.charts?.youtube_ro && <YouTubeBadge chart={track.charts.youtube_ro} className="w-fit" />}
           {track.alerts.length > 0 && (
             <div className="flex flex-wrap gap-1.5">
               {track.alerts.map((a) => (
@@ -39,7 +40,7 @@ export function RadarTrackCard({ track }: { track: RadarSummary }) {
               ))}
             </div>
           )}
-          {empty && track.charts?.spotify_ro ? null : empty ? (
+          {empty && track.charts ? null : empty ? (
             <p className="text-sm text-muted-foreground">
               {track.sounds_count > 0
                 ? `${track.sounds_count} sunete găsite; clipurile nu au fost încă colectate, deci nu putem spune nimic.`

@@ -7,7 +7,7 @@ import { RadarTrackCard } from "@/components/radar-track-card";
 import type { RadarSummary } from "@/lib/types";
 import { cn } from "@/lib/utils";
 
-type FilterKey = "all" | "alert" | "A" | "B" | "C" | "spotify" | "discovered" | "tiktok";
+type FilterKey = "all" | "alert" | "A" | "B" | "C" | "spotify" | "youtube" | "discovered" | "tiktok";
 
 const FILTERS: { key: FilterKey; label: string; test: (t: RadarSummary) => boolean }[] = [
   { key: "all", label: "Toate", test: () => true },
@@ -16,6 +16,7 @@ const FILTERS: { key: FilterKey; label: string; test: (t: RadarSummary) => boole
   { key: "B", label: "🔁 B", test: (t) => t.alerts.some((a) => a.type === "B") },
   { key: "C", label: "⚠️ C", test: (t) => t.alerts.some((a) => a.type === "C") },
   { key: "spotify", label: "În topul Spotify RO", test: (t) => !!t.charts?.spotify_ro },
+  { key: "youtube", label: "În topul YouTube RO", test: (t) => !!t.charts?.youtube_ro },
   { key: "tiktok", label: "Cu date TikTok", test: (t) => t.sounds_count > 0 },
   { key: "discovered", label: "Descoperite automat", test: (t) => !!t.discovered },
 ];

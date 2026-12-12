@@ -1,5 +1,5 @@
 import { Badge } from "@/components/ui/badge";
-import type { AlertType, RadarAlert, RadarStatus, SpotifyChart } from "@/lib/types";
+import type { AlertType, RadarAlert, RadarStatus, SpotifyChart, YouTubeChart } from "@/lib/types";
 import { cn } from "@/lib/utils";
 
 export const ALERT_META: Record<AlertType, { icon: string; short: string; style: string }> = {
@@ -27,7 +27,11 @@ export function AlertBadge({ alert, className }: { alert: RadarAlert; className?
   return (
     <Badge variant="outline" className={cn(m.style, className)} title={alert.label}>
       <span aria-hidden>{m.icon}</span> {alert.type} · {m.short}
-      {alert.source && <span className="opacity-70">· {alert.source === "spotify_ro" ? "Spotify RO" : "TikTok"}</span>}
+      {alert.source && (
+        <span className="opacity-70">
+          · {alert.source === "spotify_ro" ? "Spotify RO" : alert.source === "youtube_ro" ? "YouTube RO" : "TikTok"}
+        </span>
+      )}
     </Badge>
   );
 }
@@ -53,6 +57,22 @@ export function SpotifyBadge({ chart, className }: { chart: SpotifyChart; classN
       Spotify RO #{chart.pos}
       {chart.pos_change !== "=" && <span>{up ? " ↑" : " ↓"}{chart.pos_change.replace(/^[+-]/, "")}</span>}
       {g != null && <span className="opacity-80"> · {g >= 0 ? "+" : ""}{Math.round(g * 100)}% / 7 zile</span>}
+    </Badge>
+  );
+}
+
+/** „YouTube RO #4 · +12% / săpt.” din topul săptămânal YouTube România. */
+export function YouTubeBadge({ chart, className }: { chart: YouTubeChart; className?: string }) {
+  const g = chart.growth_7d;
+  return (
+    <Badge
+      variant="outline"
+      className={cn("border-[#FF0033]/40 bg-[#FF0033]/10 text-[#FF4D6A]", className)}
+      title="Topul săptămânal YouTube România (kworb.net)"
+    >
+      YouTube RO #{chart.pos}
+      {chart.pos_change !== "=" && <span> ({chart.pos_change})</span>}
+      {g != null && <span className="opacity-80"> · {g >= 0 ? "+" : ""}{Math.round(g * 100)}% / săpt.</span>}
     </Badge>
   );
 }

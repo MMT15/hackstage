@@ -23,7 +23,8 @@ async function Catalog() {
   const withData = tracks.filter((t) => t.status !== "no_data").length;
   const charting = tracks
     .filter((t) => t.charts?.spotify_ro)
-    .sort((a, b) => a.charts!.spotify_ro.pos - b.charts!.spotify_ro.pos);
+    .sort((a, b) => a.charts!.spotify_ro!.pos - b.charts!.spotify_ro!.pos);
+  const onYoutube = tracks.filter((t) => t.charts?.youtube_ro).length;
   const count = (type: AlertType) => tracks.filter((t) => t.alerts.some((a) => a.type === type)).length;
 
   return (
@@ -41,6 +42,7 @@ async function Catalog() {
         <dl className="flex flex-wrap gap-8 pt-2">
           <Kpi label="Piese urmărite" value={`${withData}/${tracks.length}`} />
           <Kpi label="În topul Spotify RO" value={String(charting.length)} />
+          <Kpi label="În topul YouTube RO" value={String(onYoutube)} />
           {(["A", "B", "C"] as const).map((t) => (
             <Kpi key={t} label={`${ALERT_META[t].icon} ${t} · ${ALERT_META[t].short}`} value={String(count(t))} />
           ))}
@@ -70,7 +72,7 @@ async function Catalog() {
               </thead>
               <tbody>
                 {charting.map((t) => {
-                  const c = t.charts!.spotify_ro;
+                  const c = t.charts!.spotify_ro!;
                   return (
                     <tr key={t.track_id} className="border-t">
                       <td className="px-3 py-2 font-mono tabular-nums">

@@ -42,7 +42,8 @@ Fiecare alertă are un **plan de acțiune pentru label** (`POST /plan`): ce sune
 ## Extindere 13 dec (D23): semnalul cross-platform și descoperirea automată
 - `backend/pipeline/topuri.py`: topul zilnic Spotify România (kworb.net) + label verificat din linia ℗ (iTunes) + istoricul streamurilor. Gratuit.
 - `backend/pipeline/descopera.py`: piesele GR din top intră singure în catalog („descoperită automat”).
-- Alerte A/B și din Spotify RO (creștere săptămână/săptămână ≥ 20% pe ferestre complete). Prima alertă reală: **„Papaya” (Babasha), A, +29%**.
+- Alerte A/B și din Spotify RO (creștere săptămână/săptămână ≥ 20% pe ferestre complete) și din YouTube RO (top săptămânal, ≥ 20% cu ≥ 100.000 de vizualizări, sau intrare nouă).
+- **Alerte reale (13 dec): 4 × A** — „Papaya” (Babasha, Spotify +29%), „Taj Mahal” (rareș, YouTube +24%), „4 străzi” (Erika Isac, intrare nouă YouTube), „Nimeni” (Andrei Bănuță, intrare nouă YouTube). Planurile lor sunt generate (cache). Catalog: 37 de piese, 22 descoperite automat.
 - Pagini noi: tabelul „Ce urcă acum în România” și filtre în `/catalog`, panoul Spotify cu grafic pe pagina piesei, `/raport` (raportul săptămânii, se salvează ca PDF).
 - Mai multe conturi Apify: `APIFY_TOKEN_2`, `APIFY_TOKEN_3` în `.env`, alese cu `APIFY_ACCOUNT=2` / `3`.
 

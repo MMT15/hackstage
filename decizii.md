@@ -12,7 +12,8 @@ Regulile au fost fixate înainte de a vedea care piese GR sunt în top.
 - **Creștere pe 7 zile** = streamuri în ultimele 7 zile calendaristice / cele 7 dinainte − 1, calculată din istoricul zilnic kworb, **doar dacă piesa a fost în top în cel puțin 6 din 7 zile în fiecare fereastră** (altfel: date insuficiente, fără alertă).
   Două corecturi de măsurare (nu de prag), făcute după ce am verificat cifrele de mână: (1) coloana „7Day+” de pe kworb e schimbarea sumei pe 7 zile față de IERI, nu față de săptămâna trecută; (2) o piesă care intră și iese din top 200 („Te Rog”) părea că crește cu +37% doar pentru că lipsea din top în unele zile. Alerta falsă la „Te Rog” a dispărut; „Papaya” (+29%, din istoricul zilnic) a rămas.
 - **A** (piesă ≤ 2 ani): creștere ≥ +20% cu ≥ 20.000 de streamuri în 7 zile, SAU intrare nouă (≤ 14 zile în top) în top 100. **B** (piesă > 2 ani): creștere ≥ +20% cu ≥ 20.000 de streamuri. **De urmărit:** creștere ≥ +10%.
-- Scorul early ia maximul dintre TikTok și Spotify: +40% în 7 zile = 100; intrare nouă = minim 60.
+- **YouTube România** (topul săptămânal kworb, adăugat după Spotify, reguli fixate înainte de a vedea piesele GR din el): A (≤ 2 ani) sau B (> 2 ani) la creștere ≥ +20% față de săptămâna trecută cu ≥ 100.000 de vizualizări pe săptămână; A și la intrare nouă (≤ 2 săptămâni în top). Aici „Streams+” chiar e față de săptămâna trecută (top săptămânal).
+- Scorul early ia maximul dintre TikTok, Spotify și YouTube: +40% în 7 zile = 100; intrare nouă = minim 60.
 - Fiecare alertă spune sursa („TikTok” sau „Spotify RO”).
 - **Descoperire automată:** piesele GR din top care nu sunt în catalog se adaugă singure (`descopera.py`), marcate „descoperită automat”.
 **Motiv:** semnalul cross-platform era în planul inițial (D7, „următorii pași”); Spotify RO e public și zilnic, deci radarul are date proaspete fără costuri. Rămâne în temă (D18): anticipăm ce devine viral, pe date procesate automat.

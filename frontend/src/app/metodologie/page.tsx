@@ -75,7 +75,8 @@ export default function MethodologyPage() {
                   <strong>Spotify România (cross-platform).</strong> Din topul zilnic public (kworb.net): A sau B când
                   streamurile din ultimele 7 zile cresc cu cel puțin 20% față de săptămâna dinainte (minim 20.000), sau A
                   când o piesă nouă intră în top 100. Label-ul se verifică automat din linia ℗ a albumului (iTunes): doar
-                  „Global Records”. Piesele GR găsite în top intră singure în catalog („descoperite automat”).
+                  „Global Records”. Piesele GR găsite în top intră singure în catalog („descoperite automat”). La fel pentru topul
+                  săptămânal YouTube România: creștere ≥ 20% față de săptămâna trecută, cu minim 100.000 de vizualizări.
                 </li>
               </ul>
               <p>

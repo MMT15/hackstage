@@ -52,6 +52,19 @@ def parse_kworb(page: str) -> list[dict]:
     return rows
 
 
+def parse_kworb_youtube(page: str) -> list[dict]:
+    """Topul săptămânal YouTube România (kworb): Pos, P+, Track, Wks, Pk, (x?), Streams, Streams+."""
+    rows = []
+    for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", page, re.S):
+        c = [html.unescape(re.sub(r"<[^>]+>", "", x)).strip() for x in re.findall(r"<td[^>]*>(.*?)</td>", tr, re.S)]
+        if len(c) < 8 or " - " not in c[2]:
+            continue
+        artist, _, title = c[2].partition(" - ")
+        rows.append({"pos": num(c[0]), "pos_change": c[1], "artist": artist.strip(), "title": title.strip(),
+                     "weeks": num(c[3]), "peak": num(c[4]), "views": num(c[6]), "views_change": num(c[7])})
+    return rows
+
+
 def fold(s: str) -> str:
     return "".join(c for c in unicodedata.normalize("NFKD", s.lower()) if not unicodedata.combining(c))
 
@@ -149,9 +162,23 @@ def main() -> None:
                         "peak": num(w["cells"][4]), "streams": num(w["cells"][6]), "streams_change": num(w["cells"][7])}
                        if w else None),
         })
+    # YouTube România, topul săptămânal (kworb): vizualizări pe săptămână și schimbarea față de săptămâna trecută.
+    youtube = []
+    for i, r in enumerate(parse_kworb_youtube(fetch("https://kworb.net/youtube/insights/ro.html"))):
+        info = itunes_label(r["artist"], r["title"], cache)
+        if i % 20 == 0:
+            CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=1), encoding="utf-8")
+        if is_global(info):
+            prev = r["views"] - r["views_change"] if r["views"] is not None and r["views_change"] is not None else None
+            youtube.append({**r, "label": info["copyright"], "release_date": info.get("release_date"),
+                            "apple_url": info.get("apple_url"), "genre": info.get("genre"),
+                            "growth_7d": round(r["views_change"] / prev, 3) if prev else None})
+    print(f"Global Records în topul săptămânal YouTube RO: {len(youtube)}")
+    for y in youtube:
+        print(f"  #{y['pos']:>3} ({y['pos_change']:>4}) {y['artist'][:22]:22} - {y['title'][:30]:30} {y['views']} Δ={y['growth_7d']}")
     CACHE.write_text(json.dumps(cache, ensure_ascii=False, indent=1), encoding="utf-8")
     out = {"source": "kworb.net (Spotify România) + iTunes (label ℗)", "collected_at": datetime.now().isoformat(timespec="minutes"),
-           "chart_size": len(daily), "global_records_tracks": tracks}
+           "chart_size": len(daily), "global_records_tracks": tracks, "youtube_global_records": youtube}
     OUT.write_text(json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Global Records în topul zilnic Spotify RO: {len(tracks)}")
     for t in tracks:

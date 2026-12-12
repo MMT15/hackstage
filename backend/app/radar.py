@@ -119,8 +119,8 @@ Radarul nostru urmărește piesele din catalogul nostru pe TikTok și a observat
 Principiul nostru: „seismograf, nu păcănea”. Nu ghicim gusturi: oameni reali fac deja ceva cu piesa,
 iar noi îi spunem label-ului ce să facă acum, cu dovezile în față. Decizia rămâne la om.
 
-Alertele vin din TikTok (sursa „tiktok”) sau din topul Spotify România (sursa „spotify_ro”: streamuri în creștere
-față de săptămâna trecută sau intrare nouă în top). Tipuri de alertă: A = piesă nouă care pornește; B = piesă veche redescoperită (mult peste ritmul ei normal);
+Alertele vin din TikTok (sursa „tiktok”), din topul Spotify România („spotify_ro”) sau din topul YouTube România
+(„youtube_ro”): streamuri/vizualizări în creștere față de săptămâna trecută sau intrare nouă în top. Tipuri de alertă: A = piesă nouă care pornește; B = piesă veche redescoperită (mult peste ritmul ei normal);
 C = o versiune neoficială (sped up, remix de fan, „original sound”) are mai multe clipuri noi decât sunetul oficial.
 
 Scrii un plan de acțiune scurt, în română, concret:
@@ -150,6 +150,7 @@ def _facts(track: dict) -> dict:
                     "clipuri": s["videos"], "clipuri_recente": s["recent_clips"]} for s in track["sounds"][:8]],
         "spotify_romania": (track.get("charts") or {}).get("spotify_ro") and {
             k: track["charts"]["spotify_ro"].get(k) for k in ("pos", "pos_change", "days", "peak", "streams_7d", "growth_7d")},
+        "youtube_romania": (track.get("charts") or {}).get("youtube_ro"),
         "ultimele_14_zile": ({"clipuri_noi_gasite": track["recent_window"]["clips"],
                               "din_cate_cautate": track["recent_window"]["searched"],
                               "pe_oficial": track["recent_window"]["official_clips"],

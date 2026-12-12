@@ -166,7 +166,7 @@ export interface RadarAlert {
   label: string;
   date: string;
   /** De unde vine alerta: TikTok sau topul Spotify România (D23). */
-  source?: "tiktok" | "spotify_ro";
+  source?: "tiktok" | "spotify_ro" | "youtube_ro";
 }
 
 /** Topul zilnic Spotify România (kworb.net), cu label-ul verificat din linia ℗ (iTunes). */
@@ -191,6 +191,18 @@ export interface SpotifyChart {
   history_weekly?: StreamPoint[];
 }
 
+/** Topul săptămânal YouTube România (kworb.net). */
+export interface YouTubeChart {
+  pos: number;
+  pos_change: string;
+  weeks: number | null;
+  peak: number | null;
+  views: number | null;
+  views_change: number | null;
+  growth_7d: number | null;
+  label: string;
+}
+
 export interface StreamPoint {
   date: string;
   pos: number | null;
@@ -212,7 +224,7 @@ export interface RadarSummary {
   unofficial_share: number | null;
   sparkline: SparkPoint[];
   data_as_of: string | null;
-  charts: { spotify_ro: SpotifyChart } | null;
+  charts: { spotify_ro?: SpotifyChart; youtube_ro?: YouTubeChart } | null;
   /** „spotify_ro” dacă piesa a fost găsită automat în top (D23). */
   discovered?: string | null;
 }

@@ -1,0 +1,41 @@
+{
+  "track_id": "track-18",
+  "headline": "„Taj Mahal” de rares urcă pe YouTube România (#25, +13, vizualizări +24%), deși streamurile pe Spotify scad ușor: împingem acum clipul de pe YouTube și reactivăm sunetul oficial pe TikTok, care nu are clipuri recente.",
+  "situation": "Alerta este de tip A (piesă care pornește) și vine din topul YouTube România. Piesa este pe #25 (+13), cu 516.918 vizualizări pe săptămână (+24%, adică +100.146). Este a 13-a săptămână în top, iar #25 este și cel mai bun loc atins până acum. Pe Spotify România piesa este pe #25 (+12) în topul zilnic, cu 96.655 streamuri în 7 zile (-8% față de săptămâna trecută). Este în top de 276 de zile și a avut vârful pe locul #2. Imaginea este mixtă: o piesă matură pe Spotify care pierde ușor teren, dar câștigă pe YouTube. Pe TikTok, sunetele oficiale adună 19.908 clipuri în total („taj mahal 11 martie”: 19.279, „Taj Mahal”: 629). Niciunul nu are clipuri recente, iar versiunile neoficiale sunt 0%. Semnalul vine dintr-o singură sursă și dintr-o singură săptămână, deci eșantionul e mic. Nu avem istoric pe ultimele 14 zile ca să confirmăm trendul.",
+  "actions": [
+    {
+      "who": "label",
+      "what": "Verifică în YouTube Analytics de unde vine creșterea de +100.146 vizualizări: Shorts, căutare, recomandări sau playlisturi. Pe baza asta decide unde punem bugetul.",
+      "when": "în 24h"
+    },
+    {
+      "who": "marketing",
+      "what": "Pornește o campanie mică de promovare pe YouTube (clipul oficial plus Shorts) cât timp piesa urcă. Fixează un buget de test și pragul la care se oprește.",
+      "when": "în 48h"
+    },
+    {
+      "who": "artist",
+      "what": "Filmează și postează un clip pe TikTok și pe YouTube Shorts folosind sunetul oficial „taj mahal 11 martie”.",
+      "when": "azi"
+    },
+    {
+      "who": "marketing",
+      "what": "Fixează sunetul „taj mahal 11 martie” în profilul artistului și al label-ului. Trimite-l la 5–10 creatori care l-au folosit deja, cu invitația să posteze din nou.",
+      "when": "în 72h"
+    },
+    {
+      "who": "label",
+      "what": "Urmărește zilnic YouTube RO, Spotify RO și clipurile noi pe sunete. Dacă YouTube mai crește o săptămână și Spotify se oprește din scădere, mărim campania.",
+      "when": "zilnic, timp de 7 zile"
+    }
+  ],
+  "artist_video": {
+    "idea": "rares arată pe ecran poziția piesei în topul YouTube România (#25, +13). Le mulțumește celor care o ascultă încă din martie, apoi cântă sau ascultă refrenul și îi invită pe oameni să-și posteze propriul clip pe sunetul oficial.",
+    "hook": "„Taj Mahal a urcat 13 locuri pe YouTube după nouă luni. Voi ați făcut asta.”"
+  },
+  "sound_to_push": "„taj mahal 11 martie” (oficial), pentru că are 19.279 de clipuri, adică aproape toată activitatea de pe TikTok. Un sunet care a mai prins o dată e cel mai ușor de reactivat, decât să împărțim atenția cu „Taj Mahal” (629 de clipuri).",
+  "risks": "Semnalul vine dintr-o singură săptămână și dintr-o singură sursă, iar pe Spotify streamurile scad cu 8%. Creșterea de pe YouTube poate fi un vârf scurt, nu o relansare. Pe TikTok nu există clipuri recente, deci nu avem încă dovezi că oamenii folosesc din nou piesa acolo.",
+  "generated_by_ai": true,
+  "cached": false,
+  "_key": "Taj Mahal|rares|2026-12-13|['A']"
+}

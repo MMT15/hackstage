@@ -1,0 +1,41 @@
+{
+  "track_id": "track-34",
+  "headline": "„4 străzi” de Erika Isac intră nou în topul YouTube România pe #53, iar pe TikTok aproape toate clipurile noi folosesc sunetul oficial: împingem acum sunetul oficial și legăm TikTok de YouTube.",
+  "situation": "Alertă de tip A (piesă nouă care pornește), sursa YouTube România: intrare nouă pe #53, prima săptămână în top, cu 361.180 vizualizări pe săptămână. Nu avem încă variație față de săptămâna trecută, fiind prima săptămână. Piesa nu apare în topul Spotify România. Pe TikTok, sunetul oficial (creat pe 2026-11-04) are 1.506 clipuri în total. În ultimele 14 zile am găsit 20 de clipuri noi din 50 căutate: 19 pe sunetul oficial și 1 pe un sunet neoficial. Doar 15% dintre ele sunt în română. Eșantionul TikTok este mic: 20 de clipuri și 0 clipuri pe săptămână în eșantionul popular. Semnalul vine deci în primul rând din YouTube, nu dintr-un val pe TikTok. Scorul early este 60, iar anomalia z este 0,0.",
+  "actions": [
+    {
+      "who": "label",
+      "what": "Fixăm sunetul oficial „4 străzi” ca sunet de referință în toate postările label-ului și ale artistei. Punem link spre videoclipul de pe YouTube în bio și în comentariul fixat.",
+      "when": "în 24h"
+    },
+    {
+      "who": "artist",
+      "what": "Erika Isac filmează și postează clipul propus mai jos pe sunetul oficial. Răspunde apoi cu video-reply la clipurile existente făcute pe sunet.",
+      "when": "azi"
+    },
+    {
+      "who": "marketing",
+      "what": "Analizăm cele 19 clipuri recente pe sunetul oficial: ce fragment folosesc și ce format repetă. Pe baza lor facem un brief pentru 3–5 creatori din România, ca să crească partea de conținut în română.",
+      "when": "în 48h"
+    },
+    {
+      "who": "marketing",
+      "what": "Tăiem din videoclipul oficial Shorts verticale cu fragmentul cel mai folosit pe TikTok, ca să susținem poziția din topul YouTube România.",
+      "when": "în 72h"
+    },
+    {
+      "who": "label",
+      "what": "Recitim datele săptămâna viitoare. Dacă piesa urcă în topul YouTube și clipurile noi pe TikTok cresc vizibil peste cele 20 din ultimele 14 zile, alocăm buget de promovare. Dacă nu, rămânem pe monitorizare.",
+      "when": "la următorul top (în 7 zile)"
+    }
+  ],
+  "artist_video": {
+    "idea": "Erika Isac filmează vertical, pe o stradă din orașul ei, și le cere fanilor să-și arate cele „4 străzi” care contează pentru ei. Clipul e pe sunetul oficial, iar invitația e la duet sau stitch.",
+    "hook": "În primele 3 secunde: cadru strâns pe fața ei, apoi întoarce camera spre stradă. Text pe ecran: „Care sunt cele 4 străzi ale tale?”"
+  },
+  "sound_to_push": "Sunetul oficial „4 străzi” (1.506 clipuri în total, 19 din cele 20 de clipuri noi din ultimele 14 zile). Practic toată activitatea e deja pe el, iar neoficialele nu concurează (1 clip), deci nu e nevoie de o versiune alternativă.",
+  "risks": "Eșantionul TikTok e mic (20 de clipuri găsite, 0 în eșantionul popular), iar intrarea pe YouTube e de o singură săptămână. Fără confirmare săptămâna viitoare, poate fi un vârf de lansare, nu un trend. În plus, doar 15% din clipurile noi sunt în română, deci publicul local de pe TikTok nu e încă dovedit.",
+  "generated_by_ai": true,
+  "cached": false,
+  "_key": "4 străzi|Erika Isac|2026-12-13|['A']"
+}

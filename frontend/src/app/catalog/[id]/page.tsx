@@ -4,7 +4,7 @@ import { Suspense } from "react";
 import { ArrowLeft, ExternalLink } from "lucide-react";
 import { AiLabel } from "@/components/ai-label";
 import { PlanGenerator } from "@/components/plan-generator";
-import { AlertBadge, RadarStatusBadge, SpotifyBadge } from "@/components/radar-badges";
+import { AlertBadge, RadarStatusBadge, SpotifyBadge, YouTubeBadge } from "@/components/radar-badges";
 import { RadarRhythmChart } from "@/components/radar-rhythm-chart";
 import { StreamsChart } from "@/components/streams-chart";
 import { ScoreRing } from "@/components/score-ring";
@@ -12,7 +12,7 @@ import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/com
 import { Skeleton } from "@/components/ui/skeleton";
 import { ApiError, getRadarTrack } from "@/lib/api";
 import { BUCKET_LABEL, SOUND_KIND_LABEL, fmtCompact, fmtDate, fmtNumber } from "@/lib/format";
-import type { RadarDetail } from "@/lib/types";
+import type { RadarDetail, SpotifyChart } from "@/lib/types";
 import { cn } from "@/lib/utils";
 
 export default function RadarTrackPage({ params }: PageProps<"/catalog/[id]">) {
@@ -67,6 +67,27 @@ async function Content({ params }: { params: Promise<{ id: string }> }) {
       </header>
 
       {t.charts?.spotify_ro && <SpotifyPanel chart={t.charts.spotify_ro} />}
+      {t.charts?.youtube_ro && (
+        <Card className="ring-[#FF0033]/25">
+          <CardHeader>
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <CardTitle>YouTube România: topul săptămânal</CardTitle>
+              <YouTubeBadge chart={t.charts.youtube_ro} />
+            </div>
+            <CardDescription>Sursa: kworb.net. Label verificat din linia ℗: {t.charts.youtube_ro.label}.</CardDescription>
+          </CardHeader>
+          <CardContent className="grid gap-4 sm:grid-cols-4">
+            <RecentStat label="Poziția" value={`#${t.charts.youtube_ro.pos} (${t.charts.youtube_ro.pos_change})`} />
+            <RecentStat label="Vizualizări / săptămână" value={t.charts.youtube_ro.views} />
+            <RecentStat
+              label="Față de săptămâna trecută"
+              value={t.charts.youtube_ro.growth_7d != null ? `${t.charts.youtube_ro.growth_7d >= 0 ? "+" : ""}${Math.round(t.charts.youtube_ro.growth_7d * 100)}%` : "—"}
+              accent={(t.charts.youtube_ro.growth_7d ?? 0) >= 0.2}
+            />
+            <RecentStat label="Săptămâni în top · vârf" value={`${t.charts.youtube_ro.weeks ?? "—"} · #${t.charts.youtube_ro.peak ?? "—"}`} />
+          </CardContent>
+        </Card>
+      )}
 
       {empty ? (
         <Card>
@@ -233,7 +254,7 @@ function RecentStat({ label, value, accent }: { label: string; value: number | s
   );
 }
 
-function SpotifyPanel({ chart }: { chart: NonNullable<RadarDetail["charts"]>["spotify_ro"] }) {
+function SpotifyPanel({ chart }: { chart: SpotifyChart }) {
   const g = chart.growth_7d;
   return (
     <Card className="ring-[#1DB954]/30">

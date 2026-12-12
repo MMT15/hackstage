@@ -561,17 +561,56 @@ def chart_alerts(track: dict, c: dict, as_of: date) -> tuple[list[dict], list[di
     return alerts, signals, score, watch
 
 
-def build_track(track: dict, as_of: date, charts: list[dict] | None = None) -> dict:
+YT_GROWTH, YT_MIN_VIEWS, YT_NEW_WEEKS = 0.20, 100_000, 2
+
+
+def youtube_alerts(track: dict, y: dict, as_of: date) -> tuple[list[dict], list[dict], int, bool]:
+    """YouTube România, topul săptămânal (D23): aceleași reguli, pe vizualizări (fixate înainte de date)."""
+    g, views = y.get("growth_7d"), y.get("views") or 0
+    age = track_age_years({**track, "release_date": track.get("release_date") or y.get("release_date")}, as_of)
+    pct = f"{g * 100:+.0f}%" if g is not None else "—"
+    signals = [{"key": "youtube_ro", "label": "YouTube România (top săptămânal)",
+                "value": f"#{y['pos']} ({y['pos_change']}) · {views:,} vizualizări pe săptămână ({pct})".replace(",", "."),
+                "date": as_of.isoformat(), "weight": 0.4}]
+    rising = g is not None and g >= YT_GROWTH and views >= YT_MIN_VIEWS
+    new_entry = (y.get("weeks") or 99) <= YT_NEW_WEEKS
+    alerts = []
+    if age is not None and age <= NEW_TRACK_YEARS and (rising or new_entry):
+        alerts.append({"type": "A", "label": ALERT_LABELS["A"], "date": as_of.isoformat(), "source": "youtube_ro"})
+    elif age is not None and age > NEW_TRACK_YEARS and rising:
+        alerts.append({"type": "B", "label": ALERT_LABELS["B"], "date": as_of.isoformat(), "source": "youtube_ro"})
+    score = round(100 * min(1.0, max(0.0, g or 0) / 0.4)) if views >= YT_MIN_VIEWS else 0
+    if new_entry:
+        score = max(score, 60)
+    return alerts, signals, score, g is not None and g >= 0.10
+
+
+def build_track(track: dict, as_of: date, charts: list[dict] | None = None, youtube: list[dict] | None = None) -> dict:
     t = build_tiktok_track(track, as_of)
     for a in t["alerts"]:
         a.setdefault("source", "tiktok")
     c = chart_match(track, charts or [])
+    y = chart_match(track, youtube or [])
     t["charts"] = None
+    if y:
+        t["charts"] = {"youtube_ro": {k: y.get(k) for k in ("pos", "pos_change", "weeks", "peak", "views",
+                                                             "views_change", "growth_7d", "label")}}
+        ya, ys, yscore, ywatch = youtube_alerts(track, y, as_of)
+        have = {a["type"] for a in t["alerts"]}
+        t["alerts"] += [a for a in ya if a["type"] not in have]
+        t["signals"] = ys + t["signals"]
+        t["early_score"] = max(t["early_score"], yscore)
+        if t["alerts"]:
+            t["status"] = "alert"
+        elif ywatch or t["status"] == "watch":
+            t["status"] = "watch"
+        elif t["status"] == "no_data":
+            t["status"] = "quiet"
     if not c:
         return t
     hist = c.get("history") or {}
     g, s7 = complete_growth(hist.get("daily", []))
-    t["charts"] = {"spotify_ro": {**c["daily"], "growth_7d": g, "streams_7d": s7 if s7 is not None else c["daily"].get("streams_7d"),
+    t["charts"] = {**(t["charts"] or {}), "spotify_ro": {**c["daily"], "growth_7d": g, "streams_7d": s7 if s7 is not None else c["daily"].get("streams_7d"),
                                   "growth_complete": g is not None, "spotify_id": c["spotify_id"], "label": c["label"],
                                   "weekly": c.get("weekly"),
                                   "history_daily": streams_rhythm(hist.get("daily", [])),
@@ -606,8 +645,9 @@ def data_as_of() -> date:
 def main() -> None:
     catalog = json.loads(CATALOG.read_text(encoding="utf-8"))
     as_of = date.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 else data_as_of()
-    charts = json.loads(CHARTS.read_text(encoding="utf-8"))["global_records_tracks"] if CHARTS.exists() else []
-    tracks = sorted((build_track(t, as_of, charts) for t in catalog), key=sort_key)
+    ch = json.loads(CHARTS.read_text(encoding="utf-8")) if CHARTS.exists() else {}
+    charts, youtube = ch.get("global_records_tracks", []), ch.get("youtube_global_records", [])
+    tracks = sorted((build_track(t, as_of, charts, youtube) for t in catalog), key=sort_key)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     body = json.dumps({"generated_at": datetime.now().isoformat(timespec="seconds"), "data_as_of": as_of.isoformat(),
                        "tracks": tracks}, ensure_ascii=False, indent=2)
