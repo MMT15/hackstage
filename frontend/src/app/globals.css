@@ -160,3 +160,9 @@
 @media (prefers-reduced-motion: reduce) {
   .radar-beam, .radar-blip { animation: none; }
 }
+
+/* Text din paginile de documentație (DocPage) */
+.doc-prose ul { list-style: disc; padding-left: 1.25rem; display: flex; flex-direction: column; gap: 0.5rem; }
+.doc-prose strong { color: var(--foreground); font-weight: 500; }
+.doc-prose a { color: var(--radar); text-underline-offset: 4px; }
+.doc-prose a:hover { text-decoration: underline; }

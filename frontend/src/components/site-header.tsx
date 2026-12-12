@@ -22,6 +22,9 @@ export function SiteHeader() {
           <Link href="/brief" className="transition-colors hover:text-foreground">
             Brief
           </Link>
+          <Link href="/metodologie" className="hidden transition-colors hover:text-foreground sm:inline">
+            Metodologie
+          </Link>
         </nav>
         {USING_MOCK && (
           <span className="ml-auto rounded-full border border-gold/40 px-2 py-0.5 font-mono text-[11px] text-gold">

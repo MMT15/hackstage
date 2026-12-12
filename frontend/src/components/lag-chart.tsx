@@ -9,7 +9,7 @@ const config = {
   wikipedia_r: { label: "Wikipedia", color: "var(--chart-3)" },
 } satisfies ChartConfig;
 
-/** Corelația dintre scorul nostru și interesul public, cu decalaj de N săptămâni. */
+/** Corelația dintre clipurile virale (TikTok) și interesul public, cu decalaj de N săptămâni. */
 export function LagChart({ data }: { data: LagCorrelation[] }) {
   return (
     <ChartContainer config={config} className="aspect-auto h-56 w-full">

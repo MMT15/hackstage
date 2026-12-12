@@ -125,7 +125,8 @@ function BacktestBody({ bt, trend }: { bt: Backtest; trend?: TrendSummary }) {
           <CardHeader>
             <CardTitle>Semnalul nostru anticipă interesul public</CardTitle>
             <CardDescription>
-              Corelația dintre scorul early și căutări crește când mutăm căutările cu câteva săptămâni mai târziu.
+              Corelația dintre clipurile virale de pe TikTok și căutări crește când mutăm căutările cu câteva
+              săptămâni mai târziu: TikTok-ul o ia înainte.
             </CardDescription>
           </CardHeader>
           <CardContent>
