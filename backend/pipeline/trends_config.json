@@ -38,9 +38,9 @@
         "kind": "original_sound"
       }
     ],
-    "google_trends_csv": "google_trends_dame_un_grrr_RO.csv",
+    "google_trends_csv": "google_trends_dame_un_grrr.csv",
     "wikipedia_csv": null,
-    "google_trends_label": "Google Trends (România)"
+    "google_trends_label": "Google Trends (mondial)"
   },
   {
     "id": "anxiety",
@@ -54,8 +54,8 @@
     "clip_sounds": [
       "7474209817062574850"
     ],
-    "google_trends_csv": "google_trends_doechii_anxiety_RO.csv",
+    "google_trends_csv": "google_trends_doechii_anxiety.csv",
     "wikipedia_csv": "wikipedia_Doechii.csv",
-    "google_trends_label": "Google Trends (România)"
+    "google_trends_label": "Google Trends (mondial)"
   }
 ]

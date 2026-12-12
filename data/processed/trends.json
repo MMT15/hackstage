@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T11:52:34",
+  "generated_at": "2026-12-12T11:55:51",
   "trends": [
     {
       "id": "pretty-little-baby",
@@ -518,10 +518,10 @@
         "tiktok"
       ],
       "status": "peaked",
-      "early_score": 70,
+      "early_score": 67,
       "alert_date": "2025-06-23",
       "peak_date": "2025-06-29",
-      "peak_source": "Google Trends (România)",
+      "peak_source": "Google Trends (mondial)",
       "lead_time_days": 6,
       "sounds_count": 2,
       "total_videos": 4154099,
@@ -662,8 +662,8 @@
           "viral_clips": 5,
           "small_creator_clips": 0,
           "clip_views": 72200000,
-          "early_score": 50,
-          "google_trends": 0.0,
+          "early_score": 49,
+          "google_trends": 6.0,
           "wikipedia_views": null
         },
         {
@@ -671,8 +671,8 @@
           "viral_clips": 18,
           "small_creator_clips": 0,
           "clip_views": 396400000,
-          "early_score": 37,
-          "google_trends": 53.0,
+          "early_score": 41,
+          "google_trends": 28.0,
           "wikipedia_views": null
         },
         {
@@ -680,8 +680,8 @@
           "viral_clips": 21,
           "small_creator_clips": 5,
           "clip_views": 623400000,
-          "early_score": 70,
-          "google_trends": 60.0,
+          "early_score": 67,
+          "google_trends": 74.0,
           "wikipedia_views": null
         },
         {
@@ -698,8 +698,8 @@
           "viral_clips": 8,
           "small_creator_clips": 1,
           "clip_views": 108400000,
-          "early_score": 22,
-          "google_trends": 70.0,
+          "early_score": 19,
+          "google_trends": 91.0,
           "wikipedia_views": null
         },
         {
@@ -707,8 +707,8 @@
           "viral_clips": 1,
           "small_creator_clips": 0,
           "clip_views": 3900000,
-          "early_score": 3,
-          "google_trends": 80.0,
+          "early_score": 2,
+          "google_trends": 84.0,
           "wikipedia_views": null
         },
         {
@@ -716,8 +716,8 @@
           "viral_clips": 3,
           "small_creator_clips": 1,
           "clip_views": 37500000,
-          "early_score": 7,
-          "google_trends": 54.0,
+          "early_score": 4,
+          "google_trends": 73.0,
           "wikipedia_views": null
         },
         {
@@ -725,8 +725,8 @@
           "viral_clips": 1,
           "small_creator_clips": 0,
           "clip_views": 5800000,
-          "early_score": 7,
-          "google_trends": 51.0,
+          "early_score": 5,
+          "google_trends": 65.0,
           "wikipedia_views": null
         },
         {
@@ -735,7 +735,7 @@
           "small_creator_clips": 0,
           "clip_views": 0,
           "early_score": 0,
-          "google_trends": 47.0,
+          "google_trends": 67.0,
           "wikipedia_views": null
         },
         {
@@ -744,7 +744,7 @@
           "small_creator_clips": 0,
           "clip_views": 0,
           "early_score": 0,
-          "google_trends": 71.0,
+          "google_trends": 58.0,
           "wikipedia_views": null
         },
         {
@@ -752,8 +752,8 @@
           "viral_clips": 3,
           "small_creator_clips": 0,
           "clip_views": 12404700,
-          "early_score": 24,
-          "google_trends": 0.0,
+          "early_score": 16,
+          "google_trends": 50.0,
           "wikipedia_views": null
         },
         {
@@ -762,7 +762,7 @@
           "small_creator_clips": 0,
           "clip_views": 0,
           "early_score": 0,
-          "google_trends": 0.0,
+          "google_trends": 39.0,
           "wikipedia_views": null
         },
         {
@@ -770,8 +770,8 @@
           "viral_clips": 1,
           "small_creator_clips": 0,
           "clip_views": 5200000,
-          "early_score": 8,
-          "google_trends": 45.0,
+          "early_score": 10,
+          "google_trends": 32.0,
           "wikipedia_views": null
         },
         {
@@ -780,7 +780,7 @@
           "small_creator_clips": 0,
           "clip_views": 0,
           "early_score": 0,
-          "google_trends": 0.0,
+          "google_trends": 30.0,
           "wikipedia_views": null
         }
       ],
@@ -802,7 +802,7 @@
         {
           "key": "low_saturation",
           "label": "Atenția publică încă mică",
-          "value": "Google Trends: 60/100",
+          "value": "Google Trends: 74/100",
           "date": "2025-06-22",
           "weight": 0.15
         }
@@ -855,7 +855,7 @@
         "trend_id": "dame-un-grrr",
         "alert_date": "2025-06-23",
         "peak_date": "2025-06-29",
-        "peak_source": "Google Trends (România)",
+        "peak_source": "Google Trends (mondial)",
         "lead_time_days": 6,
         "threshold": 60,
         "series": [
@@ -885,20 +885,20 @@
           },
           {
             "week": "2025-06-08",
-            "early_score": 50,
-            "google_trends": 0.0,
+            "early_score": 49,
+            "google_trends": 6.0,
             "wikipedia_views": null
           },
           {
             "week": "2025-06-15",
-            "early_score": 37,
-            "google_trends": 53.0,
+            "early_score": 41,
+            "google_trends": 28.0,
             "wikipedia_views": null
           },
           {
             "week": "2025-06-22",
-            "early_score": 70,
-            "google_trends": 60.0,
+            "early_score": 67,
+            "google_trends": 74.0,
             "wikipedia_views": null
           },
           {
@@ -909,84 +909,84 @@
           },
           {
             "week": "2025-07-06",
-            "early_score": 22,
-            "google_trends": 70.0,
+            "early_score": 19,
+            "google_trends": 91.0,
             "wikipedia_views": null
           },
           {
             "week": "2025-07-13",
-            "early_score": 3,
-            "google_trends": 80.0,
+            "early_score": 2,
+            "google_trends": 84.0,
             "wikipedia_views": null
           },
           {
             "week": "2025-07-20",
-            "early_score": 7,
-            "google_trends": 54.0,
+            "early_score": 4,
+            "google_trends": 73.0,
             "wikipedia_views": null
           },
           {
             "week": "2025-07-27",
-            "early_score": 7,
-            "google_trends": 51.0,
+            "early_score": 5,
+            "google_trends": 65.0,
             "wikipedia_views": null
           },
           {
             "week": "2025-08-03",
             "early_score": 0,
-            "google_trends": 47.0,
+            "google_trends": 67.0,
             "wikipedia_views": null
           },
           {
             "week": "2025-08-10",
             "early_score": 0,
-            "google_trends": 71.0,
+            "google_trends": 58.0,
             "wikipedia_views": null
           },
           {
             "week": "2025-08-17",
-            "early_score": 24,
-            "google_trends": 0.0,
+            "early_score": 16,
+            "google_trends": 50.0,
             "wikipedia_views": null
           },
           {
             "week": "2025-08-24",
             "early_score": 0,
-            "google_trends": 0.0,
+            "google_trends": 39.0,
             "wikipedia_views": null
           },
           {
             "week": "2025-08-31",
-            "early_score": 8,
-            "google_trends": 45.0,
+            "early_score": 10,
+            "google_trends": 32.0,
             "wikipedia_views": null
           },
           {
             "week": "2025-09-07",
             "early_score": 0,
-            "google_trends": 0.0,
+            "google_trends": 30.0,
             "wikipedia_views": null
           }
         ],
         "lag_correlation": [
           {
             "lag_weeks": 0,
-            "google_r": 0.48,
+            "google_r": 0.37,
             "wikipedia_r": null
           },
           {
             "lag_weeks": 1,
-            "google_r": 0.67,
+            "google_r": 0.68,
             "wikipedia_r": null
           },
           {
             "lag_weeks": 2,
-            "google_r": 0.72,
+            "google_r": 0.76,
             "wikipedia_r": null
           },
           {
             "lag_weeks": 3,
-            "google_r": 0.51,
+            "google_r": 0.62,
             "wikipedia_r": null
           }
         ],
@@ -1002,10 +1002,10 @@
         "tiktok"
       ],
       "status": "peaked",
-      "early_score": 53,
+      "early_score": 51,
       "alert_date": null,
-      "peak_date": "2025-03-23",
-      "peak_source": "Google Trends (România)",
+      "peak_date": "2025-03-16",
+      "peak_source": "Google Trends (mondial)",
       "lead_time_days": null,
       "sounds_count": 4,
       "total_videos": 4902293,
@@ -1129,7 +1129,7 @@
           "small_creator_clips": 0,
           "clip_views": 0,
           "early_score": 0,
-          "google_trends": 0.0,
+          "google_trends": 1.0,
           "wikipedia_views": 136180
         },
         {
@@ -1137,8 +1137,8 @@
           "viral_clips": 1,
           "small_creator_clips": 0,
           "clip_views": 11300000,
-          "early_score": 18,
-          "google_trends": 0.0,
+          "early_score": 17,
+          "google_trends": 8.0,
           "wikipedia_views": 114220
         },
         {
@@ -1146,8 +1146,8 @@
           "viral_clips": 7,
           "small_creator_clips": 0,
           "clip_views": 156100000,
-          "early_score": 26,
-          "google_trends": 57.0,
+          "early_score": 28,
+          "google_trends": 46.0,
           "wikipedia_views": 144302
         },
         {
@@ -1155,8 +1155,8 @@
           "viral_clips": 9,
           "small_creator_clips": 2,
           "clip_views": 553800000,
-          "early_score": 53,
-          "google_trends": 82.0,
+          "early_score": 51,
+          "google_trends": 94.0,
           "wikipedia_views": 203318
         },
         {
@@ -1164,8 +1164,8 @@
           "viral_clips": 5,
           "small_creator_clips": 0,
           "clip_views": 213800000,
-          "early_score": 2,
-          "google_trends": 84.0,
+          "early_score": 0,
+          "google_trends": 100.0,
           "wikipedia_views": 170789
         },
         {
@@ -1173,8 +1173,8 @@
           "viral_clips": 5,
           "small_creator_clips": 2,
           "clip_views": 81100000,
-          "early_score": 35,
-          "google_trends": 100.0,
+          "early_score": 39,
+          "google_trends": 76.0,
           "wikipedia_views": 110483
         },
         {
@@ -1182,8 +1182,8 @@
           "viral_clips": 3,
           "small_creator_clips": 1,
           "clip_views": 55400000,
-          "early_score": 4,
-          "google_trends": 73.0,
+          "early_score": 7,
+          "google_trends": 55.0,
           "wikipedia_views": 83868
         },
         {
@@ -1191,8 +1191,8 @@
           "viral_clips": 4,
           "small_creator_clips": 0,
           "clip_views": 90400000,
-          "early_score": 2,
-          "google_trends": 87.0,
+          "early_score": 8,
+          "google_trends": 47.0,
           "wikipedia_views": 67518
         },
         {
@@ -1200,8 +1200,8 @@
           "viral_clips": 1,
           "small_creator_clips": 0,
           "clip_views": 13300000,
-          "early_score": 3,
-          "google_trends": 78.0,
+          "early_score": 8,
+          "google_trends": 46.0,
           "wikipedia_views": 73304
         },
         {
@@ -1210,7 +1210,7 @@
           "small_creator_clips": 0,
           "clip_views": 0,
           "early_score": 0,
-          "google_trends": 53.0,
+          "google_trends": 50.0,
           "wikipedia_views": 75158
         },
         {
@@ -1218,8 +1218,8 @@
           "viral_clips": 2,
           "small_creator_clips": 1,
           "clip_views": 39900000,
-          "early_score": 29,
-          "google_trends": 56.0,
+          "early_score": 31,
+          "google_trends": 42.0,
           "wikipedia_views": 55955
         },
         {
@@ -1228,7 +1228,7 @@
           "small_creator_clips": 0,
           "clip_views": 0,
           "early_score": 0,
-          "google_trends": 65.0,
+          "google_trends": 37.0,
           "wikipedia_views": 76703
         },
         {
@@ -1236,8 +1236,8 @@
           "viral_clips": 1,
           "small_creator_clips": 0,
           "clip_views": 10800000,
-          "early_score": 15,
-          "google_trends": 0.0,
+          "early_score": 10,
+          "google_trends": 34.0,
           "wikipedia_views": 51937
         },
         {
@@ -1246,7 +1246,7 @@
           "small_creator_clips": 0,
           "clip_views": 0,
           "early_score": 0,
-          "google_trends": 0.0,
+          "google_trends": 31.0,
           "wikipedia_views": 35895
         },
         {
@@ -1255,7 +1255,7 @@
           "small_creator_clips": 0,
           "clip_views": 0,
           "early_score": 0,
-          "google_trends": 0.0,
+          "google_trends": 27.0,
           "wikipedia_views": 34575
         },
         {
@@ -1264,7 +1264,7 @@
           "small_creator_clips": 0,
           "clip_views": 0,
           "early_score": 0,
-          "google_trends": 0.0,
+          "google_trends": 26.0,
           "wikipedia_views": 31151
         },
         {
@@ -1273,7 +1273,7 @@
           "small_creator_clips": 0,
           "clip_views": 0,
           "early_score": 0,
-          "google_trends": 0.0,
+          "google_trends": 23.0,
           "wikipedia_views": 52120
         },
         {
@@ -1282,7 +1282,7 @@
           "small_creator_clips": 0,
           "clip_views": 0,
           "early_score": 0,
-          "google_trends": 0.0,
+          "google_trends": 19.0,
           "wikipedia_views": 26022
         }
       ],
@@ -1334,139 +1334,139 @@
       "backtest": {
         "trend_id": "anxiety",
         "alert_date": null,
-        "peak_date": "2025-03-23",
-        "peak_source": "Google Trends (România)",
+        "peak_date": "2025-03-16",
+        "peak_source": "Google Trends (mondial)",
         "lead_time_days": null,
         "threshold": 60,
         "series": [
           {
             "week": "2025-02-16",
             "early_score": 0,
-            "google_trends": 0.0,
+            "google_trends": 1.0,
             "wikipedia_views": 136180
           },
           {
             "week": "2025-02-23",
-            "early_score": 18,
-            "google_trends": 0.0,
+            "early_score": 17,
+            "google_trends": 8.0,
             "wikipedia_views": 114220
           },
           {
             "week": "2025-03-02",
-            "early_score": 26,
-            "google_trends": 57.0,
+            "early_score": 28,
+            "google_trends": 46.0,
             "wikipedia_views": 144302
           },
           {
             "week": "2025-03-09",
-            "early_score": 53,
-            "google_trends": 82.0,
+            "early_score": 51,
+            "google_trends": 94.0,
             "wikipedia_views": 203318
           },
           {
             "week": "2025-03-16",
-            "early_score": 2,
-            "google_trends": 84.0,
+            "early_score": 0,
+            "google_trends": 100.0,
             "wikipedia_views": 170789
           },
           {
             "week": "2025-03-23",
-            "early_score": 35,
-            "google_trends": 100.0,
+            "early_score": 39,
+            "google_trends": 76.0,
             "wikipedia_views": 110483
           },
           {
             "week": "2025-03-30",
-            "early_score": 4,
-            "google_trends": 73.0,
+            "early_score": 7,
+            "google_trends": 55.0,
             "wikipedia_views": 83868
           },
           {
             "week": "2025-04-06",
-            "early_score": 2,
-            "google_trends": 87.0,
+            "early_score": 8,
+            "google_trends": 47.0,
             "wikipedia_views": 67518
           },
           {
             "week": "2025-04-13",
-            "early_score": 3,
-            "google_trends": 78.0,
+            "early_score": 8,
+            "google_trends": 46.0,
             "wikipedia_views": 73304
           },
           {
             "week": "2025-04-20",
             "early_score": 0,
-            "google_trends": 53.0,
+            "google_trends": 50.0,
             "wikipedia_views": 75158
           },
           {
             "week": "2025-04-27",
-            "early_score": 29,
-            "google_trends": 56.0,
+            "early_score": 31,
+            "google_trends": 42.0,
             "wikipedia_views": 55955
           },
           {
             "week": "2025-05-04",
             "early_score": 0,
-            "google_trends": 65.0,
+            "google_trends": 37.0,
             "wikipedia_views": 76703
           },
           {
             "week": "2025-05-11",
-            "early_score": 15,
-            "google_trends": 0.0,
+            "early_score": 10,
+            "google_trends": 34.0,
             "wikipedia_views": 51937
           },
           {
             "week": "2025-05-18",
             "early_score": 0,
-            "google_trends": 0.0,
+            "google_trends": 31.0,
             "wikipedia_views": 35895
           },
           {
             "week": "2025-05-25",
             "early_score": 0,
-            "google_trends": 0.0,
+            "google_trends": 27.0,
             "wikipedia_views": 34575
           },
           {
             "week": "2025-06-01",
             "early_score": 0,
-            "google_trends": 0.0,
+            "google_trends": 26.0,
             "wikipedia_views": 31151
           },
           {
             "week": "2025-06-08",
             "early_score": 0,
-            "google_trends": 0.0,
+            "google_trends": 23.0,
             "wikipedia_views": 52120
           },
           {
             "week": "2025-06-15",
             "early_score": 0,
-            "google_trends": 0.0,
+            "google_trends": 19.0,
             "wikipedia_views": 26022
           }
         ],
         "lag_correlation": [
           {
             "lag_weeks": 0,
-            "google_r": 0.68,
+            "google_r": 0.77,
             "wikipedia_r": 0.77
           },
           {
             "lag_weeks": 1,
-            "google_r": 0.78,
+            "google_r": 0.92,
             "wikipedia_r": 0.74
           },
           {
             "lag_weeks": 2,
-            "google_r": 0.68,
+            "google_r": 0.66,
             "wikipedia_r": 0.36
           },
           {
             "lag_weeks": 3,
-            "google_r": 0.62,
+            "google_r": 0.24,
             "wikipedia_r": 0.06
           }
         ],

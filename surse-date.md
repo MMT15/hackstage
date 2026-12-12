@@ -136,3 +136,17 @@ Date: 140 de clipuri unice (sunetul din 2022 + sunetul oficial), numărate pe s�
 - **GDPR:** hash-uim username-urile și nu trimitem date personale la LLM.
 - **Colectarea înainte de eveniment:** o întrebăm pe organizator (vezi `intrebari-deschise.md`).
 - **Metricile sunt de acum, nu istorice:** backtest-ul se bazează pe datele de creare ale postărilor și pe numărul de creatori (vezi `plan-tehnic.md`).
+
+### Toate trei trendurile (pipeline, Google Trends mondial; 12 dec)
+| Trend | Clipuri (eșantion) | Alertă | Vârf Google | Lead time | Decalajul cu corelația maximă (r) |
+|---|---|---|---|---|---|
+| Pretty Little Baby | 140 | 22 apr | săpt. 18 mai | **26 zile** | 3 săpt. (0,83) |
+| Dame Un Grrr | 80 | 23 iun | săpt. 29 iun | 6 zile | 2 săpt. (0,76) |
+| Anxiety | 40 | — (scor max 51) | săpt. 16 mar | — | 1 săpt. (0,92) |
+
+- **Tiparul comun, onest:** în toate cele 3 cazuri, clipurile virale de pe TikTok **preced** căutările pe Google cu 1–3 săptămâni.
+- **Limitele:**
+  - Anxiety: eșantionul începe după ce trendul pornise (lipsește sunetul din 14 feb).
+  - Dame Un Grrr: alerta vine târziu, regula „creator <10k cu >1M views” se declanșează abia pe 23 iun.
+  - **Nu reglăm pragul după rezultat.**
+- Curbele din România sunt păstrate doar ca referință (`*_RO.csv`), nu sunt folosite.
