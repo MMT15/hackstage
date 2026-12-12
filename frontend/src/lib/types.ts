@@ -138,3 +138,18 @@ export interface Brief {
   generated_by_ai: boolean;
   cached: boolean;
 }
+
+/** Grup de control (data/processed/control.json): sunete care n-au explodat, același scor și prag. */
+export interface ControlResult {
+  id: string;
+  name: string;
+  song_trend: string;
+  sound_total_videos: number;
+  clips: number;
+  max_early_score: number;
+  threshold: number;
+  alert: string | null;
+  false_alarm: boolean;
+  /** Scorul pe săptămâni, dacă pipeline-ul îl exportă (pentru replay). */
+  timeline?: { week: string; early_score: number; google_trends?: number | null }[];
+}

@@ -114,6 +114,27 @@ Datele pentru pagina „l-am fi prins cu N zile înainte”.
 }
 ```
 
+## `GET /control`
+Grupul de control (`data/processed/control.json`, generat de `backend/pipeline/control.py`): sunete care **n-au explodat**, trecute prin același scor și același prag. Radarul nu trebuie să dea alertă pe ele.
+
+```json
+[
+  {
+    "id": "control-anxiety-full",
+    "name": "Anxiety Doechii Full Version",
+    "song_trend": "anxiety",
+    "sound_total_videos": 1542,
+    "clips": 100,
+    "max_early_score": 44,
+    "threshold": 60,
+    "alert": null,
+    "false_alarm": false,
+    "timeline": [{"week": "2025-02-02", "viral_clips": 0, "early_score": 0, "google_trends": 0.0}]
+  }
+]
+```
+- `timeline` e opțional: apare după ce `control.py` e rulat din nou (versiunea care îl exportă). Frontend-ul face replay pe el în `/predictie`; fără el arată doar rezultatul final.
+
 ## `GET /catalog`
 Piesele Global Records pentru generatorul de brief (fișier `shared/catalog.json`, completat manual).
 

@@ -8,6 +8,7 @@ import type {
   Backtest,
   Brief,
   BriefRequest,
+  ControlResult,
   Track,
   TrendDetail,
   TrendSummary,
@@ -100,4 +101,10 @@ export async function postBrief(req: BriefRequest): Promise<Brief> {
     throw new ApiError(res.status, body.detail ?? `Eroare ${res.status} la /brief`);
   }
   return res.json() as Promise<Brief>;
+}
+
+/** Grupul de control: sunete care n-au explodat, trecute prin același scor și prag (GET /control). */
+export async function getControls(): Promise<ControlResult[]> {
+  if (USING_MOCK) return (M["GET /control"] as ControlResult[] | undefined) ?? [];
+  return get<ControlResult[]>("/control");
 }

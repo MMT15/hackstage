@@ -141,24 +141,49 @@
     @apply font-sans;
   }
 }
-/* Animațiile radarului */
+/* Animațiile radarului (components/radar-sweep.tsx).
+   Raza pornește de la ora 12 și se rotește în sensul acelor; frontul ei e la 0°, coada rămâne în urmă.
+   Blip-urile au aceeași durată (--sweep) și o întârziere egală cu unghiul lor, deci clipesc când trece raza. */
+.radar-scope {
+  --sweep: 4s;
+}
 .radar-beam {
-  background: conic-gradient(from 0deg, oklch(0.84 0.19 152 / 0.35), transparent 60deg);
-  animation: radar-spin 4s linear infinite;
+  background: conic-gradient(from -75deg, transparent 0deg, oklch(0.84 0.19 152 / 0.28) 75deg, transparent 75deg);
+  animation: radar-spin var(--sweep, 4s) linear infinite;
 }
 .radar-blip {
-  animation: radar-blip 2.4s ease-out infinite;
+  animation: radar-blip var(--sweep, 4s) linear infinite;
+  /* întârziere negativă = blip-ul e în fază cu raza încă de la prima rotație */
+  animation-delay: calc(var(--phase, 0) * var(--sweep, 4s) - var(--sweep, 4s));
+}
+.radar-echo {
+  opacity: 0;
+  animation: radar-echo var(--sweep, 4s) ease-out infinite;
+  animation-delay: calc(var(--phase, 0) * var(--sweep, 4s) - var(--sweep, 4s));
 }
 @keyframes radar-spin {
   to { transform: rotate(360deg); }
 }
 @keyframes radar-blip {
-  0% { opacity: 0; transform: translate(-50%, -50%) scale(0.4); }
-  20% { opacity: 1; transform: translate(-50%, -50%) scale(1.2); }
-  100% { opacity: 0.25; transform: translate(-50%, -50%) scale(1); }
+  0% { opacity: 1; transform: scale(1.6); }
+  6% { opacity: 1; transform: scale(1); }
+  100% { opacity: 0.2; transform: scale(1); }
 }
+@keyframes radar-echo {
+  0% { opacity: 0.9; transform: scale(1); }
+  30% { opacity: 0; transform: scale(4); }
+  100% { opacity: 0; transform: scale(4); }
+}
+/* „Reduce motion” (des activ pe Windows): raza rămâne, dar se rotește de două ori mai încet,
+   blip-urile doar se aprind și se sting (fără puls), iar ecourile dispar. */
 @media (prefers-reduced-motion: reduce) {
-  .radar-beam, .radar-blip { animation: none; }
+  .radar-scope { --sweep: 8s; }
+  .radar-blip { animation-name: radar-blip-calm; }
+  .radar-echo { display: none; }
+}
+@keyframes radar-blip-calm {
+  0% { opacity: 1; }
+  100% { opacity: 0.3; }
 }
 
 /* Text din paginile de documentație (DocPage) */
