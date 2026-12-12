@@ -8,9 +8,9 @@ type StreamEvent = { delta?: string; done?: boolean; brief?: Brief; error?: stri
 export async function streamBrief(
   req: BriefRequest,
   onText: (fullText: string) => void,
-  signal?: AbortSignal,
+  { signal, fresh = false }: { signal?: AbortSignal; fresh?: boolean } = {},
 ): Promise<Brief> {
-  const res = await fetch("/api/brief/stream", {
+  const res = await fetch(`/api/brief/stream${fresh ? "?fresh=true" : ""}`, {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify(req),
@@ -18,7 +18,7 @@ export async function streamBrief(
   });
   if (!res.ok || !res.body) {
     const body = await res.json().catch(() => ({}));
-    throw new Error(body.detail ?? `Eroare ${res.status} la brief.`);
+    throw new BriefError(res.status, body.detail ?? `Eroare ${res.status} la brief.`);
   }
 
   const reader = res.body.pipeThrough(new TextDecoderStream()).getReader();
@@ -43,7 +43,7 @@ export async function streamBrief(
       } catch {
         continue;
       }
-      if (ev.error || ev.detail) throw new Error(ev.error ?? ev.detail);
+      if (ev.error || ev.detail) throw new BriefError(502, (ev.error ?? ev.detail)!);
       if (ev.delta) {
         text += ev.delta;
         onText(text);
@@ -51,7 +51,16 @@ export async function streamBrief(
       if (ev.done && ev.brief) return ev.brief;
     }
   }
-  throw new Error("Stream-ul s-a oprit înainte de final.");
+  throw new BriefError(502, "Stream-ul s-a oprit înainte de final.");
+}
+
+export class BriefError extends Error {
+  constructor(
+    public status: number,
+    message: string,
+  ) {
+    super(message);
+  }
 }
 
 const STRING_KEYS = ["video_idea", "hook", "sound_usage", "why_now", "risks"] as const;

@@ -17,10 +17,12 @@ export async function POST(request: Request) {
   if (!req?.trend_id || !req?.track_id) {
     return Response.json({ detail: "Lipsește trend_id sau track_id." }, { status: 400 });
   }
-  return USING_MOCK ? mockStream(req) : proxy(req, request.signal);
+  const fresh = new URL(request.url).searchParams.get("fresh") === "true";
+  return USING_MOCK ? mockStream(req, fresh) : proxy(req, fresh, request.signal);
 }
 
-async function proxy(req: BriefRequest, signal: AbortSignal) {
+async function proxy(req: BriefRequest, fresh: boolean, signal: AbortSignal) {
+  const qs = fresh ? "?fresh=true" : "";
   const init = {
     method: "POST",
     headers: { "Content-Type": "application/json" },
@@ -29,14 +31,14 @@ async function proxy(req: BriefRequest, signal: AbortSignal) {
   };
   let upstream: Response;
   try {
-    upstream = await fetch(`${API_URL}/brief/stream`, init);
+    upstream = await fetch(`${API_URL}/brief/stream${qs}`, init);
   } catch {
     return Response.json({ detail: "Backend-ul nu răspunde." }, { status: 502 });
   }
 
   // Stream-ul nu e gata încă pe backend: cerem brief-ul întreg și îl trimitem ca un singur eveniment.
   if (upstream.status === 404 || upstream.status === 405) {
-    const whole = await fetch(`${API_URL}/brief`, init).catch(() => null);
+    const whole = await fetch(`${API_URL}/brief${qs}`, init).catch(() => null);
     if (!whole) return Response.json({ detail: "Backend-ul nu răspunde." }, { status: 502 });
     if (!whole.ok) return passError(whole);
     const brief = (await whole.json()) as Brief;
@@ -51,8 +53,12 @@ async function passError(res: Response) {
   return Response.json({ detail: body.detail ?? `Eroare ${res.status} la brief.` }, { status: res.status });
 }
 
-function mockStream(req: BriefRequest) {
-  const brief: Brief = { ...((mock as Record<string, unknown>)["POST /brief"] as Brief), ...req };
+function mockStream(req: BriefRequest, fresh: boolean) {
+  const brief: Brief = {
+    ...((mock as Record<string, unknown>)["POST /brief"] as Brief),
+    ...req,
+    ...(fresh && { cached: false }),
+  };
   const text = JSON.stringify(brief, null, 2);
   const enc = new TextEncoder();
   const send = (c: ReadableStreamDefaultController, data: unknown) =>

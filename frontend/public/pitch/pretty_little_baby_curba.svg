@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+<rect width="1600" height="900" fill="#191919"/>
+<text x="110.0" y="70.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="40" fill="#efefef" text-anchor="start" font-weight="700">Pretty Little Baby: semnalul de pe TikTok vine înaintea căutărilor</text>
+<text x="110.0" y="115.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="24" fill="#9c9c9c" text-anchor="start" font-weight="400">Pe săptămâni, martie–iulie 2025. Fiecare serie e raportată la propriul maxim (100 = maximul seriei).</text>
+<line x1="110" x2="1290" y1="770.0" y2="770.0" stroke="#2e2e2e" stroke-width="1"/>
+<text x="96.0" y="777.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="20" fill="#9c9c9c" text-anchor="end" font-weight="400">0</text>
+<line x1="110" x2="1290" y1="640.0" y2="640.0" stroke="#2e2e2e" stroke-width="1"/>
+<text x="96.0" y="647.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="20" fill="#9c9c9c" text-anchor="end" font-weight="400">25</text>
+<line x1="110" x2="1290" y1="510.0" y2="510.0" stroke="#2e2e2e" stroke-width="1"/>
+<text x="96.0" y="517.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="20" fill="#9c9c9c" text-anchor="end" font-weight="400">50</text>
+<line x1="110" x2="1290" y1="380.0" y2="380.0" stroke="#2e2e2e" stroke-width="1"/>
+<text x="96.0" y="387.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="20" fill="#9c9c9c" text-anchor="end" font-weight="400">75</text>
+<line x1="110" x2="1290" y1="250.0" y2="250.0" stroke="#2e2e2e" stroke-width="1"/>
+<text x="96.0" y="257.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="20" fill="#9c9c9c" text-anchor="end" font-weight="400">100</text>
+<text x="110.0" y="804.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="20" fill="#9c9c9c" text-anchor="middle" font-weight="400">16 mar</text>
+<text x="257.5" y="804.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="20" fill="#9c9c9c" text-anchor="middle" font-weight="400">30 mar</text>
+<text x="405.0" y="804.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="20" fill="#9c9c9c" text-anchor="middle" font-weight="400">13 apr</text>
+<text x="552.5" y="804.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="20" fill="#9c9c9c" text-anchor="middle" font-weight="400">27 apr</text>
+<text x="700.0" y="804.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="20" fill="#9c9c9c" text-anchor="middle" font-weight="400">11 mai</text>
+<text x="847.5" y="804.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="20" fill="#9c9c9c" text-anchor="middle" font-weight="400">25 mai</text>
+<text x="995.0" y="804.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="20" fill="#9c9c9c" text-anchor="middle" font-weight="400">8 iun</text>
+<text x="1142.5" y="804.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="20" fill="#9c9c9c" text-anchor="middle" font-weight="400">22 iun</text>
+<text x="1290.0" y="804.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="20" fill="#9c9c9c" text-anchor="middle" font-weight="400">6 iul</text>
+<line x1="499.8" x2="499.8" y1="220" y2="770" stroke="#9c9c9c" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="731.6" x2="731.6" y1="250" y2="770" stroke="#9c9c9c" stroke-width="2" stroke-dasharray="6 6"/>
+<line x1="773.8" x2="773.8" y1="220" y2="730" stroke="#9c9c9c" stroke-width="2" stroke-dasharray="6 6"/>
+<text x="487.8" y="198.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="22" fill="#efefef" text-anchor="end" font-weight="700">Alerta Trend Radar · 22 apr</text>
+<text x="741.6" y="756.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="20" fill="#9c9c9c" text-anchor="start" font-weight="400" stroke="#191919" stroke-width="8" paint-order="stroke" stroke-linejoin="round">Sunetul oficial apare · 14 mai</text>
+<text x="785.8" y="198.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="22" fill="#efefef" text-anchor="start" font-weight="700">Vârf căutări · săpt. 18 mai</text>
+<line x1="499.8" x2="773.8" y1="220" y2="220" stroke="#efefef" stroke-width="2"/>
+<path d="M761.8,213 L773.8,220 L761.8,227" fill="none" stroke="#efefef" stroke-width="2"/>
+<text x="636.8" y="208.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="30" fill="#efefef" text-anchor="middle" font-weight="700">26 de zile</text>
+<polyline points="110.0,770.0 183.8,755.9 257.5,770.0 331.2,770.0 405.0,755.9 478.8,601.4 552.5,460.8 626.2,250.0 700.0,390.5 773.8,601.4 847.5,657.6 921.2,727.8 995.0,727.8 1068.8,741.9 1142.5,741.9 1216.2,755.9 1290.0,770.0" fill="none" stroke="#338ced" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="110.0,770.0 183.8,770.0 257.5,770.0 331.2,770.0 405.0,770.0 478.8,764.8 552.5,744.0 626.2,624.4 700.0,395.6 773.8,250.0 847.5,255.2 921.2,302.0 995.0,411.2 1068.8,447.6 1142.5,510.0 1216.2,567.2 1290.0,598.4" fill="none" stroke="#e76624" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="110.0,712.9 183.8,706.9 257.5,688.1 331.2,706.1 405.0,658.0 478.8,691.9 552.5,552.9 626.2,531.9 700.0,363.5 773.8,250.0 847.5,258.0 921.2,274.8 995.0,324.9 1068.8,496.4 1142.5,525.0 1216.2,432.4 1290.0,545.7" fill="none" stroke="#00a888" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="1304" y="536.7" width="18" height="4" rx="2" fill="#00a888"/>
+<text x="1328.0" y="545.7" font-family="Inter, Helvetica, Arial, sans-serif" font-size="18" fill="#efefef" text-anchor="start" font-weight="400">Vizualizări Wikipedia</text>
+<rect x="1304" y="589.4" width="18" height="4" rx="2" fill="#e76624"/>
+<text x="1328.0" y="598.4" font-family="Inter, Helvetica, Arial, sans-serif" font-size="18" fill="#efefef" text-anchor="start" font-weight="400">Căutări Google</text>
+<rect x="1304" y="761.0" width="18" height="4" rx="2" fill="#338ced"/>
+<text x="1328.0" y="770.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="18" fill="#efefef" text-anchor="start" font-weight="400">Clipuri virale TikTok</text>
+<text x="110.0" y="860.0" font-family="Inter, Helvetica, Arial, sans-serif" font-size="19" fill="#9c9c9c" text-anchor="start" font-weight="400">Surse: TikTok (eșantion Apify: 140 dintre cele mai populare clipuri servite de TikTok), Google Trends (mondial), Wikimedia Pageviews („Connie Francis”). Calcul: Trend Radar.</text>
+</svg>

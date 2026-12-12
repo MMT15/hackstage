@@ -2,13 +2,13 @@
 
 import { useRef, useState } from "react";
 import { AnimatePresence, motion } from "motion/react";
-import { AlertTriangle, Clapperboard, Hash, Loader2, Music2, Sparkles, Timer, Wand2 } from "lucide-react";
+import { AlertTriangle, Clapperboard, Hash, Loader2, Music2, RefreshCw, Sparkles, Timer, WifiOff, Wand2 } from "lucide-react";
 import { AiLabel } from "@/components/ai-label";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { Skeleton } from "@/components/ui/skeleton";
-import { partialBrief, streamBrief } from "@/lib/brief-stream";
+import { BriefError, partialBrief, streamBrief } from "@/lib/brief-stream";
 import type { Brief, Track, TrendSummary } from "@/lib/types";
 
 export function BriefGenerator({
@@ -28,12 +28,12 @@ export function BriefGenerator({
   const [streamText, setStreamText] = useState("");
   const [loading, setLoading] = useState(false);
   const abortRef = useRef<AbortController | null>(null);
-  const [error, setError] = useState<string | null>(null);
+  const [error, setError] = useState<BriefError | null>(null);
 
   const trendItems = trends.map((t) => ({ value: t.id, label: `${t.name} · ${t.artist}` }));
   const trackItems = tracks.map((t) => ({ value: t.id, label: `${t.title} · ${t.artist}` }));
 
-  async function generate() {
+  async function generate(fresh = false) {
     if (!trendId || !trackId) return;
     setLoading(true);
     setError(null);
@@ -43,10 +43,12 @@ export function BriefGenerator({
     const ctrl = new AbortController();
     abortRef.current = ctrl;
     try {
-      setBrief(await streamBrief({ trend_id: trendId, track_id: trackId }, setStreamText, ctrl.signal));
+      setBrief(
+        await streamBrief({ trend_id: trendId, track_id: trackId }, setStreamText, { signal: ctrl.signal, fresh }),
+      );
     } catch (e) {
       if (ctrl.signal.aborted) return;
-      setError(e instanceof Error ? e.message : "Nu am putut genera brief-ul.");
+      setError(e instanceof BriefError ? e : new BriefError(0, "Nu am putut genera brief-ul."));
     } finally {
       if (abortRef.current === ctrl) setLoading(false);
     }
@@ -88,11 +90,16 @@ export function BriefGenerator({
             </Select>
           </Field>
           {trackId && <TrackMeta track={tracks.find((t) => t.id === trackId)} />}
-          <Button size="lg" onClick={generate} disabled={!trendId || !trackId || loading} className="w-full">
+          <Button size="lg" onClick={() => generate()} disabled={!trendId || !trackId || loading} className="w-full">
             {loading ? <Loader2 className="animate-spin" /> : <Wand2 />}
             {loading ? "Se generează…" : "Generează brief-ul"}
           </Button>
-          {error && <p className="text-sm text-destructive">{error}</p>}
+          {brief && !loading && (
+            <Button variant="outline" onClick={() => generate(true)} className="w-full">
+              <RefreshCw />
+              Regenerează (altă variantă)
+            </Button>
+          )}
         </CardContent>
       </Card>
 
@@ -105,6 +112,10 @@ export function BriefGenerator({
           ) : loading ? (
             <motion.div key="brief" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}>
               <StreamingView text={streamText} />
+            </motion.div>
+          ) : error ? (
+            <motion.div key="error" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }}>
+              <ErrorState error={error} onRetry={() => generate()} />
             </motion.div>
           ) : brief ? (
             <motion.div
@@ -262,6 +273,27 @@ function Section({ icon, title, children }: { icon: React.ReactNode; title: stri
       </h3>
       {children}
     </section>
+  );
+}
+
+function ErrorState({ error, onRetry }: { error: BriefError; onRetry: () => void }) {
+  const notFound = error.status === 404;
+  return (
+    <div className="grid min-h-80 place-items-center rounded-xl border border-destructive/30 bg-destructive/5 p-8 text-center">
+      <div className="flex max-w-md flex-col items-center gap-3">
+        {notFound ? <AlertTriangle className="size-6 text-destructive" /> : <WifiOff className="size-6 text-destructive" />}
+        <p className="font-medium">
+          {notFound ? "Nu găsim trendul sau piesa" : "AI-ul nu e disponibil acum"}
+        </p>
+        <p className="text-sm text-muted-foreground text-pretty">{error.message}</p>
+        {!notFound && (
+          <Button variant="outline" onClick={onRetry}>
+            <RefreshCw />
+            Încearcă din nou
+          </Button>
+        )}
+      </div>
+    </div>
   );
 }
 
