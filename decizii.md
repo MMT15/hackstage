@@ -5,6 +5,12 @@ Nu redeschidem o decizie decât dacă echipa cere explicit.
 
 ## 2026-12-12
 
+### D18. Tema de la înscriere rămâne neschimbată (altfel riscăm descalificarea)
+Tema înscrisă: **„Un algoritm inteligent care procesează Big Data în cloud și folosește Machine Learning pentru a anticipa ce va deveni viral, înainte ca trendul să ajungă în feedul tău.”**
+Orice îmbunătățire după feedback-ul juriului trebuie să rămână în această temă: anticipăm ce devine viral, cu un algoritm (ML), pe date colectate și procesate în cloud.
+**Motiv:** schimbarea temei înscrise poate duce la descalificare.
+
+
 ### D17. Demo-ul rulează pe laptopul lui Matei; brief-ul doar pe piesele din catalog
 Backend-ul, cheia API (`.env`) și datele sunt pe acest laptop. Brief-ul AI se face doar pe piesele din `shared/catalog.json` (3–5 piese Global Records), cu brief-urile generate dinainte și salvate în cache. Fără câmp „orice piesă”.
 **Motiv:** demo sigur, instant și care merge și fără internet; cost mic din creditul API.
