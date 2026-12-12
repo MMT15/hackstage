@@ -1,0 +1,41 @@
+{
+  "trend_id": "pretty-little-baby",
+  "track_id": "track-1",
+  "video_idea": "Varianta „nostalgie + tandrețe” a formatului Pretty Little Baby, pe piesa Alinei: Alina arată o fotografie sau un clip din copilăria ei (doar cu ea în cadru), apoi face tranziția la ea în prezent, pe un moment ales din „Nu te mai aștept” (de ex. refrenul). Emoția vine din contrastul „atunci vs. acum”, nu din sunetul trendului.",
+  "hook": "Primul cadru: Alina ține în fața camerei o poză din copilărie, cu textul „Mica Alina nu știa ce o așteaptă…”. Piesa pornește direct din momentul ales de ea.",
+  "script": [
+    {
+      "time": "0-3s",
+      "shot": "Prim-plan: mâinile Alinei țin o fotografie printată din copilăria ei (doar ea în poză), pe un fundal cald, cu lumină naturală. Pornește momentul ales din „Nu te mai aștept”.",
+      "on_screen_text": "Mica Alina nu știa ce o așteaptă…"
+    },
+    {
+      "time": "3-8s",
+      "shot": "Zoom lent pe poză sau 2-3 poze/clipuri scurte din copilărie, cu tăieturi pe ritmul piesei.",
+      "on_screen_text": "visa la scenă din sufragerie"
+    },
+    {
+      "time": "8-14s",
+      "shot": "Tranziție (poza coboară sau mâna trece prin fața camerei): apare Alina azi, în același unghi, zâmbind spre cameră, apoi cântă în lip-sync momentul ales din piesă.",
+      "on_screen_text": "…și acum cântă „Nu te mai aștept”"
+    },
+    {
+      "time": "14-20s",
+      "shot": "Alina ține poza lângă față, privește camera și închide cu un gest tandru (zâmbet sau cu ochiul).",
+      "on_screen_text": "Arată-mi-o pe mica ta versiune 👇 #NuTeMaiAstept"
+    }
+  ],
+  "sound_usage": "Se folosește exclusiv sunetul oficial „Nu te mai aștept” – Alina Eremia, urcat din contul artistei, cu un moment ales de ea (refrenul sau partea cea mai recognoscibilă). Nu folosiți sunetul Connie Francis. Preluăm doar formatul (nostalgie, imagini tandre din copilărie), ca alți creatori să poată refolosi sunetul Alinei pentru propriile poze.",
+  "hashtags": [
+    "#prettylittlebaby",
+    "#nutemaiastept",
+    "#alinaeremia",
+    "#throwback",
+    "#copilarie",
+    "#muzicaromaneasca"
+  ],
+  "why_now": "Trendul a avut semnale timpurii clare: pe 22 aprilie 2025 un creator cu 3.582 de followeri a strâns 8,9 mil. views, iar clipurile virale au urcat de la 0 la 1 și apoi la 12 pe săptămână. Sunetul oficial principal, creat pe 14 mai 2025, are 2.542.428 de clipuri. Starea trendului este însă „peaked”, cu vârful pe 18 mai 2025, deci nu mai prindem creșterea. Formatul nostalgic este cunoscut publicului, așa că valoarea lui stă în varianta proprie, pe sunetul Alinei, nu în a călări valul.",
+  "risks": "Saturare: trendul a trecut de vârf, așa că o simplă referință la el poate părea întârziată, iar clipul trebuie să funcționeze și singur, ca „throwback” cu piesa Alinei. Ton: dacă piesa are o stare apăsată, contrastul cu formatul tandru poate deruta; textele de pe ecran trebuie alese de artistă în acord cu momentul folosit.",
+  "generated_by_ai": true,
+  "cached": false
+}

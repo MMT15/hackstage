@@ -1,0 +1,41 @@
+{
+  "trend_id": "pretty-little-baby",
+  "track_id": "track-2",
+  "video_idea": "Irina Rimes preia formatul „Pretty Little Baby”: un moment tandru, nostalgic și jucăuș cu cineva drag (bebeluș din familie, animalul de companie sau o fotografie din copilărie), filmat simplu, cu lip-sync pe un moment ales de ea din „Dudadu”. Formatul rămâne recognoscibil (clip cald, de familie, cadru apropiat, gest de alint), dar sunetul e exclusiv piesa ei.",
+  "hook": "Cadru apropiat cu Irina care ține în mână o poză din copilărie și ridică privirea spre cameră. Text pe ecran: „Cum îi cântam eu păpușii mele în '9x…”",
+  "script": [
+    {
+      "time": "0-3s",
+      "shot": "Prim-plan: Irina scoate o fotografie veche din copilărie dintr-un album și o arată la cameră, zâmbind complice. Pornește momentul ales din „Dudadu” (ex. începutul refrenului).",
+      "on_screen_text": "Cum îi cântam eu păpușii mele 🧸"
+    },
+    {
+      "time": "3-9s",
+      "shot": "Tranziție pe tăietură: Irina, în prezent, cu un animal de companie sau o jucărie de pluș în brațe, face lip-sync pe piesă, legănându-se ușor.",
+      "on_screen_text": "vs. cum îi cânt acum 🐶"
+    },
+    {
+      "time": "9-16s",
+      "shot": "Cadru mai larg, lumină caldă de casă: Irina dansează lejer, cu gesturi de alint (ciupit de obraz, bătaie din palme), filmat din mână, fără montaj complicat.",
+      "on_screen_text": "Dudadu = noul cântec de leagăn?"
+    },
+    {
+      "time": "16-22s",
+      "shot": "Revenire la poza din copilărie ținută lângă fața ei, se uită la cameră și face cu ochiul pe ultimul cuvânt din fragment.",
+      "on_screen_text": "Arată-mi cui îi cânți tu 👇"
+    }
+  ],
+  "sound_usage": "Se folosește exclusiv sunetul oficial „Dudadu” de Irina Rimes, încărcat ca sunet propriu, fără nicio bucată din „Pretty Little Baby”. Artista alege un singur moment din piesă (ex. refrenul) și îl folosește consecvent, ca fanii să poată refolosi același sunet. Legătura cu trendul se face prin format, text și hashtaguri, nu prin audio.",
+  "hashtags": [
+    "#prettylittlebaby",
+    "#dudadu",
+    "#irinarimes",
+    "#nostalgie",
+    "#muzicaromaneasca",
+    "#globalrecords"
+  ],
+  "why_now": "Semnalele radarului arată un trend deja la vârf: starea este „peaked”, cu vârful pe 18 mai 2025, după alerta din 22 aprilie 2025. Sunetul oficial principal (creat pe 14 mai 2025) are 2.542.428 de clipuri, iar cel din 2022 are 1.151.394, deci formatul e larg cunoscut și publicul îl recunoaște imediat. Nu mai suntem la început de curbă: ținta este coada trendului, unde formatul încă e recognoscibil, cu o variantă proprie, nu încercarea de a prinde creșterea.",
+  "risks": "Saturare: trendul e deja trecut de vârf, așa că videoul trebuie să aducă un unghi propriu (nostalgia copilăriei Irinei), nu o copie. Drepturi: nu se folosește audio sau imagini Connie Francis; doar formatul și hashtagul, iar dacă apar copii sau animale, numai cu acordul celor implicați.",
+  "generated_by_ai": true,
+  "cached": false
+}

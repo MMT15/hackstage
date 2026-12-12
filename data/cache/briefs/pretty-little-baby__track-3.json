@@ -1,0 +1,41 @@
+{
+  "trend_id": "pretty-little-baby",
+  "track_id": "track-3",
+  "video_idea": "Formatul „Pretty Little Baby” (clipuri tandre, nostalgice, cu cineva drag: copil, partener, părinte, animal de companie, filmate ca un mic montaj de momente dulci), refăcut cu „Totul meu” de ADI feat. Holy Molly. Artistul arată „cine e totul meu”: un montaj cald de momente reale cu persoana sau animalul lui drag, pe secțiunea aleasă din piesă (de ex. refrenul). Fără sunetul Connie Francis, doar formatul vizual și emoția.",
+  "hook": "Primul cadru: artistul privește direct în cameră, zâmbește și întoarce camera spre „totul lui”. Text: „Când cineva întreabă cine e totul meu…”",
+  "script": [
+    {
+      "time": "0-3s",
+      "shot": "Selfie cadru strâns, lumină caldă de fereastră. Artistul privește în cameră, ridică din sprâncene, apoi întoarce telefonul. Pornește momentul ales din „Totul meu” (ex. începutul refrenului).",
+      "on_screen_text": "Când cineva întreabă cine e totul meu…"
+    },
+    {
+      "time": "3-10s",
+      "shot": "Montaj rapid, 3-4 clipuri scurte de 1-2s: persoana sau animalul drag râzând, o îmbrățișare, mâini împreunate, un moment banal de acasă. Filmat vertical, handheld, natural.",
+      "on_screen_text": "…e simplu"
+    },
+    {
+      "time": "10-18s",
+      "shot": "Cadru lent, apropiat: un moment tandru (o privire, un sărut pe frunte, mângâierea unui animal). Tranziție pe un accent ales din piesă.",
+      "on_screen_text": "Totul meu 🤍"
+    },
+    {
+      "time": "18-25s",
+      "shot": "Artistul și persoana sau animalul drag împreună în cadru, cântând sau doar zâmbind spre cameră. Final cu un gest spre cameră.",
+      "on_screen_text": "Arată-ne și tu cine e totul tău 👇 | ADI feat. Holy Molly – „Totul meu”"
+    }
+  ],
+  "sound_usage": "Se folosește exclusiv „Totul meu” (ADI feat. Holy Molly), urcată ca sunet oficial din contul artistului sau al Global Records, pe secțiunea aleasă de artist (refrenul sau cel mai recognoscibil moment). Nu se folosește audio din „Pretty Little Baby”; se preia doar formatul vizual (montaj tandru cu cei dragi).",
+  "hashtags": [
+    "#prettylittlebaby",
+    "#totulmeu",
+    "#ADI",
+    "#HolyMolly",
+    "#muzicaromaneasca",
+    "#cineetotultau"
+  ],
+  "why_now": "Radarul a alertat pe 22 aprilie 2025: un creator cu 3.582 de followeri a strâns 8,9 mil. views, iar clipurile virale au urcat de la 0 la 1 la 12 pe săptămână. Vârful a fost pe 18 mai 2025, iar sunetul oficial principal (din 14 mai 2025) are peste 2,5 mil. clipuri. Starea trendului este „peaked”, deci formatul e încă ușor de recunoscut de public, dar fereastra se închide: valoarea vine din a prelua formatul emoțional acum, cu un sunet propriu, nu din a intra în valul inițial.",
+  "risks": "Trendul a trecut de vârf (stare „peaked”), deci există risc de saturare și reach mai mic decât în faza de creștere; formatul trebuie să stea pe propriile picioare prin emoție autentică. Dacă apar alte persoane decât artistul (copii, partener), e nevoie de acordul lor explicit pentru filmare și publicare.",
+  "generated_by_ai": true,
+  "cached": false
+}
