@@ -5,6 +5,11 @@ Nu redeschidem o decizie decât dacă echipa cere explicit.
 
 ## 2026-12-12
 
+### D14. Lucrăm pe branch-uri: `pista-a` (date + API) și `pista-b` (UI + brief)
+În `main` intră doar ce e verificat (`scripts/verifica.sh`), prin merge la sync-uri (16:00, 20:00, 00:00), cu Pull Request pe GitHub.
+**Motiv:** `main` rămâne mereu funcțional pentru demo; fiecare pistă lucrează fără să o strice pe cealaltă.
+
+
 ### D11. Trendul-poveste: „Pretty Little Baby” (Connie Francis)
 **Motiv:** avem date reale care susțin povestea: semnale Apify din 22 apr, vârf Google și Wikipedia în 18–19 mai, lead time de 27 de zile, corelație de 0,88 cu 3 săptămâni decalaj.
 

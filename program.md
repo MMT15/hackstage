@@ -34,6 +34,7 @@ Decizii: fără somn, amândoi lucrăm cu Claude Code, abordare **demo-first** (
 | **09:30** | **PREDAREA** (deadline-ul real e 10:00; păstrăm 30 min rezervă) | ← | ✅ |
 
 ## Reguli ca să mergem repede
+- **Branch-uri:** Pista A pe `pista-a`, Pista B pe `pista-b`. Push pe branch-ul tău oricând (după verificare). **La fiecare sync:** Pull Request → `main`, rulăm `scripts/verifica.sh` pe rezultat, apoi merge.
 - **Nimeni nu așteaptă.** Dacă API-ul nu e gata, Pista B lucrează pe mock. Dacă UI-ul nu e gata, Pista A testează din terminal sau cu `curl`.
 - **Commit și push cam la fiecare oră**, cu mesaje clare. Facem `git pull --rebase` înainte de push.
 - **Regula celor 30 de minute:** dacă cineva e blocat mai mult de 30 de minute, cere ajutor sau tăiem funcționalitatea.
