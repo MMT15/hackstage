@@ -24,8 +24,8 @@ export function SiteFooter() {
             Trend Radar
           </div>
           <p className="max-w-sm text-sm text-muted-foreground text-pretty">
-            Radar de trenduri timpurii pentru artiști și case de discuri. Prinde sunetele de pe TikTok înainte să
-            explodeze și transformă-le într-un brief gata de filmat.
+            Radarul catalogului Global Records: vă arată care dintre piesele voastre a început deja să fie un
+            trend pe TikTok, cu dovezile și un plan de acțiune.
           </p>
           <p className="text-xs text-muted-foreground">
             Surse de date: clipuri publice TikTok (prin Apify), Google Trends, Wikipedia pageviews.

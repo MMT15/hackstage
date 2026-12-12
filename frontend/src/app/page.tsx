@@ -1,120 +1,219 @@
+// Prima pagină: „Radarul catalogului” (D19), spus pe scroll.
+// Punctele din fundal sunt clipuri; la fiecare pas își schimbă forma (components/landing/clip-field.tsx).
+
+import Link from "next/link";
 import { Suspense } from "react";
-import { FadeIn } from "@/components/fade-in";
-import { RadarSweep, type RadarBlip } from "@/components/radar-sweep";
-import { TrendCard } from "@/components/trend-card";
-import { Skeleton } from "@/components/ui/skeleton";
-import { getTrends } from "@/lib/api";
-import type { TrendSummary } from "@/lib/types";
+import { ClipStory } from "@/components/landing/clip-story";
+import { getCatalog, getRadar } from "@/lib/api";
+import type { RadarItem, Track } from "@/lib/types";
 
-export default function DashboardPage() {
+export default function HomePage() {
   return (
-    <Suspense fallback={<DashboardSkeleton />}>
-      <Dashboard />
-    </Suspense>
-  );
-}
+    <div className="bleed -mt-8 -mb-8">
+      <ClipStory>
+        <Hero />
+        <Step title="Toate sunetele unei piese." tone="Nu doar cel oficial.">
+          Pe TikTok, o piesă trăiește pe mai multe sunete: cel urcat de label, variante sped-up, remixuri și
+          „original sound” urcat de fani. Radarul le adună pe toate sub piesa voastră.
+        </Step>
+        <Step title="Învățăm ritmul normal." tone="Pentru fiecare piesă.">
+          Câte clipuri noi apar de obicei într-o săptămână, cine le face, câte vizualizări strâng. Modelul
+          învață ritmul obișnuit al fiecărei piese din catalog.
+        </Step>
+        <Step title="Semnalăm abaterea." tone="Seismograf, nu păcănea.">
+          Când clipurile noi sar mult peste ritmul normal, mai ales la creatori mici, radarul o vede. Nu ghicim
+          gusturi: măsurăm ce fac deja oameni reali cu muzica voastră.
+        </Step>
+        <AlertsStep />
+      </ClipStory>
 
-async function Dashboard() {
-  const trends = await getTrends();
-  // Fără medie: pe 3 cazuri nu spune mare lucru. Arătăm fiecare avans, de la cel mai mare.
-  const leads = trends
-    .filter((t): t is TrendSummary & { lead_time_days: number } => t.lead_time_days != null)
-    .sort((a, b) => b.lead_time_days - a.lead_time_days);
-  const golden = trends.filter((t) => t.status === "golden_window").length;
+      <Suspense fallback={<div className="h-28 border-y border-border/60" />}>
+        <CatalogMarquee />
+      </Suspense>
 
-  return (
-    <div className="flex flex-col gap-10">
-      <section className="grid items-center gap-8 md:grid-cols-[1fr_340px]">
-        <div className="flex flex-col gap-5">
-          <p className="font-mono text-xs uppercase tracking-[0.2em] text-radar">Radar de trenduri timpurii</p>
-          <h1 className="text-4xl font-semibold tracking-tight text-balance sm:text-5xl">
-            Prinde sunetul înainte să explodeze.
-          </h1>
-          <p className="max-w-xl text-muted-foreground text-pretty">
-            Urmărim accelerația pe TikTok, nu volumul: creatori mici cu milioane de views, sunete vechi
-            redescoperite și clipuri virale care se înmulțesc de la o săptămână la alta.
+      <section className="mx-auto w-full max-w-6xl px-4 py-28 sm:px-6">
+        <h2 className="display stretch-in text-[clamp(2.6rem,7vw,6rem)]">
+          Catalogul vostru,
+          <span className="block text-muted-foreground">pe radar.</span>
+        </h2>
+        <Suspense fallback={<p className="mt-12 text-muted-foreground">Se încarcă catalogul…</p>}>
+          <CatalogList />
+        </Suspense>
+      </section>
+
+      <section className="border-t border-border/60">
+        <div className="mx-auto flex w-full max-w-6xl flex-col gap-10 px-4 py-28 sm:px-6">
+          <p className="display stretch-in max-w-5xl text-[clamp(2rem,5.4vw,4.6rem)] text-balance">
+            Nu vă spunem ce trend să copiați.
+            <span className="block text-radar">
+              Vă spunem care dintre piesele voastre a început deja să fie un trend.
+            </span>
           </p>
-          <dl className="flex flex-wrap gap-8 pt-2">
-            <Kpi label="Trenduri urmărite" value={String(trends.length)} />
-            <div>
-              <dt className="text-xs text-muted-foreground">Alertă înainte de vârf</dt>
-              <dd className="flex flex-wrap items-baseline gap-x-5 gap-y-1">
-                {leads.length ? (
-                  leads.map((t) => (
-                    <span key={t.id} className="flex items-baseline gap-1.5">
-                      <span className="font-mono text-3xl font-semibold tabular-nums text-radar">
-                        {t.lead_time_days}
-                      </span>
-                      <span className="text-xs text-muted-foreground">zile · {t.name}</span>
-                    </span>
-                  ))
-                ) : (
-                  <span className="font-mono text-3xl font-semibold">—</span>
-                )}
-              </dd>
-            </div>
-            <Kpi label="În fereastra de aur" value={String(golden)} />
-          </dl>
-        </div>
-        <RadarSweep className="mx-auto w-64 md:w-full" blips={blipsFor(trends)} />
-      </section>
-
-      <section className="flex flex-col gap-4">
-        <div className="flex items-baseline justify-between">
-          <h2 className="text-lg font-medium">Trenduri, după scorul early</h2>
-          <span className="text-xs text-muted-foreground">Scorul maxim atins înainte de vârf</span>
-        </div>
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {trends.map((t, i) => (
-            <FadeIn key={t.id} index={i}>
-              <TrendCard trend={t} />
-            </FadeIn>
-          ))}
+          <div className="flex flex-wrap gap-3">
+            <Link
+              href="/metodologie"
+              className="rounded-full bg-foreground px-6 py-3 font-medium text-background transition-transform hover:-translate-y-0.5"
+            >
+              Cum lucrează radarul
+            </Link>
+            <Link
+              href="/pitch"
+              className="rounded-full border border-border px-6 py-3 font-medium transition-colors hover:bg-foreground/5"
+            >
+              Prezentarea
+            </Link>
+          </div>
         </div>
       </section>
     </div>
   );
 }
 
-function Kpi({ label, value }: { label: string; value: string }) {
+function Hero() {
   return (
-    <div>
-      <dt className="text-xs text-muted-foreground">{label}</dt>
-      <dd className="font-mono text-3xl font-semibold tabular-nums">{value}</dd>
-    </div>
-  );
-}
-
-/** Scor mare → aproape de centru (100 = centru, 0 = margine). */
-function scoreToDistance(score: number) {
-  return 0.1 + ((100 - score) / 100) * 0.88;
-}
-
-/** Unghiul e fix pe index (unghiul de aur), ca pozițiile să fie stabile și împrăștiate. */
-function blipsFor(trends: TrendSummary[]): RadarBlip[] {
-  return trends.map((t, i) => ({
-    angle: (40 + i * 137.5) % 360,
-    distance: scoreToDistance(t.early_score),
-    hot: t.status === "golden_window",
-    label: t.name,
-    detail: `scor ${t.early_score}`,
-    href: `/trends/${t.id}`,
-  }));
-}
-
-function DashboardSkeleton() {
-  return (
-    <div className="flex flex-col gap-10">
-      <div className="flex flex-col gap-4">
-        <Skeleton className="h-4 w-48" />
-        <Skeleton className="h-12 w-3/4" />
-        <Skeleton className="h-5 w-1/2" />
+    <section className="flex min-h-[calc(100svh-3.5rem)] flex-col justify-end px-4 pt-16 pb-10 sm:px-8 lg:px-12">
+      <h1 className="display hero-stretch text-[clamp(3rem,10.5vw,10.5rem)]">
+        Piesele voastre,
+        <span className="block text-muted-foreground">înainte să explodeze.</span>
+      </h1>
+      <div className="mt-8 flex flex-wrap items-end justify-between gap-8">
+        <p className="max-w-md text-lg text-muted-foreground text-pretty">
+          Trend Radar urmărește pe TikTok fiecare piesă Global Records, cu toate sunetele ei, și vă spune care a
+          început deja să fie un trend.
+        </p>
+        <a href="#cum" className="scroll-cue group flex items-center gap-3 text-sm text-muted-foreground">
+          Derulează
+          <span className="relative h-10 w-px overflow-hidden bg-border">
+            <span className="scroll-cue-line absolute inset-x-0 top-0 h-1/2 bg-radar" />
+          </span>
+        </a>
       </div>
-      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        {[0, 1, 2].map((i) => (
-          <Skeleton key={i} className="h-64 rounded-xl" />
+    </section>
+  );
+}
+
+function Step({ title, tone, children }: { title: string; tone: string; children: React.ReactNode }) {
+  return (
+    <section className="flex min-h-svh items-end px-4 pb-10 sm:px-8 md:items-center md:pb-0 lg:px-12">
+      <div className="step-card max-w-[34rem] rounded-2xl bg-background/80 p-5 backdrop-blur-sm md:bg-transparent md:p-0 md:backdrop-blur-none">
+        <h2 className="display stretch-in text-[clamp(2.2rem,5vw,4.4rem)]">{title}</h2>
+        <p className="mt-3 text-xl font-medium text-radar">{tone}</p>
+        <p className="mt-5 text-lg leading-relaxed text-muted-foreground text-pretty">{children}</p>
+      </div>
+    </section>
+  );
+}
+
+const ALERT_TYPES = [
+  { type: "A", name: "Piesă nouă care pornește", text: "Lansată în ultimii doi ani; scorul early trece pragul.", color: "text-radar" },
+  { type: "B", name: "Piesă veche redescoperită", text: "Clipurile recente sunt mult peste ritmul ei de până acum.", color: "text-gold" },
+  { type: "C", name: "Versiunea neoficială preia trendul", text: "Un sunet urcat de fani crește mai repede decât cel oficial.", color: "text-[oklch(0.75_0.15_30)]" },
+];
+
+function AlertsStep() {
+  return (
+    <section id="cum" className="flex min-h-svh items-end px-4 pb-10 sm:px-8 md:items-center md:pb-0 lg:px-12">
+      <div className="step-card max-w-[34rem] rounded-2xl bg-background/80 p-5 backdrop-blur-sm md:bg-transparent md:p-0 md:backdrop-blur-none">
+        <h2 className="display stretch-in text-[clamp(2.2rem,5vw,4.4rem)]">Trei feluri de alertă.</h2>
+        <ul className="mt-8 flex flex-col gap-5">
+          {ALERT_TYPES.map((a) => (
+            <li key={a.type} className="grid grid-cols-[2.5rem_1fr] gap-3">
+              <span className={`display text-4xl leading-none ${a.color}`}>{a.type}</span>
+              <span>
+                <span className="block text-lg font-medium">{a.name}</span>
+                <span className="text-muted-foreground">{a.text}</span>
+              </span>
+            </li>
+          ))}
+        </ul>
+        <p className="mt-8 text-muted-foreground">
+          Fiecare alertă vine cu dovezile și cu un plan de acțiune pentru label. Decizia rămâne la voi.
+        </p>
+      </div>
+    </section>
+  );
+}
+
+async function CatalogMarquee() {
+  const tracks = await getCatalog().catch(() => [] as Track[]);
+  if (!tracks.length) return null;
+  const row = [...tracks, ...tracks, ...tracks];
+  return (
+    <section aria-label="Piesele din catalog" className="overflow-hidden border-y border-border/60 py-6">
+      <div className="marquee flex w-max gap-12 whitespace-nowrap">
+        {row.map((t, i) => (
+          <span key={i} className="display text-[clamp(2rem,5vw,4rem)]">
+            {t.artist} <span className="text-muted-foreground">{t.title}</span>
+            <span className="ml-12 inline-block size-3 -translate-y-1/2 rounded-full bg-radar align-middle" />
+          </span>
         ))}
       </div>
+    </section>
+  );
+}
+
+async function CatalogList() {
+  const [tracks, radar] = await Promise.all([
+    getCatalog().catch(() => [] as Track[]),
+    getRadar().catch(() => [] as RadarItem[]),
+  ]);
+  const byId = new Map(radar.map((r) => [r.track_id, r]));
+  const asOf = radar[0]?.data_as_of;
+
+  return (
+    <div className="mt-14">
+      <ul className="border-t border-border/60">
+        {tracks.map((t) => (
+          <li
+            key={t.id}
+            className="row-in grid grid-cols-1 items-baseline gap-x-8 gap-y-1 border-b border-border/60 py-6 transition-colors hover:bg-foreground/[0.03] sm:grid-cols-[1fr_auto]"
+          >
+            <span className="flex flex-wrap items-baseline gap-x-4">
+              <span className="text-2xl font-semibold tracking-tight sm:text-3xl">{t.title}</span>
+              <span className="text-muted-foreground">
+                {t.artist}
+                {t.year ? `, ${t.year}` : ""}
+              </span>
+            </span>
+            <RadarStatus item={byId.get(t.id)} />
+          </li>
+        ))}
+      </ul>
+      <p className="mt-6 text-sm text-muted-foreground">
+        {asOf
+          ? `Date colectate pe ${asOf}. Nu sunt live: le colectăm înainte de demo.`
+          : "Radarul se umple după colectarea datelor de pe TikTok pentru fiecare piesă."}
+      </p>
     </div>
   );
+}
+
+const ALERT_COLOR: Record<string, string> = {
+  A: "border-radar/50 text-radar",
+  B: "border-gold/50 text-gold",
+  C: "border-[oklch(0.75_0.15_30)/0.5] text-[oklch(0.75_0.15_30)]",
+};
+
+function RadarStatus({ item }: { item?: RadarItem }) {
+  if (!item) {
+    return (
+      <span className="flex items-center gap-2 text-sm text-muted-foreground">
+        <span className="size-1.5 animate-pulse rounded-full bg-muted-foreground" />
+        se colectează
+      </span>
+    );
+  }
+  if (item.status === "alert") {
+    return (
+      <span className="flex flex-wrap gap-2">
+        {item.alerts.map((a) => (
+          <span key={a.type} className={`rounded-full border px-3 py-1 text-sm ${ALERT_COLOR[a.type]}`}>
+            {a.type} · {a.label}
+          </span>
+        ))}
+      </span>
+    );
+  }
+  const text = { watch: "semnal, sub prag", quiet: "liniște", no_data: "n-am găsit sunete" }[item.status];
+  return <span className="text-sm text-muted-foreground">{text}</span>;
 }

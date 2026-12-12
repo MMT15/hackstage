@@ -136,6 +136,8 @@
       linear-gradient(oklch(1 0 0 / 2.5%) 1px, transparent 1px),
       linear-gradient(90deg, oklch(1 0 0 / 2.5%) 1px, transparent 1px);
     background-size: 100% 100%, 48px 48px, 48px 48px;
+    /* Strălucirea de sus apare o singură dată, nu la fiecare înălțime de ecran. */
+    background-repeat: no-repeat, repeat, repeat;
   }
   html {
     @apply font-sans;
@@ -233,5 +235,80 @@
   .radar-beam,
   .radar-blip {
     animation: none;
+  }
+}
+
+/* ---------- Prima pagină: „Radarul catalogului” pe scroll (app/page.tsx) ---------- */
+/* Text puțin mai mare peste tot (plan-radar.md, pasul 10). */
+html { font-size: 112.5%; }
+body { overflow-x: clip; }
+
+/* Secțiuni pe toată lățimea, deși <main> are max-w-6xl. */
+.bleed { width: 100vw; margin-inline: calc(50% - 50vw); }
+
+/* Titlurile mari: Archivo lat (axa wdth), strâns la rând. */
+.display {
+  font-family: var(--font-display), var(--font-sans), sans-serif;
+  font-weight: 800;
+  font-variation-settings: "wdth" 112;
+  line-height: 0.95;
+  letter-spacing: -0.025em;
+}
+
+/* Linia de sub „Derulează” curge în jos, ca o invitație la scroll. */
+.scroll-cue-line { animation: scroll-cue 1.8s cubic-bezier(0.6, 0, 0.3, 1) infinite; }
+@keyframes scroll-cue {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(200%); }
+}
+
+/* Titlul din hero se lărgește o dată, la încărcare. */
+.hero-stretch { animation: hero-stretch 1.4s cubic-bezier(0.2, 0.7, 0.1, 1) both; }
+@keyframes hero-stretch {
+  from { font-variation-settings: "wdth" 62; opacity: 0; letter-spacing: 0.02em; }
+  to { font-variation-settings: "wdth" 112; opacity: 1; letter-spacing: -0.025em; }
+}
+
+/* Animații legate de scroll (Chrome/Edge). Fără suport, textul apare direct, fără efect. */
+@supports (animation-timeline: view()) {
+  /* Titlurile se lărgesc pe măsură ce intră în ecran: din îngust în lat. */
+  .stretch-in {
+    animation: stretch-in linear both;
+    animation-timeline: view();
+    animation-range: entry 0% cover 35%;
+  }
+  /* Rândurile din catalog urcă pe rând, pe măsură ce le aduci în ecran. */
+  .row-in {
+    animation: row-in linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 90%;
+  }
+  /* Banda cu piese merge în stânga cât derulezi (mișcarea răspunde scroll-ului, nu pornește singură). */
+  .marquee {
+    animation: marquee linear both;
+    animation-timeline: view();
+    animation-range: cover 0% cover 100%;
+  }
+}
+@keyframes stretch-in {
+  from { font-variation-settings: "wdth" 62; opacity: 0.2; }
+  to { font-variation-settings: "wdth" 112; opacity: 1; }
+}
+@keyframes row-in {
+  from { opacity: 0; transform: translateY(1.5rem); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-40%); }
+}
+
+/* „Reduce motion”: păstrăm efectele legate de scroll (le controlezi tu), fără deplasări mari. */
+@media (prefers-reduced-motion: reduce) {
+  .hero-stretch { animation-duration: 0.01s; }
+  .scroll-cue-line { animation-duration: 3.6s; }
+  @keyframes row-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
   }
 }

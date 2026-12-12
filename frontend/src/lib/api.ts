@@ -8,6 +8,7 @@ import type {
   Backtest,
   Brief,
   BriefRequest,
+  RadarItem,
   Track,
   TrendDetail,
   TrendSummary,
@@ -83,6 +84,20 @@ export async function getCatalog(): Promise<Track[]> {
   // Piesele reale din shared/catalog.json, și pe mock (D17).
   if (USING_MOCK) return catalog as Track[];
   return get<Track[]>("/catalog");
+}
+
+/**
+ * Radarul catalogului (D19). Până are Pista A endpoint-ul, întoarcem listă goală:
+ * exemplele `_DRAFT` din mock sunt inventate și nu ajung în UI.
+ */
+export async function getRadar(): Promise<RadarItem[]> {
+  if (USING_MOCK) return (M["GET /radar"] as RadarItem[] | undefined) ?? [];
+  try {
+    return await get<RadarItem[]>("/radar");
+  } catch (e) {
+    if (e instanceof ApiError && e.status === 404) return [];
+    throw e;
+  }
 }
 
 export async function postBrief(req: BriefRequest): Promise<Brief> {

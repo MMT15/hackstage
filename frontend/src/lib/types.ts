@@ -112,6 +112,32 @@ export interface Track {
   mood: string | null; // gol dacă nu e sigur: AI-ul primește exact ce scriem
   bpm: number | null;
   youtube_url: string | null;
+  year?: number;
+}
+
+// ---------- Radarul catalogului (D19, shared/api.md) ----------
+export type AlertType = "A" | "B" | "C";
+
+export interface RadarAlert {
+  type: AlertType;
+  label: string;
+  date: string;
+}
+
+export interface RadarItem {
+  track_id: string;
+  title: string;
+  artist: string;
+  year: number | null;
+  status: "alert" | "watch" | "quiet" | "no_data";
+  alerts: RadarAlert[];
+  early_score: number | null;
+  anomaly_z: number | null;
+  sounds_count: number;
+  total_videos: number;
+  unofficial_share: number | null;
+  sparkline: { date: string; value: number }[];
+  data_as_of: string;
 }
 
 export interface BriefRequest {
