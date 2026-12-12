@@ -57,6 +57,16 @@ JOBS: dict[str, tuple[str, dict, float]] = {
         "musics": ["7471355364306668310"], "resultsPerPage": 100, "maxItems": 100,
         "proxyConfiguration": {"useApifyProxy": True},
     }, 0.30),
+    # Grup de control (12 dec): sunete ale acelorași piese, create în timpul boom-ului, rămase sub 5.000 de clipuri.
+    # Criteriu fixat dinainte: cel mai folosit astfel de sunet pentru fiecare piesă (din sunete_populare.json).
+    "control_dame_sandaru": ("xmolodtsov~tiktok-sound-scraper", {
+        "musics": ["7520866064209790977"], "resultsPerPage": 100, "maxItems": 100,
+        "proxyConfiguration": {"useApifyProxy": True},
+    }, 0.30),
+    "control_anxiety_full": ("xmolodtsov~tiktok-sound-scraper", {
+        "musics": ["7476580210985437998"], "resultsPerPage": 100, "maxItems": 100,
+        "proxyConfiguration": {"useApifyProxy": True},
+    }, 0.30),
 }
 
 

@@ -1,0 +1,24 @@
+[
+  {
+    "id": "control-dame-sandaru",
+    "name": "Dame Un Grrr (cover Sandaru Sathsara)",
+    "song_trend": "dame-un-grrr",
+    "sound_total_videos": 3805,
+    "clips": 100,
+    "max_early_score": 30,
+    "threshold": 60,
+    "alert": null,
+    "false_alarm": false
+  },
+  {
+    "id": "control-anxiety-full",
+    "name": "Anxiety Doechii Full Version",
+    "song_trend": "anxiety",
+    "sound_total_videos": 1542,
+    "clips": 100,
+    "max_early_score": 44,
+    "threshold": 60,
+    "alert": null,
+    "false_alarm": false
+  }
+]

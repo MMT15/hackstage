@@ -54,7 +54,7 @@ Paginile sunt cele din aplicație (Pista B): `/pitch` (slide-uri), `/` (dashboar
 |---|---|
 | „Datele sunt reale?” | Da. Clipuri publice TikTok colectate prin Apify (eșantioane de 80–140 dintre cele mai populare clipuri pe trend), plus Google Trends și Wikipedia. Username-urile sunt anonimizate (hash) și nu ajung la AI. |
 | „Ce e simplificat?” | Rulăm pe date istorice (backtest), nu live. Avem eșantioane, nu toate clipurile. Scorul e o primă versiune cu 4 semnale. |
-| „Câte alarme false dă?” | Nu știm încă: am testat pe 3 trenduri care au explodat. Următorul pas e un grup de control cu trenduri care n-au explodat. |
+| „Câte alarme false dă?” | Am făcut un mic grup de control: 2 sunete ale acelorași piese, apărute în timpul boom-ului, care au rămas sub 5.000 de clipuri. Același scor, același prag: niciunul n-a dat alertă (scor maxim 30 și 44, prag 60), deși unul avea un clip de 32 de milioane de views. Sunt doar 2 cazuri, deci e un început, nu o rată de alarme false. |
 | „De ce Dame Un Grrr doar 6 zile?” | Alerta a venit când Google era deja la 74/100. E cazul slab și îl arătăm ca atare. |
 | „Prin ce diferiți de TikTok Creative Center / Chartmetric?” | Ei arată ce e deja în trend. Noi semnalăm mai devreme, inclusiv pe sunete neoficiale, și transformăm semnalul direct într-un brief pentru artist. |
 | „Ce faceți cu termenii TikTok?” | În producție: API-uri oficiale sau parteneriate de date. |

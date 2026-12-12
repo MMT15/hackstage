@@ -68,3 +68,14 @@ Corelația TikTok → Google (cu decalaj), pentru Q&A, nu pentru slide-ul princi
 - Pragul de alertă (60/100) e același pentru toate trendurile și **nu a fost reglat după rezultate**.
 - Wikipedia măsoară atenția publicului larg, nu clipurile TikTok: spunem „vârful atenției publice”.
 - „Dame Un Grrr” nu e Global Records (e Universal / Creator Records).
+
+## Grup de control (12 dec, `backend/pipeline/control.py` → `data/processed/control.json`)
+Criteriu fixat înainte de rulare: pentru fiecare piesă, cel mai folosit sunet creat în timpul boom-ului care a rămas sub 5.000 de clipuri. Același scor, același prag (60), aceeași curbă Google.
+
+| Sunet de control | Clipuri pe sunet | Clipuri analizate | Scor maxim | Alertă |
+|---|---|---|---|---|
+| Dame Un Grrr (cover Sandaru Sathsara), creat 28 iun 2025 | 3.805 | 100 | **30** | nu |
+| Anxiety Doechii Full Version, creat 28 feb 2025 | 1.542 | 100 | **44** | nu |
+
+- **Pe slide/Q&A:** „Pe 2 sunete care n-au explodat, radarul n-a dat nicio alertă.” Nu spunem „0% alarme false”: sunt doar 2 cazuri.
+- Detaliu util: coverul „Dame Un Grrr” avea un clip cu 32,2 mil. views, dar scorul a rămas 30: un singur clip viral nu ajunge, radarul cere accelerare.

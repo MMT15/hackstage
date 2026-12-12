@@ -63,7 +63,8 @@ kill $UV 2>/dev/null; wait $UV 2>/dev/null
 echo "4b. Cifrele și graficele pentru slide-uri sunt la zi cu datele"
 if [ -f scripts/grafice_slide.py ]; then
   if $PY scripts/grafice_slide.py >/dev/null 2>&1; then
-    if [ -z "$(git status --porcelain pitch/)" ] || ! git ls-files --error-unmatch pitch/grafice >/dev/null 2>&1; then ok "graficele se generează și corespund datelor"
+    # doar fișierele generate (grafice + CSV-uri); textele din pitch/ se editează de mână și nu contează aici
+    if git diff --quiet -- pitch/grafice pitch/date && [ -z "$(git ls-files --others --exclude-standard pitch/grafice pitch/date)" ]; then ok "graficele se generează și corespund datelor"
     else bad "graficele din pitch/ erau vechi: le-am regenerat, fă commit"; fi
   else bad "scripts/grafice_slide.py dă eroare"; fi
 fi
