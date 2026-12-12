@@ -16,3 +16,4 @@ node_modules/
 
 # Sistem
 .DS_Store
+data/cache/cost_ai.log

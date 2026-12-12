@@ -28,6 +28,9 @@ load_dotenv(ROOT / ".env")
 MODEL = "claude-opus-5-5"
 EFFORT = os.environ.get("BRIEF_EFFORT", "low")  # low = primul text apare repede pe scenă
 FALLBACK_BETA = "server-side-fallback-2026-07-01"
+MAX_TOKENS = 6000  # plafon pe brief: cel mult ~$0.12 la ieșire, chiar în cel mai rău caz
+PRICE_IN, PRICE_OUT = 4.00, 20.00  # $ / 1M tokeni, Claude Opus 5.5
+COST_LOG = ROOT / "data" / "cache" / "cost_ai.log"
 
 router = APIRouter()
 
@@ -175,13 +178,22 @@ def _client() -> anthropic.AsyncAnthropic:
 def _request_kwargs(trend: dict, track: dict) -> dict:
     return dict(
         model=MODEL,
-        max_tokens=16000,
+        max_tokens=MAX_TOKENS,
         betas=[FALLBACK_BETA],
         fallbacks="default",
         output_config={"effort": EFFORT, "format": {"type": "json_schema", "schema": BRIEF_SCHEMA}},
         system=SYSTEM_PROMPT,
         messages=[{"role": "user", "content": _user_prompt(trend, track)}],
     )
+
+
+def _log_cost(what: str, message) -> None:
+    """Scrie în data/cache/cost_ai.log cât a costat fiecare apel (ca să știm cât din credit consumăm)."""
+    u = message.usage
+    cost = (u.input_tokens * PRICE_IN + u.output_tokens * PRICE_OUT) / 1_000_000
+    COST_LOG.parent.mkdir(parents=True, exist_ok=True)
+    with open(COST_LOG, "a", encoding="utf-8") as f:
+        f.write(f"{what}\tin={u.input_tokens}\tout={u.output_tokens}\t${cost:.4f}\n")
 
 
 def _check_stop(message) -> None:
@@ -217,6 +229,7 @@ async def _generate(req: BriefRequest) -> dict:
     try:
         async with _client().beta.messages.stream(**_request_kwargs(trend, track)) as stream:
             message = await stream.get_final_message()
+        _log_cost(f"brief {req.trend_id}/{req.track_id}", message)
     except (anthropic.AnthropicError, TypeError) as e:
         if isinstance(e, TypeError) and not _is_missing_auth(e):
             raise  # un bug real, nu lipsa credențialelor
@@ -266,6 +279,7 @@ async def post_brief_stream(req: BriefRequest, fresh: bool = False) -> Streaming
                     parts.append(text)
                     yield _sse({"delta": text})
                 message = await stream.get_final_message()
+            _log_cost(f"brief/stream {req.trend_id}/{req.track_id}", message)
             _check_stop(message)
             yield _sse({"done": True, "brief": _finish(req, "".join(parts))})
         except (anthropic.AnthropicError, HTTPException, TypeError) as e:

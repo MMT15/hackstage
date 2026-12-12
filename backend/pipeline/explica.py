@@ -20,6 +20,7 @@ from dotenv import load_dotenv
 ROOT = Path(__file__).resolve().parents[2]
 TRENDS = ROOT / "data" / "processed" / "trends.json"
 OUT = ROOT / "data" / "processed" / "explanations.json"
+COST_LOG = ROOT / "data" / "cache" / "cost_ai.log"
 load_dotenv(ROOT / ".env")
 
 MODEL = "claude-opus-5-5"
@@ -27,7 +28,8 @@ SYSTEM = """Ești analistul de trenduri al unei case de discuri. Primești datel
 detectat de radarul nostru. Scrii explicația „De ce crește”: 2–3 propoziții în română, pentru un manager de artist.
 Spui ce e trendul (ce fac oamenii cu sunetul, din ce reiese din date) și de ce radarul l-a prins devreme.
 Folosești DOAR cifrele și datele primite; nu inventa cifre, procente, nume de creatori sau evenimente.
-Dacă datele nu spun ceva, nu-l afirma. Fără titlu, fără liste, fără markdown."""
+Dacă datele nu spun ceva, nu-l afirma. Fără titlu, fără liste, fără markdown.
+Maximum 60 de cuvinte. Datele le scrii în română („22 aprilie 2025”), nu „2025-04-22”."""
 
 
 def facts(t: dict) -> dict:
@@ -42,12 +44,17 @@ def facts(t: dict) -> dict:
 
 def explain(client: anthropic.Anthropic, t: dict) -> str:
     msg = client.beta.messages.create(
-        model=MODEL, max_tokens=16000,
+        model=MODEL, max_tokens=3000,  # plafon: cel mult ~$0.06 la ieșire
         betas=["server-side-fallback-2026-07-01"], fallbacks="default",
         output_config={"effort": "medium"},
         system=SYSTEM,
         messages=[{"role": "user", "content": json.dumps(facts(t), ensure_ascii=False, indent=1)}],
     )
+    u = msg.usage
+    cost = (u.input_tokens * 4.00 + u.output_tokens * 20.00) / 1_000_000  # Claude Opus 5.5, $ / 1M tokeni
+    COST_LOG.parent.mkdir(parents=True, exist_ok=True)
+    with open(COST_LOG, "a", encoding="utf-8") as f:
+        f.write(f"explicatie {t['id']}\tin={u.input_tokens}\tout={u.output_tokens}\t${cost:.4f}\n")
     if msg.stop_reason in ("refusal", "max_tokens"):
         raise RuntimeError(f"{t['id']}: răspuns oprit ({msg.stop_reason})")
     return next(b.text for b in msg.content if b.type == "text").strip()
