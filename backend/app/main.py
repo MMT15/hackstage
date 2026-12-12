@@ -32,7 +32,7 @@ def load_trends() -> list[dict]:
     """Citit la fiecare cerere: după `build.py`, datele noi apar fără restart."""
     if not TRENDS_FILE.exists():
         raise HTTPException(500, "Lipsește data/processed/trends.json. Rulează backend/pipeline/build.py.")
-    trends = json.loads(TRENDS_FILE.read_text())["trends"]
+    trends = json.loads(TRENDS_FILE.read_text(encoding="utf-8"))["trends"]
     return sorted(trends, key=lambda t: t["early_score"], reverse=True)
 
 
@@ -61,7 +61,7 @@ def get_backtest(trend_id: str) -> dict:
 
 @app.get("/catalog")
 def get_catalog() -> list[dict]:
-    return json.loads(CATALOG_FILE.read_text()) if CATALOG_FILE.exists() else []
+    return json.loads(CATALOG_FILE.read_text(encoding="utf-8")) if CATALOG_FILE.exists() else []
 
 
 @app.get("/health")

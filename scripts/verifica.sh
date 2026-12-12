@@ -22,6 +22,10 @@ if git ls-files data/processed | xargs -r grep -l 'tiktok.com/@' >/dev/null 2>&1
 echo "2. Codul Python se compilează"
 if $PY -m compileall -q backend >/dev/null; then ok "backend/ compilează"; else bad "erori de sintaxă în backend/"; fi
 
+echo "2b. Fișierele se citesc/scriu cu encoding=\"utf-8\" (altfel pică pe Windows)"
+NOENC=$(grep -rnE "read_text\(|write_text\(|[^.]open\(" backend scripts --include=*.py | grep -v "encoding=" | grep -v "urlopen")
+if [ -n "$NOENC" ]; then bad "citiri/scrieri fără encoding:"; echo "$NOENC" | sed 's/^/       /'; else ok "toate citirile/scrierile au encoding explicit"; fi
+
 echo "3. JSON-urile sunt valide"
 for f in shared/*.json data/processed/*.json backend/pipeline/*.json; do
   [ -f "$f" ] || continue

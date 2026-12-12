@@ -21,4 +21,9 @@
 ## Declarația cerută de regulament (o completăm pe parcurs)
 | Componentă | Tip (bibliotecă / dataset / tool AI) | Licență / sursă | Generat sau asistat de AI? |
 |---|---|---|---|
-| | | | |
+| Python 3.12, FastAPI, uvicorn, python-dotenv | bibliotecă (backend, Pista A) | open-source (MIT/BSD) | cod asistat de AI (Claude Code) |
+| SDK `anthropic`, model Claude Opus 5.5 | tool AI | API Anthropic | da: brief-uri și explicații generate |
+| Apify (actori clockworks, coregent, xmolodtsov) | sursă de date | serviciu comercial, credit gratuit | nu |
+| Google Trends, Wikimedia Pageviews API | dataset (curbe istorice) | public / CC0 | nu |
+| Next.js 16.5, shadcn/ui (Base UI), `cn`, Recharts, motion, lucide-react | bibliotecă (frontend, Pista B) | open-source (MIT/ISC) | cod asistat de AI (Claude Code) |
+| Claude Code | tool AI (asistent de programare) | Anthropic | da: cod și documente asistate |

@@ -15,7 +15,8 @@
     ],
     "google_trends_csv": "google_trends_pretty_little_baby.csv",
     "wikipedia_csv": "wikipedia_Connie_Francis.csv",
-    "google_trends_label": "Google Trends (mondial)"
+    "google_trends_label": "Google Trends (mondial)",
+    "clips_since": "2025-01-01"
   },
   {
     "id": "dame-un-grrr",
@@ -40,7 +41,8 @@
     ],
     "google_trends_csv": "google_trends_dame_un_grrr.csv",
     "wikipedia_csv": null,
-    "google_trends_label": "Google Trends (mondial)"
+    "google_trends_label": "Google Trends (mondial)",
+    "clips_since": "2025-01-01"
   },
   {
     "id": "anxiety",
@@ -49,13 +51,16 @@
     "title_match": "anxiety",
     "main_official_sound": "7474209817062574850",
     "clip_files": [
-      "test_sunete.json"
+      "test_sunete.json",
+      "anxiety_feb14.json"
     ],
     "clip_sounds": [
-      "7474209817062574850"
+      "7474209817062574850",
+      "7471355364306668310"
     ],
     "google_trends_csv": "google_trends_doechii_anxiety.csv",
     "wikipedia_csv": "wikipedia_Doechii.csv",
-    "google_trends_label": "Google Trends (mondial)"
+    "google_trends_label": "Google Trends (mondial)",
+    "clips_since": "2025-01-01"
   }
 ]

@@ -57,7 +57,7 @@ def bucket(fans: int | None) -> str:
 
 def load_json(name: str) -> list[dict]:
     path = RAW / name
-    return json.loads(path.read_text()) if path.exists() else []
+    return json.loads(path.read_text(encoding="utf-8")) if path.exists() else []
 
 
 def load_curve(name: str | None) -> dict[date, float]:
@@ -65,7 +65,7 @@ def load_curve(name: str | None) -> dict[date, float]:
     if not name or not (CURVES / name).exists():
         return {}
     weekly: dict[date, float] = defaultdict(float)
-    with open(CURVES / name, newline="") as f:
+    with open(CURVES / name, newline="", encoding="utf-8-sig") as f:
         rows = list(csv.reader(f))
     for row in rows[1:]:
         d = date.fromisoformat(row[0][:10])
@@ -81,6 +81,8 @@ def load_clips(cfg: dict) -> list[dict]:
             music = item.get("musicMeta") or {}
             if music.get("musicId") not in cfg["clip_sounds"] or not item.get("createTimeISO"):
                 continue
+            if item["createTimeISO"][:10] < cfg.get("clips_since", "0000-00-00"):
+                continue  # clipuri vechi, legate ulterior de sunet de TikTok: nu fac parte din trend
             author = item.get("authorMeta") or {}
             seen[str(item["id"])] = {
                 "post_id": str(item["id"]),
@@ -287,11 +289,12 @@ def build_trend(cfg: dict) -> dict:
 
 
 def main() -> None:
-    configs = json.loads(CONFIG.read_text())
+    configs = json.loads(CONFIG.read_text(encoding="utf-8"))
     trends = [build_trend(cfg) for cfg in configs]
     OUT.parent.mkdir(parents=True, exist_ok=True)
-    OUT.write_text(json.dumps({"generated_at": datetime.now().isoformat(timespec="seconds"), "trends": trends},
-                              ensure_ascii=False, indent=2))
+    payload = json.dumps({"generated_at": datetime.now().isoformat(timespec="seconds"), "trends": trends},
+                         ensure_ascii=False, indent=2)
+    OUT.write_text(payload, encoding="utf-8")
     for t in trends:
         print(f"{t['name']:20} clipuri={t['_sample_size']:>3} sunete={t['sounds_count']:>2} scor={t['early_score']:>3} "
               f"alertă={t['alert_date']} vârf={t['peak_date']} ({t['peak_source']}) lead={t['lead_time_days']}")

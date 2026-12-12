@@ -1,9 +1,9 @@
 """Compară forma fiecărui răspuns din shared/mock_trends.json cu API-ul real. Iese cu 1 la orice diferență."""
 import json, sys, urllib.request
-BASE = sys.argv[1]; mock = json.load(open(sys.argv[2]))
+BASE = sys.argv[1]; mock = json.load(open(sys.argv[2], encoding="utf-8"))
 def get(path):
     try:
-        with urllib.request.urlopen(BASE + path) as r: return r.status, json.loads(r.read())
+        with urllib.request.urlopen(BASE + path) as r: return r.status, json.loads(r.read().decode("utf-8"))
     except urllib.error.HTTPError as e: return e.code, None
 def tname(v): return "null" if v is None else type(v).__name__.replace("float","number").replace("int","number")
 def diff(a, b, path, out):
