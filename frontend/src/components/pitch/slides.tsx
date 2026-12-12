@@ -161,6 +161,30 @@ export const SLIDES: SlideDef[] = [
     },
   },
   {
+    id: "control",
+    notes:
+      "Grupul de control. Spunem: „Pe 2 sunete care n-au explodat, radarul n-a dat nicio alertă.” NU spunem „0% alarme false”: sunt doar 2 cazuri.",
+    source:
+      "Grup de control Trend Radar: criteriu fixat înainte de rulare (cel mai folosit sunet din boom rămas sub 5.000 de clipuri), același scor și prag",
+    body: (
+      <div className="flex h-full flex-col justify-center gap-[3cqw]">
+        <Kicker>Grup de control</Kicker>
+        <p className="max-w-[80cqw] text-[4.2cqw] font-semibold leading-[1.15] tracking-tight text-balance">
+          Pe <Num>2 sunete</Num> care n-au explodat, radarul n-a dat nicio alertă.
+        </p>
+        <div className="grid grid-cols-3 gap-[3cqw]">
+          <Stat value="30" label="scor maxim: Dame Un Grrr (cover), 3.805 clipuri pe sunet" muted />
+          <Stat value="44" label="scor maxim: Anxiety (Full Version), 1.542 clipuri pe sunet" muted />
+          <Stat value="60" label="pragul de alertă, același ca la trendurile reale" />
+        </div>
+        <p className="max-w-[80cqw] text-[1.9cqw] leading-snug text-muted-foreground">
+          Coverul avea un clip cu <Num>32,2 mil.</Num> de views, dar scorul a rămas 30: un singur clip viral nu
+          ajunge, radarul cere accelerare.
+        </p>
+      </div>
+    ),
+  },
+  {
     id: "demo",
     notes: "Demo, 1:30–2:30: dashboard → Pretty Little Baby → backtest. Apoi brief-ul live.",
     body: (
@@ -194,9 +218,11 @@ export const SLIDES: SlideDef[] = [
   },
   {
     id: "viziune",
-    notes: "Viziunea, 3:20–4:00. Fraza de final, rar.",
+    notes:
+      "Viziunea, 3:20–4:00. Citatul lui Ștefan Lucian, apoi fraza de final, rar. Trend Radar nu înlocuiește artistul: îi spune când și cum să intre într-un trend.",
+    source: "Citat și 40 mld. de streamuri: interviu MBW cu Ștefan Lucian, 5 feb 2026 (cifră declarată de companie)",
     body: (
-      <div className="flex h-full flex-col justify-center gap-[3.5cqw]">
+      <div className="flex h-full flex-col justify-center gap-[3cqw]">
         <div className="flex flex-col gap-[1.2cqw]">
           <h2 className="text-[4.4cqw] font-semibold leading-[1.1] tracking-tight">
             Azi detectăm. <span className="text-muted-foreground">Mâine generăm automat clipul.</span>
@@ -205,8 +231,12 @@ export const SLIDES: SlideDef[] = [
             Mai mulți artiști · alerte în timp real · Instagram Reels · formate video, nu doar sunete.
           </p>
         </div>
+        <blockquote className="max-w-[78cqw] text-[2.2cqw] italic leading-snug text-muted-foreground">
+          „Our priority is to integrate AI in ways that support creativity while preserving authenticity.”
+          <span className="mt-[0.6cqw] block text-[1.6cqw] not-italic">Ștefan Lucian, Global Records</span>
+        </blockquote>
         <p className="max-w-[80cqw] border-l-[0.4cqw] border-radar pl-[2cqw] text-[3.8cqw] font-semibold leading-[1.15] tracking-tight text-balance">
-          Global Records poate fi primul pe fiecare trend, nu al zecelea.
+          Global Records, cu peste <Num>40 mld.</Num> de streamuri, poate fi primul pe fiecare trend, nu al zecelea.
         </p>
       </div>
     ),
@@ -220,8 +250,10 @@ export const SLIDES: SlideDef[] = [
         <Kicker>Pentru întrebări · ce spunem deschis</Kicker>
         <ul className="grid grid-cols-2 gap-x-[4cqw] gap-y-[1.8cqw] text-[1.9cqw] leading-snug">
           <li>Rulăm pe date istorice din 2025, nu live. Arhitectura e aceeași; colectarea ar rula periodic.</li>
-          <li>3 trenduri, toate au explodat. Fără grup de control încă, deci nu vorbim de alarme false.</li>
+          <li>3 trenduri care au explodat + 2 sunete de control fără alertă. Prea puține ca să spunem „0% alarme false”.</li>
           <li>Eșantioane cu cele mai populare clipuri servite de TikTok (140 / 137 / 80), nu istoria completă.</li>
+          <li>View-urile sunt cele de la colectare, nu din ziua postării; ziua o știm din data clipului.</li>
+          <li>Găsim sunetele după text: ratăm reupload-urile fără titlul piesei. Pasul următor: recunoaștere audio.</li>
           <li>Pragul de alertă (60/100) e același pentru toate și nu a fost reglat după rezultate.</li>
           <li>Dame Un Grrr e cazul slab: la alertă, Google era deja la 74/100.</li>
           <li>Username-urile sunt anonimizate; la AI nu trimitem date personale.</li>
