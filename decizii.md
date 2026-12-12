@@ -5,6 +5,11 @@ Nu redeschidem o decizie decât dacă echipa cere explicit.
 
 ## 2026-12-12
 
+### D15. Primul draft gata la 20:00, prezentat între 20:00 și 22:00
+Termen anunțat de organizatori. Draft = demo cap-coadă pe date reale (dashboard → trend → backtest → brief) + slide-uri v1. Designul „radar” trece după 22:00; feedback-ul primit se aplică 22:00–00:00.
+**Motiv:** primim feedback înainte de noapte; finisarea vizuală contează mai puțin decât un drum complet care merge.
+
+
 ### D14. Lucrăm pe branch-uri: `pista-a` (date + API) și `pista-b` (UI + brief)
 În `main` intră doar ce e verificat (`scripts/verifica.sh`), prin merge la sync-uri (16:00, 20:00, 00:00), cu Pull Request pe GitHub.
 **Motiv:** `main` rămâne mereu funcțional pentru demo; fiecare pistă lucrează fără să o strice pe cealaltă.
