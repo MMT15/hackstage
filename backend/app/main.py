@@ -81,3 +81,8 @@ def health() -> dict:
 from backend.app import brief  # noqa: E402
 
 app.include_router(brief.router)
+
+# Radarul catalogului (D19): GET /radar, GET /radar/{track_id}, POST /plan, POST /plan/stream.
+from backend.app import radar  # noqa: E402
+
+app.include_router(radar.router)

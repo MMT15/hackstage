@@ -108,7 +108,9 @@ export interface Track {
   id: string;
   title: string;
   artist: string;
-  genre: string;
+  genre: string | null;
+  year?: number | null;
+  release_date?: string | null;
   mood: string | null; // gol dacă nu e sigur: AI-ul primește exact ce scriem
   bpm: number | null;
   youtube_url: string | null;
@@ -152,4 +154,78 @@ export interface ControlResult {
   false_alarm: boolean;
   /** Scorul pe săptămâni, dacă pipeline-ul îl exportă (pentru replay). */
   timeline?: { week: string; early_score: number; google_trends?: number | null }[];
+}
+
+// ---------- Radarul catalogului (D19) ----------
+
+export type AlertType = "A" | "B" | "C";
+export type RadarStatus = "alert" | "watch" | "quiet" | "no_data";
+
+export interface RadarAlert {
+  type: AlertType;
+  label: string;
+  date: string;
+}
+
+export interface RadarSummary {
+  track_id: string;
+  title: string;
+  artist: string;
+  year: number | null;
+  status: RadarStatus;
+  alerts: RadarAlert[];
+  early_score: number;
+  anomaly_z: number | null;
+  sounds_count: number;
+  total_videos: number;
+  unofficial_share: number | null;
+  sparkline: SparkPoint[];
+  data_as_of: string | null;
+}
+
+export interface RadarSound {
+  sound_id: string;
+  title: string;
+  author: string;
+  kind: SoundKind;
+  is_official: boolean;
+  created_date: string | null;
+  videos: number | null;
+  recent_clips: number;
+}
+
+export interface RadarWeek {
+  week: string;
+  clips: number;
+  small_creator_clips: number;
+  clip_views: number;
+  expected_clips: number;
+  anomaly_z: number | null;
+  early_score: number;
+}
+
+export interface RadarDetail extends RadarSummary {
+  explanation: string | null;
+  sounds: RadarSound[];
+  timeline: RadarWeek[];
+  signals: Signal[];
+  example_posts: ExamplePost[];
+}
+
+export interface PlanAction {
+  who: "label" | "artist" | "marketing";
+  what: string;
+  when: string;
+}
+
+export interface ActionPlan {
+  track_id: string;
+  headline: string;
+  situation: string;
+  actions: PlanAction[];
+  artist_video: { idea: string; hook: string };
+  sound_to_push: string;
+  risks: string;
+  generated_by_ai: boolean;
+  cached: boolean;
 }

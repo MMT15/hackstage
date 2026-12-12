@@ -1,0 +1,405 @@
+"""Radarul catalogului (D19): construiește data/processed/radar.json din datele brute Apify.
+
+Rulare (din rădăcina proiectului):  .venv/bin/python backend/pipeline/radar.py
+
+Intrări (doar local, conțin username-uri; le aduce backend/pipeline/colecteaza_radar.py):
+- data/raw/radar_sunete__{track_id}.json            sunetele piesei (căutare pe TikTok, cu numărul de clipuri)
+- data/raw/radar_clipuri__{track_id}__{sound}.json  clipurile de pe un sunet (cele mai populare servite de TikTok)
+- shared/catalog.json                               piesele Global Records (an, regiune)
+
+Ieșire: data/processed/radar.json, ANONIMIZAT (fără username-uri, fără titluri „original sound - <user>”).
+
+Cum decidem (aceeași regulă pentru toate piesele, fixată înainte să vedem rezultatele):
+- Ritmul normal (ML): pentru fiecare piesă, modelul învață din săptămânile anterioare câte clipuri sunt „normale”
+  (medie mobilă exponențială, actualizată săptămână cu săptămână) și măsoară cât de departe e săptămâna curentă
+  de ritmul învățat (scor z Poisson). Folosește DOAR trecutul fiecărei săptămâni, deci se poate rula și pe backtest.
+- Scorul early (0–100): creatori mici cu views mari, accelerare, anomalie față de ritmul normal, sunete neoficiale.
+- Alerte, pe ultimele 2 săptămâni: A (piesă nouă, scor ≥ prag), B (piesă veche, anomalie mare),
+  C (un sunet neoficial are mai multe clipuri noi decât sunetul oficial).
+- Publicul din România: TikTok nu dă țara clipului, deci numărăm clipurile cu descriere în română (aproximare).
+"""
+from __future__ import annotations
+
+import hashlib
+import json
+import math
+import os
+import re
+import sys
+import unicodedata
+from collections import defaultdict
+from datetime import date, datetime, timedelta, timezone
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+RAW = ROOT / "data" / "raw"
+CATALOG = ROOT / "shared" / "catalog.json"
+OUT = ROOT / "data" / "processed" / "radar.json"
+EXPLANATIONS = ROOT / "data" / "processed" / "radar_explanations.json"  # opțional, generat cu AI
+
+THRESHOLD = 60            # pragul scorului early (același ca în backtest)
+Z_ALERT = 3.0             # anomalie mare: alerta B
+Z_WATCH = 2.0             # anomalie de urmărit
+MIN_RECENT = 5            # sub atâtea clipuri recente nu dăm alertă (prea puțin semnal)
+NEW_TRACK_YEARS = 2       # „piesă nouă” = lansată în ultimii ~2 ani
+RECENT_WEEKS = 2          # fereastra alertelor
+HISTORY_WEEKS = 26        # cât afișăm în timeline
+EWMA_ALPHA = 0.3          # cât de repede învață modelul ritmul nou
+SMALL_CREATOR = 50_000
+BREAKOUT_MAX_FANS = 10_000
+BREAKOUT_MIN_VIEWS = 100_000  # pentru România: 100k views la un creator sub 10k followeri e deja ieșit din comun
+WEIGHTS = {"breakout": 0.30, "acceleration": 0.25, "anomaly": 0.30, "unofficial": 0.15}
+SALT = os.environ.get("HASH_SALT", "trend-radar-hackstage")
+
+ALERT_LABELS = {
+    "A": "Piesă nouă care pornește",
+    "B": "Piesă veche redescoperită",
+    "C": "Versiunea neoficială preia trendul",
+}
+
+# Cuvinte foarte frecvente în română și rare în alte limbi (detecție simplă, fără bibliotecă).
+RO_WORDS = {
+    "și", "si", "că", "ca", "nu", "mă", "ma", "te", "în", "pe", "cu", "din", "pentru", "este", "sunt", "eu", "tu",
+    "noi", "voi", "ce", "cine", "când", "cand", "unde", "asta", "aia", "acum", "mai", "foarte", "prea", "doar",
+    "iubire", "dragoste", "mea", "meu", "tău", "tau", "ta", "lui", "ei", "fost", "fi", "avem", "aveți", "vreau",
+    "ziua", "seara", "azi", "mâine", "maine", "frumos", "frumoasa", "frumoasă", "româniei", "romania", "românia",
+    "bucuresti", "bucurești", "cluj", "iasi", "iași", "timisoara", "timișoara", "fetele", "băieții", "baietii",
+}
+RO_DIACRITICS = set("ăâîșşțţĂÂÎȘŞȚŢ")
+
+
+# ---------- utilitare ----------
+def week_start(d: date) -> date:
+    """Săptămâna începe duminica, ca în Google Trends și în build.py."""
+    return d - timedelta(days=(d.weekday() + 1) % 7)
+
+
+def sound_created(sound_id: str) -> date | None:
+    """ID-urile TikTok conțin data creării în primii 32 de biți."""
+    try:
+        return datetime.fromtimestamp(int(sound_id) >> 32, timezone.utc).date()
+    except (ValueError, OverflowError, OSError):
+        return None
+
+
+def anon(value: str | None) -> str:
+    return hashlib.sha256(f"{SALT}:{value}".encode()).hexdigest()[:16]
+
+
+def bucket(fans: int | None) -> str:
+    if fans is None:
+        return "unknown"
+    if fans < 10_000:
+        return "<10k"
+    if fans < 50_000:
+        return "10k-50k"
+    if fans < 500_000:
+        return "50k-500k"
+    return "500k+"
+
+
+def fold(s: str) -> str:
+    """Litere mici, fără diacritice (ca „să nu uiți” să se potrivească și cu „sa nu uiti”)."""
+    return "".join(c for c in unicodedata.normalize("NFKD", s.lower()) if not unicodedata.combining(c))
+
+
+def is_romanian(text: str | None) -> bool:
+    """Descriere în română: diacritice românești sau cel puțin 2 cuvinte tipic românești."""
+    if not text:
+        return False
+    if any(c in RO_DIACRITICS for c in text):
+        return True
+    words = re.findall(r"[a-zăâîșşțţ]+", text.lower())
+    return sum(1 for w in words if w in RO_WORDS) >= 2
+
+
+def load_raw(name: str) -> list[dict]:
+    path = RAW / name
+    if not path.exists():
+        return []
+    data = json.loads(path.read_text(encoding="utf-8"))
+    return data if isinstance(data, list) else []
+
+
+# ---------- sunetele unei piese ----------
+def artist_keys(artist: str) -> list[str]:
+    """„INNA & R3HAB” → ["inna", "r3hab"]; „ADI feat. Holy Molly” → ["adi", "holy molly"]."""
+    parts = re.split(r"\s*(?:&|,|feat\.?|ft\.?|x|si|și)\s+", fold(artist))
+    return [p.strip() for p in parts if len(p.strip()) >= 3]
+
+
+def classify_sound(title: str, author: str, track: dict, original_flag: bool) -> tuple[str, bool]:
+    """(kind, is_official). Oficial = urcat de artist/label, cu titlul piesei, fără sped up/remix."""
+    t, a = fold(title), fold(author)
+    by_artist = any(k in a for k in artist_keys(track["artist"])) or "global records" in a
+    modified = any(w in t for w in ("sped up", "speed up", "slowed", "nightcore", "reverb", "remix", "8d", "bass boost"))
+    if modified:
+        return "remix", False
+    if original_flag or t.startswith(("original sound", "sunet original", "son original", "sonido original")):
+        return "original_sound", by_artist and fold(track["title"]) in t
+    if by_artist:
+        return "official", True
+    if fold(track["title"]) in t:
+        return "other", False  # piesa urcată de altcineva, cu titlul ei
+    return "other", False
+
+
+def public_sound_title(title: str, kind: str, official: bool) -> str:
+    """Titlurile „original sound - <username>” conțin un username: îl scoatem (GDPR)."""
+    if not official and fold(title).startswith(("original sound", "sunet original", "son original", "sonido original")):
+        return "original sound (fan)"
+    return title
+
+
+def load_sounds(track: dict) -> list[dict]:
+    sounds: dict[str, dict] = {}
+    title_key = fold(track["title"])
+    for row in load_raw(f"radar_sunete__{track['id']}.json"):
+        sid = str(row.get("soundId") or row.get("musicId") or "")
+        if not sid:
+            continue
+        title = row.get("soundTitle") or row.get("musicName") or ""
+        author = row.get("soundAuthor") or row.get("musicAuthor") or ""
+        kind, official = classify_sound(title, author, track, bool(row.get("soundIsOriginal") or row.get("musicOriginal")))
+        # Ținem doar sunetele care țin de piesă: oficiale, sau cu titlul piesei, sau „original sound” găsite la căutarea piesei.
+        if not official and title_key not in fold(title) and kind != "original_sound":
+            continue
+        created = sound_created(sid)
+        sounds[sid] = {
+            "sound_id": sid,
+            "title": public_sound_title(title, kind, official),
+            "author": author if official else "fan (anonim)",
+            "kind": kind,
+            "is_official": official,
+            "created_date": created.isoformat() if created else None,
+            "videos": int(row.get("soundUsageCount") or row.get("videoCount") or 0) or None,
+            "recent_clips": 0,
+        }
+    return sorted(sounds.values(), key=lambda s: -(s["videos"] or 0))
+
+
+# ---------- clipurile ----------
+def load_clips(track: dict, sounds: dict[str, dict]) -> list[dict]:
+    seen: dict[str, dict] = {}
+    prefix = f"radar_clipuri__{track['id']}__"
+    for path in sorted(RAW.glob(f"{prefix}*.json")) if RAW.exists() else []:
+        file_sound = path.stem[len(prefix):]
+        for item in load_raw(path.name):
+            if not item.get("createTimeISO") or not item.get("id"):
+                continue
+            music = item.get("musicMeta") or {}
+            sid = str(music.get("musicId") or file_sound)
+            author = item.get("authorMeta") or {}
+            desc = item.get("text") or item.get("desc") or ""
+            seen[str(item["id"])] = {
+                "post_id": str(item["id"]),
+                "created": datetime.fromisoformat(item["createTimeISO"].replace("Z", "+00:00")).date(),
+                "views": int(item.get("playCount") or 0),
+                "fans": author.get("fans"),
+                "creator": anon(author.get("name") or author.get("id")),
+                "sound_id": sid if sid in sounds else file_sound,
+                "is_ro": is_romanian(desc),
+            }
+    return sorted(seen.values(), key=lambda c: c["created"])
+
+
+# ---------- modelul: ritmul normal + anomalii ----------
+def learn_rhythm(counts: list[int]) -> list[tuple[float, float | None]]:
+    """Pentru fiecare săptămână: (ritmul așteptat, scorul z), învățate DOAR din săptămânile dinainte.
+
+    Model: rata Poisson a piesei, estimată cu medie mobilă exponențială. z = (observat − așteptat) / √așteptat.
+    Primele 4 săptămâni doar învață (z = None): nu avem încă un „normal”.
+    """
+    out: list[tuple[float, float | None]] = []
+    rate: float | None = None
+    for i, n in enumerate(counts):
+        expected = rate if rate is not None else float(n)
+        z = None
+        if i >= 4:
+            z = round((n - expected) / math.sqrt(max(expected, 1.0)), 2)
+        out.append((round(expected, 2), z))
+        rate = n if rate is None else EWMA_ALPHA * n + (1 - EWMA_ALPHA) * rate
+    return out
+
+
+def score_weeks(clips: list[dict], official_ids: set[str], as_of: date) -> list[dict]:
+    last = week_start(as_of)
+    first = last - timedelta(weeks=HISTORY_WEEKS - 1)
+    if clips:
+        first = max(first, week_start(clips[0]["created"]) - timedelta(weeks=1))
+    by_week: dict[date, list[dict]] = defaultdict(list)
+    for c in clips:
+        by_week[week_start(c["created"])].append(c)
+    # Ritmul se învață pe toată istoria disponibilă, nu doar pe fereastra afișată.
+    start = week_start(clips[0]["created"]) if clips else first
+    weeks, w = [], min(start, first)
+    while w <= last:
+        weeks.append(w)
+        w += timedelta(weeks=1)
+    counts = [len(by_week.get(w, [])) for w in weeks]
+    rhythm = learn_rhythm(counts)
+
+    timeline = []
+    for i, w in enumerate(weeks):
+        cw = by_week.get(w, [])
+        n = counts[i]
+        expected, z = rhythm[i]
+        prev = counts[max(0, i - 2): i] or [0]
+        acceleration = max(0.0, min(1.0, (n - sum(prev) / len(prev)) / 10))
+        breakouts = [c for c in cw if (c["fans"] or 10**9) < BREAKOUT_MAX_FANS and c["views"] >= BREAKOUT_MIN_VIEWS]
+        breakout = min(1.0, len(breakouts) / 2)
+        anomaly = max(0.0, min(1.0, (z or 0) / 4))
+        unofficial = sum(1 for c in cw if c["sound_id"] not in official_ids) / n if n else 0.0
+        comp = {"breakout": breakout, "acceleration": acceleration, "anomaly": anomaly, "unofficial": unofficial}
+        score = round(100 * sum(WEIGHTS[k] * v for k, v in comp.items())) if n else 0
+        if w >= first:
+            timeline.append({
+                "week": w.isoformat(),
+                "clips": n,
+                "small_creator_clips": sum(1 for c in cw if (c["fans"] or 10**9) < SMALL_CREATOR),
+                "clip_views": sum(c["views"] for c in cw),
+                "expected_clips": expected,
+                "anomaly_z": z,
+                "early_score": score,
+                "_breakouts": breakouts,
+            })
+    return timeline
+
+
+# ---------- o piesă ----------
+def track_age_years(track: dict, as_of: date) -> float | None:
+    """Vârsta piesei în ani: din data lansării dacă o avem, altfel din an (1 iulie, la mijloc)."""
+    if track.get("release_date"):
+        released = date.fromisoformat(track["release_date"])
+    elif track.get("year"):
+        released = date(int(track["year"]), 7, 1)
+    else:
+        return None
+    return (as_of - released).days / 365.25
+
+
+
+def build_track(track: dict, as_of: date) -> dict:
+    base = {
+        "track_id": track["id"], "title": track["title"], "artist": track["artist"], "year": track.get("year"),
+        "status": "no_data", "alerts": [], "early_score": 0, "anomaly_z": None, "sounds_count": 0,
+        "total_videos": 0, "unofficial_share": None, "sparkline": [], "data_as_of": as_of.isoformat(),
+        "explanation": None, "sounds": [], "timeline": [], "signals": [], "example_posts": [],
+    }
+    sounds = load_sounds(track)
+    if not sounds:
+        return base
+    by_id = {s["sound_id"]: s for s in sounds}
+    clips = load_clips(track, by_id)
+    region = track.get("region", "RO")
+    audience = [c for c in clips if c["is_ro"]] if region == "RO" else clips
+    official_ids = {s["sound_id"] for s in sounds if s["is_official"]}
+    timeline = score_weeks(audience, official_ids, as_of)
+
+    recent_from = week_start(as_of) - timedelta(weeks=RECENT_WEEKS - 1)
+    recent_weeks = [t for t in timeline if date.fromisoformat(t["week"]) >= recent_from]
+    recent_clips = [c for c in audience if week_start(c["created"]) >= recent_from]
+    for c in recent_clips:
+        if c["sound_id"] in by_id:
+            by_id[c["sound_id"]]["recent_clips"] += 1
+
+    early = max((t["early_score"] for t in recent_weeks), default=0)
+    z_recent = max((t["anomaly_z"] for t in recent_weeks if t["anomaly_z"] is not None), default=None)
+    age = track_age_years(track, as_of)
+    official_recent = sum(s["recent_clips"] for s in sounds if s["is_official"])
+    top_unofficial = max((s for s in sounds if not s["is_official"]), key=lambda s: s["recent_clips"], default=None)
+
+    alerts, signals = [], []
+    first_day = lambda weeks: next((t["week"] for t in weeks if t["clips"]), recent_from.isoformat())  # noqa: E731
+    if age is not None and age <= NEW_TRACK_YEARS and early >= THRESHOLD and len(recent_clips) >= MIN_RECENT:
+        week = next(t for t in recent_weeks if t["early_score"] == early)
+        alerts.append({"type": "A", "label": ALERT_LABELS["A"], "date": week["week"]})
+    if age is not None and age > NEW_TRACK_YEARS and z_recent is not None and z_recent >= Z_ALERT \
+            and len(recent_clips) >= MIN_RECENT:
+        week = next(t for t in recent_weeks if t["anomaly_z"] == z_recent)
+        alerts.append({"type": "B", "label": ALERT_LABELS["B"], "date": week["week"]})
+    if top_unofficial and top_unofficial["recent_clips"] > official_recent and top_unofficial["recent_clips"] >= MIN_RECENT:
+        alerts.append({"type": "C", "label": ALERT_LABELS["C"], "date": first_day(recent_weeks)})
+        signals.append({"key": "unofficial_overtakes", "label": "Sunetul neoficial crește mai repede",
+                        "value": f"{top_unofficial['recent_clips']} clipuri noi vs. {official_recent} pe oficial",
+                        "date": first_day(recent_weeks), "weight": WEIGHTS["unofficial"]})
+
+    if z_recent is not None and z_recent >= Z_WATCH:
+        wk = next(t for t in recent_weeks if t["anomaly_z"] == z_recent)
+        signals.append({"key": "anomaly", "label": "Mult peste ritmul normal al piesei",
+                        "value": f"{wk['clips']} clipuri vs. ~{wk['expected_clips']:.1f} așteptate (z = {z_recent:.1f})",
+                        "date": wk["week"], "weight": WEIGHTS["anomaly"]})
+    breakouts = [c for t in recent_weeks for c in t["_breakouts"]]
+    if breakouts:
+        b = max(breakouts, key=lambda c: c["views"])
+        signals.append({"key": "small_creator_breakout", "label": "Creator mic cu views mari",
+                        "value": f"{b['fans']:,}".replace(",", ".") + " followeri → " + f"{b['views']:,}".replace(",", ".") + " views",
+                        "date": b["created"].isoformat(), "weight": WEIGHTS["breakout"]})
+    if len(recent_weeks) >= 2 and recent_weeks[-1]["clips"] > recent_weeks[0]["clips"]:
+        signals.append({"key": "acceleration", "label": "Accelerare",
+                        "value": " → ".join(str(t["clips"]) for t in timeline[-4:]) + " clipuri / săptămână",
+                        "date": recent_weeks[-1]["week"], "weight": WEIGHTS["acceleration"]})
+
+    total = sum(s["videos"] or 0 for s in sounds)
+    unofficial_total = sum(s["videos"] or 0 for s in sounds if not s["is_official"])
+    if alerts:
+        status = "alert"
+    elif early >= THRESHOLD * 2 / 3 or (z_recent is not None and z_recent >= Z_WATCH):
+        status = "watch"
+    else:
+        status = "quiet"
+
+    examples = sorted(recent_clips or audience[-20:], key=lambda c: -c["views"])[:6]
+    explanations = json.loads(EXPLANATIONS.read_text(encoding="utf-8")) if EXPLANATIONS.exists() else {}
+    public_tl = [{k: v for k, v in t.items() if not k.startswith("_")} for t in timeline]
+    return {
+        **base,
+        "status": status,
+        "alerts": alerts,
+        "early_score": early,
+        "anomaly_z": z_recent,
+        "sounds_count": len(sounds),
+        "total_videos": total,
+        "unofficial_share": round(unofficial_total / total, 2) if total else None,
+        "sparkline": [{"date": t["week"], "value": t["clips"]} for t in public_tl[-8:]],
+        "explanation": explanations.get(track["id"]),
+        "sounds": sorted(sounds, key=lambda s: (-s["recent_clips"], -(s["videos"] or 0))),
+        "timeline": public_tl,
+        "signals": signals,
+        "example_posts": [{"post_id": c["post_id"], "url": f"https://www.tiktok.com/player/v1/{c['post_id']}",
+                           "created_date": c["created"].isoformat(), "views": c["views"],
+                           "creator_bucket": bucket(c["fans"])} for c in examples],
+        "_sample": {"clips": len(clips), "audience_clips": len(audience), "region": region},
+    }
+
+
+def sort_key(t: dict) -> tuple:
+    order = {"alert": 0, "watch": 1, "quiet": 2, "no_data": 3}
+    return order[t["status"]], -t["early_score"]
+
+
+def data_as_of() -> date:
+    """Ziua colectării: cea mai nouă dată de modificare a fișierelor brute ale radarului (sau azi)."""
+    files = list(RAW.glob("radar_*.json")) if RAW.exists() else []
+    if not files:
+        return date.today()
+    return datetime.fromtimestamp(max(f.stat().st_mtime for f in files)).date()
+
+
+def main() -> None:
+    catalog = json.loads(CATALOG.read_text(encoding="utf-8"))
+    as_of = date.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 else data_as_of()
+    tracks = sorted((build_track(t, as_of) for t in catalog), key=sort_key)
+    OUT.parent.mkdir(parents=True, exist_ok=True)
+    body = json.dumps({"generated_at": datetime.now().isoformat(timespec="seconds"), "data_as_of": as_of.isoformat(),
+                       "tracks": tracks}, ensure_ascii=False, indent=2)
+    OUT.write_text(body + "\n", encoding="utf-8")
+    for t in tracks:
+        s = t.get("_sample", {})
+        print(f"{t['title'][:28]:28} {t['status']:8} alerte={','.join(a['type'] for a in t['alerts']) or '-':5} "
+              f"scor={t['early_score']:>3} z={t['anomaly_z']} sunete={t['sounds_count']:>2} clipuri={s.get('audience_clips', 0)}")
+    print(f"→ {OUT.relative_to(ROOT)} (date din {as_of})")
+
+
+if __name__ == "__main__":
+    main()

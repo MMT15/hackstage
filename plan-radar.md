@@ -28,16 +28,23 @@ Fiecare alertă are un **plan de acțiune pentru label** (`POST /plan`): ce sune
 | # | Ce | Cine | Cost Apify | Stare |
 |---|---|---|---|---|
 | 1 | Contract API draft: `/radar`, `/radar/{track_id}`, `/plan` + exemple `[EXEMPLU]` în mock (chei `_DRAFT ...`) | Pista A | – | ✅ |
-| 2 | Lista de piese Global Records (titlu, artist, an): catalog nou + hituri vechi pentru B | colegul | – | în lucru |
-| 3 | Backtest „Rampampam”: căutarea sunetelor (~$0.07) + 100 de clipuri pe sunetul principal (~$0.30) + Google Trends **Worldwide 1 ian – 31 dec 2021** (export de mână) + Wikipedia | Pista A + Matei (CSV) | ~$0.40 | așteaptă acordul și CSV-ul |
+| 2 | Lista de piese Global Records (titlu, artist, an): catalog nou + hituri vechi pentru B | colegul | – | ✅ 15 piese cu dată de lansare și sursă în `shared/catalog.json` (branch `radar-catalog`); de revăzut cu colegul |
+| 3 | Backtest „Rampampam”: căutarea sunetelor (~$0.07) + 100 de clipuri pe sunetul principal (~$0.30) + Google Trends **Worldwide 1 ian – 31 dec 2021** (export de mână) + Wikipedia | Pista A + Matei (CSV) | ~$0.40 | Wikipedia ✅ (`data/curbe/wikipedia_Rampampam.csv`; articolul există abia din 23 iul 2021, deci nu prinde vârful din iunie). Apify + Google Trends: așteaptă `APIFY_TOKEN` și CSV-ul |
 | 4 | Încă 1–2 piese GR virale în trecut pentru backtest (verificate în date, nu din memorie) | Pista A | ~$1 | – |
-| 5 | Căutarea sunetelor pentru toate piesele din catalog | Pista A | ~$1 | după pasul 2 |
-| 6 | Clipuri pentru ~6 sunete cu semnal | Pista A | ~$1.80 | după pasul 5 |
+| 5 | Căutarea sunetelor pentru toate piesele din catalog | Pista A | ~$1 | script gata: `colecteaza_radar.py sunete --run` (are nevoie de `APIFY_TOKEN`) |
+| 6 | Clipuri pentru ~6 sunete cu semnal | Pista A | ~$1.80 | script gata: `colecteaza_radar.py clipuri --run --max 6` |
 | 7 | Grup de control GR (piese care n-au explodat) | Pista A | ~$0.60 | – |
-| 8 | Codul radarului: sunetele fiecărei piese, ritmul normal + anomalii (ML), regulile A/B/C, filtrul pe limba română, endpoint-urile; verificarea în `scripts/verifica.sh`; cheile din mock devin `GET /radar` | Pista A | – | următorul |
-| 9 | Prompt nou: plan de acțiune pentru label (`/plan`, `/plan/stream`) | Pista A | cenți (API Claude) | – |
-| 10 | Pagina „Catalogul vostru” (insigne A/B/C, sunete oficiale/neoficiale) + pagina planului; scoatem formulările „preluăm trendul”; text mai mare (`font-size: 112.5%`) | colegul | – | pe mock |
+| 8 | Codul radarului: sunetele fiecărei piese, ritmul normal + anomalii (ML), regulile A/B/C, filtrul pe limba română, endpoint-urile; verificarea în `scripts/verifica.sh`; cheile din mock devin `GET /radar` | Pista A | – | ✅ `backend/pipeline/radar.py` + `backend/app/radar.py` + verificări în `verifica.sh` (testat pe date sintetice, nu încă pe date reale) |
+| 9 | Prompt nou: plan de acțiune pentru label (`/plan`, `/plan/stream`) | Pista A | cenți (API Claude) | ✅ `POST /plan`, `/plan/stream` (cache în `data/cache/plans/`); de generat cu cheia, după colectare |
+| 10 | Pagina „Catalogul vostru” (insigne A/B/C, sunete oficiale/neoficiale) + pagina planului; scoatem formulările „preluăm trendul”; text mai mare (`font-size: 112.5%`) | colegul | – | ✅ `/catalog` și `/catalog/[id]` (ritm normal, dovezi, sunete, plan), meniu, text 112,5%, metodologie |
 | 11 | Pitch nou în jurul A/B/C, cu backtest-ul GR ca dovadă; Q&A pentru ML, cloud, big data | amândoi | – | după 03:00 |
+
+## Cum rulezi radarul (după ce ai `APIFY_TOKEN` în `.env`)
+1. `python backend/pipeline/colecteaza_radar.py sunete` (arată costul) → apoi cu `--run`.
+2. `python backend/pipeline/colecteaza_radar.py clipuri --max 6` (arată ce sunete alege) → apoi cu `--run`.
+3. `python backend/pipeline/radar.py` → `data/processed/radar.json`.
+4. Cu API-ul pornit: `python scripts/regenereaza_mock.py`, apoi `bash scripts/verifica.sh`.
+5. Pe `/catalog/<piesă>` → „Generează planul” (cu `ANTHROPIC_API_KEY`; se salvează în cache pentru demo).
 
 ## Constrângeri
 - **Oprirea funcționalităților noi: 03:00.** Video de rezervă: 06:00. Predare: 09:30 (deadline 10:00).

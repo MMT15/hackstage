@@ -1,0 +1,191 @@
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { Suspense } from "react";
+import { ArrowLeft, ExternalLink } from "lucide-react";
+import { AiLabel } from "@/components/ai-label";
+import { PlanGenerator } from "@/components/plan-generator";
+import { AlertBadge, RadarStatusBadge } from "@/components/radar-badges";
+import { RadarRhythmChart } from "@/components/radar-rhythm-chart";
+import { ScoreRing } from "@/components/score-ring";
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
+import { Skeleton } from "@/components/ui/skeleton";
+import { ApiError, getRadarTrack } from "@/lib/api";
+import { BUCKET_LABEL, SOUND_KIND_LABEL, fmtCompact, fmtDate, fmtNumber } from "@/lib/format";
+import type { RadarDetail } from "@/lib/types";
+import { cn } from "@/lib/utils";
+
+export default function RadarTrackPage({ params }: PageProps<"/catalog/[id]">) {
+  return (
+    <Suspense fallback={<Skeleton className="h-96 w-full rounded-xl" />}>
+      <Content params={params} />
+    </Suspense>
+  );
+}
+
+async function Content({ params }: { params: Promise<{ id: string }> }) {
+  const { id } = await params;
+  let t: RadarDetail;
+  try {
+    t = await getRadarTrack(id);
+  } catch (e) {
+    if (e instanceof ApiError && e.status === 404) notFound();
+    throw e;
+  }
+  const empty = t.status === "no_data";
+
+  return (
+    <div className="flex flex-col gap-8">
+      <Link href="/catalog" className="flex w-fit items-center gap-1 text-sm text-muted-foreground hover:text-foreground">
+        <ArrowLeft className="size-4" /> Înapoi la catalog
+      </Link>
+
+      <header className="flex flex-wrap items-start justify-between gap-6">
+        <div className="flex flex-col gap-2">
+          <div className="flex flex-wrap items-center gap-2">
+            <RadarStatusBadge status={t.status} />
+            {t.alerts.map((a) => (
+              <AlertBadge key={a.type} alert={a} />
+            ))}
+          </div>
+          <h1 className="text-4xl font-semibold tracking-tight">{t.title}</h1>
+          <p className="text-muted-foreground">
+            {t.artist}
+            {t.year ? ` · ${t.year}` : ""}
+          </p>
+          {t.data_as_of && <p className="text-xs text-muted-foreground">Date colectate pe {fmtDate(t.data_as_of)}</p>}
+        </div>
+        {!empty && (
+          <div className="flex items-center gap-4">
+            <div className="text-right text-xs text-muted-foreground">
+              <div>Scor early</div>
+              <div>ultimele 2 săptămâni</div>
+            </div>
+            <ScoreRing score={t.early_score} size={96} />
+          </div>
+        )}
+      </header>
+
+      {empty ? (
+        <Card>
+          <CardContent className="py-8 text-center text-muted-foreground">
+            Nu avem încă sunetele acestei piese. Se colectează cu{" "}
+            <code className="font-mono text-xs">backend/pipeline/colecteaza_radar.py</code>.
+          </CardContent>
+        </Card>
+      ) : (
+        <>
+          {t.explanation && (
+            <Card>
+              <CardHeader className="flex-row items-center justify-between">
+                <CardTitle>Ce se întâmplă cu piesa</CardTitle>
+                <AiLabel />
+              </CardHeader>
+              <CardContent>{t.explanation}</CardContent>
+            </Card>
+          )}
+
+          <Card>
+            <CardHeader>
+              <CardTitle>Clipuri pe săptămână față de ritmul normal</CardTitle>
+              <CardDescription>
+                Modelul învață din săptămânile anterioare câte clipuri sunt normale pentru piesa asta (linia) și
+                semnalează abaterile mari. Ultima anomalie:{" "}
+                <span className="font-mono text-foreground">{t.anomaly_z != null ? `z = ${t.anomaly_z.toFixed(1)}` : "—"}</span>
+              </CardDescription>
+            </CardHeader>
+            <CardContent>
+              <RadarRhythmChart data={t.timeline} />
+            </CardContent>
+          </Card>
+
+          <div className="grid gap-6 lg:grid-cols-2">
+            <Card>
+              <CardHeader>
+                <CardTitle>Dovezile</CardTitle>
+                <CardDescription>De ce a apărut (sau nu) alerta</CardDescription>
+              </CardHeader>
+              <CardContent className="flex flex-col gap-3">
+                {t.signals.length === 0 && <p className="text-sm text-muted-foreground">Niciun semnal neobișnuit.</p>}
+                {t.signals.map((s) => (
+                  <div key={s.key} className="rounded-lg bg-muted/50 p-3">
+                    <div className="flex items-baseline justify-between gap-2">
+                      <span className="font-medium">{s.label}</span>
+                      <span className="text-xs text-muted-foreground">{fmtDate(s.date)}</span>
+                    </div>
+                    <p className="font-mono text-sm text-radar">{s.value}</p>
+                  </div>
+                ))}
+              </CardContent>
+            </Card>
+
+            <Card>
+              <CardHeader>
+                <CardTitle>Sunetele piesei</CardTitle>
+                <CardDescription>Oficiale și neoficiale; „recente” = ultimele 2 săptămâni, din eșantion</CardDescription>
+              </CardHeader>
+              <CardContent>
+                <table className="w-full text-sm">
+                  <thead className="text-left text-xs text-muted-foreground">
+                    <tr>
+                      <th className="pb-2 font-normal">Sunet</th>
+                      <th className="pb-2 text-right font-normal">Total</th>
+                      <th className="pb-2 text-right font-normal">Recente</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {t.sounds.map((s) => (
+                      <tr key={s.sound_id} className="border-t">
+                        <td className="py-2 pr-2">
+                          <div className="font-medium">{s.title}</div>
+                          <div className="text-xs text-muted-foreground">
+                            <span className={cn(s.is_official ? "text-radar" : "text-gold")}>
+                              {s.is_official ? "Oficial" : "Neoficial"}
+                            </span>{" "}
+                            · {SOUND_KIND_LABEL[s.kind]} · {s.author}
+                            {s.created_date && ` · din ${fmtDate(s.created_date)}`}
+                          </div>
+                        </td>
+                        <td className="py-2 text-right font-mono tabular-nums">{s.videos != null ? fmtCompact(s.videos) : "—"}</td>
+                        <td className="py-2 text-right font-mono tabular-nums">{s.recent_clips}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </CardContent>
+            </Card>
+          </div>
+
+          {t.example_posts.length > 0 && (
+            <Card>
+              <CardHeader>
+                <CardTitle>Clipuri recente</CardTitle>
+                <CardDescription>Fără username-uri (GDPR); TikTok afișează autorul în pagina lui</CardDescription>
+              </CardHeader>
+              <CardContent className="grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
+                {t.example_posts.map((p) => (
+                  <a
+                    key={p.post_id}
+                    href={p.url}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="flex items-center justify-between rounded-lg border p-3 text-sm hover:border-radar/40"
+                  >
+                    <span>
+                      <span className="font-mono">{fmtNumber(p.views)}</span> views
+                      <span className="block text-xs text-muted-foreground">
+                        {fmtDate(p.created_date)} · {BUCKET_LABEL[p.creator_bucket as keyof typeof BUCKET_LABEL] ?? "—"}
+                      </span>
+                    </span>
+                    <ExternalLink className="size-4 text-muted-foreground" />
+                  </a>
+                ))}
+              </CardContent>
+            </Card>
+          )}
+        </>
+      )}
+
+      <PlanGenerator trackId={t.track_id} disabled={empty} />
+    </div>
+  );
+}

@@ -139,6 +139,7 @@
   }
   html {
     @apply font-sans;
+    font-size: 112.5%; /* text mai mare, se citește din sală (plan-radar.md, pasul 10) */
   }
 }
 /* Animațiile radarului (components/radar-sweep.tsx).

@@ -5,6 +5,16 @@ Nu redeschidem o decizie decât dacă echipa cere explicit.
 
 ## 2026-12-12
 
+### D20. Regulile radarului (fixate înainte de date) și catalogul extins la 15 piese
+- **Ritmul normal (ML):** rată Poisson per piesă, medie mobilă exponențială (α = 0,3) învățată doar din săptămânile anterioare; anomalie = scor z. Primele 4 săptămâni doar învață.
+- **Alerte, pe ultimele 2 săptămâni, minim 5 clipuri recente:** A = piesă lansată în ultimii 2 ani (după `release_date`) cu scor early ≥ 60; B = piesă mai veche de 2 ani cu z ≥ 3; C = un sunet neoficial are mai multe clipuri recente decât toate sunetele oficiale.
+- **Scorul early al radarului:** creator mic cu views mari 30% (sub 10k followeri, ≥ 100k views), accelerare 25%, anomalie 30%, parte pe sunete neoficiale 15%.
+- **Public RO:** clipuri cu descriere în română (diacritice sau ≥ 2 cuvinte românești frecvente).
+- **GDPR:** titlurile „original sound - <user>” devin „original sound (fan)”, autorul neoficial devine „fan (anonim)”.
+- **Catalog:** 15 piese Global Records, fiecare cu dată de lansare și sursă (Apple Music / Shazam / Wikipedia): 6 existente (an corectat la „Nu te mai aștept”: 2023), 4 noi din 2025 și 5 hituri vechi pentru B (Rampampam, Up, Flashbacks, Sub pielea mea, Shot a friend). „I'll Be Waiting” e marcată de verificat (posibil retrasă).
+**Motiv:** regula trebuie fixată înainte să vedem datele, ca alertele să nu fie „reglate după rezultat”; pragurile sunt alese simplu, ușor de explicat la Q&A.
+
+
 ### D19. „Radarul catalogului”: doar piese Global Records, cu toate sunetele lor
 Radarul urmărește piesele Global Records (noi și vechi) și toate sunetele lor de pe TikTok (oficiale, sped-up/remix, „original sound” de la fani) și dă trei tipuri de alertă: **A** piesă nouă care pornește, **B** piesă veche redescoperită, **C** versiunea neoficială preia trendul. Fiecare alertă vine cu dovezile și cu un plan de acțiune pentru label (`POST /plan`). Backtest-ul se reface pe piese Global Records virale în trecut (candidat verificat: Minelli – „Rampampam”, 2021). Datele se colectează înainte de demo; fără analiză live pe scenă.
 **Motiv:** feedback-ul juriului: nu mai „mutăm” piese GR peste sunetele altora (pe TikTok trendul este sunetul). Rămâne în tema înscrisă (D18): anticipăm ce devine viral, cu ML (ritmul normal învățat + anomalii).

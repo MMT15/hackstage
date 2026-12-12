@@ -186,13 +186,15 @@ Același input (și `?fresh=true`). Răspunsul e `text/event-stream`:
 
 ---
 
-# Radarul catalogului (D19): DRAFT, în lucru pe Pista A
+# Radarul catalogului (D19)
+
+> Status: **implementat** (branch `radar-catalog`): `backend/app/radar.py` (API), `backend/pipeline/radar.py` (calcul),
+> `backend/pipeline/colecteaza_radar.py` (colectare Apify). Regulile exacte: `frontend/src/app/metodologie` și docstring-ul din `radar.py`.
 
 Radarul urmărește **doar piese Global Records** (din `shared/catalog.json`), cu **toate sunetele lor** de pe TikTok
 (oficiale, sped-up/remix, „original sound” urcat de fani). Nu mai „mutăm” piese peste trendurile altora.
-Până e gata backend-ul, exemplele sunt în `shared/mock_trends.json` sub cheile `_DRAFT ...`
-(cheile cu `_` nu sunt comparate cu API-ul). **Valorile din draft sunt inventate, marcate `[EXEMPLU]`: nu ajung pe slide-uri.**
-Când endpoint-ul e gata, cheia devine `GET /radar` etc. și se compară automat cu API-ul.
+Mock-ul (`GET /radar`, `GET /radar/track-1`) e copia exactă a API-ului și se compară automat în `verifica.sh`.
+Exemplul `POST /plan` din mock e inventat, marcat `[EXEMPLU]`: nu ajunge pe slide-uri.
 
 Tipuri de alertă (aceeași regulă pentru toate piesele, fără reglaj după rezultat):
 - `"A"` **piesă nouă care pornește**: lansată în ultimii ~2 ani; scorul early trece pragul în ultimele 2 săptămâni.
@@ -224,7 +226,9 @@ Lista pieselor din catalog, sortată: întâi cele cu alertă, apoi după `early
 - `alerts`: listă (o piesă poate avea și A, și C); goală dacă nu e alertă.
 - `anomaly_z`: cât de neobișnuită e ultima săptămână față de ritmul normal al piesei (abateri standard), sau `null`.
 - `unofficial_share`: ce parte din clipuri sunt pe sunete neoficiale (0–1).
-- `data_as_of`: ziua colectării. Datele **nu** sunt live; le colectăm înainte de demo.
+- `data_as_of`: ziua colectării. Datele **nu** sunt live; le colectăm înainte de demo. `null` dacă piesa nu are încă date.
+- `year`: anul lansării, din catalog (catalogul are și `release_date`, folosit pentru „nouă” / „veche”).
+- Fără `data/processed/radar.json`, toate piesele din catalog apar cu `status: "no_data"` (nimic inventat).
 
 ## `GET /radar/{track_id}`
 Toate câmpurile din `GET /radar`, plus:
@@ -274,3 +278,6 @@ Cerere: `{"track_id": "track-1"}` (`?fresh=true` generează din nou). Stream-ul 
 ```
 - `actions[].who`: `"label" | "artist" | "marketing"`.
 - Erorile sunt ca la `/brief`: 404 piesă inexistentă, 502 AI indisponibil și fără cache.
+- **409** dacă piesa are `status: "no_data"` (nu generăm plan fără date) și nu există plan în cache.
+- Stream: la final `data: {"done": true, "plan": {…}}` (cheia e `plan`, nu `brief`).
+- Cache: `data/cache/plans/{track_id}.json`, valid doar pentru aceleași date (`data_as_of`) și aceleași alerte.

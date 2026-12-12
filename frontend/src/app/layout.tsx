@@ -17,7 +17,7 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "Trend Radar",
-  description: "Prinde trendurile de pe TikTok înainte să explodeze.",
+  description: "Care dintre piesele voastre a început deja să fie un trend pe TikTok.",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

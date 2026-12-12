@@ -1,5 +1,5 @@
 {
-  "_comment": "Mock = răspunsurile reale ale API-ului (regenerat din data/processed/trends.json). GET /catalog și POST /brief rămân exemple până la implementare.",
+  "_comment": "Mock = răspunsurile reale ale API-ului (regenerat cu scripts/regenereaza_mock.py). GET /catalog, POST /brief și POST /plan sunt exemple ([EXEMPLU] la plan). GET /radar: fără date colectate, toate piesele au status no_data.",
   "GET /trends": [
     {
       "id": "pretty-little-baby",
@@ -785,7 +785,11 @@
       "genre": "pop, baladă",
       "mood": "romantic, melancolic",
       "bpm": null,
-      "youtube_url": null
+      "youtube_url": null,
+      "year": 2025,
+      "release_date": "2025-02-14",
+      "source": "https://www.shazam.com/en-us/song/1795745292/sc483-nu-uic89bi-cc3a2t-te-am-iubit",
+      "region": "RO"
     },
     {
       "id": "track-2",
@@ -794,7 +798,12 @@
       "genre": "dance",
       "mood": null,
       "bpm": null,
-      "youtube_url": null
+      "youtube_url": null,
+      "year": 2025,
+      "release_date": "2025-05-16",
+      "source": "https://balkanika.tv/inna-and-r3habs-new-collaboration-ill-be-waiting-is-already-garnering-global-buzz/",
+      "region": "RO",
+      "note": "Label și dată doar din fragmente de căutare (Apple Music 404); posibil retrasă de pe platforme: de verificat."
     },
     {
       "id": "track-3",
@@ -803,18 +812,25 @@
       "genre": "afro house",
       "mood": null,
       "bpm": null,
-      "youtube_url": null
+      "youtube_url": null,
+      "year": 2025,
+      "release_date": "2025-07-18",
+      "source": "https://www.shazam.com/song/1820171590/mayana",
+      "region": "RO"
     },
     {
       "id": "track-4",
       "title": "Nu te mai aștept",
       "artist": "Alina Eremia",
-      "year": 2024,
+      "year": 2023,
       "genre": "pop",
       "mood": null,
       "bpm": null,
       "youtube_url": null,
-      "note": "#1 TV România 2024 (Media Forest, de reverificat). Artistă numită ca Global Records în MBW (feb 2026)."
+      "note": "Lansată 22 nov 2023 (nu 2024): ℗ 2023 Global Records.",
+      "release_date": "2023-11-22",
+      "source": "https://music.apple.com/us/album/nu-te-mai-a%C8%99tept-single/1716065314",
+      "region": "RO"
     },
     {
       "id": "track-5",
@@ -825,7 +841,10 @@
       "mood": null,
       "bpm": null,
       "youtube_url": null,
-      "note": "#1 radio România 2 săptămâni în 2024 (Media Forest). Artistă numită ca Global Records în MBW (feb 2026)."
+      "note": "#1 radio România 2 săptămâni în 2024 (Media Forest). Artistă numită ca Global Records în MBW (feb 2026).",
+      "release_date": "2024-05-24",
+      "source": "https://music.apple.com/be/album/dudadu-single/1744490210",
+      "region": "RO"
     },
     {
       "id": "track-6",
@@ -836,7 +855,135 @@
       "mood": null,
       "bpm": null,
       "youtube_url": null,
-      "note": "#1 radio România 4 săptămâni în 2023 (Media Forest). Holy Molly e numită ca Global Records în MBW; ADI neconfirmat."
+      "note": "#1 radio România 4 săptămâni în 2023 (Media Forest). Holy Molly e numită ca Global Records în MBW; ADI neconfirmat.",
+      "release_date": "2023-08-11",
+      "source": "https://music.apple.com/us/album/totul-meu-single/1701175999",
+      "region": "RO"
+    },
+    {
+      "id": "track-7",
+      "title": "Cel mai fericit de pe pământ",
+      "artist": "rareș",
+      "year": 2025,
+      "release_date": "2025-04-09",
+      "genre": null,
+      "mood": null,
+      "bpm": null,
+      "youtube_url": null,
+      "region": "RO",
+      "source": "https://music.apple.com/us/album/cel-mai-fericit-de-pe-p%C7%8Em%C3%A2nt-single/1806274955",
+      "note": "#1 cea mai difuzată piesă la radio în România în 2025 (Media Forest, via G4Media)."
+    },
+    {
+      "id": "track-8",
+      "title": "Îmi place când",
+      "artist": "Lazy Ed & Mario",
+      "year": 2025,
+      "release_date": "2025-05-30",
+      "genre": null,
+      "mood": null,
+      "bpm": null,
+      "youtube_url": null,
+      "region": "RO",
+      "source": "https://music.apple.com/us/album/%C3%AEmi-place-c%C3%A2nd-from-situationship-the-movie-single/1817395224",
+      "note": "Din filmul „Situationship”. #8 radio România 2025."
+    },
+    {
+      "id": "track-9",
+      "title": "HORA",
+      "artist": "Irina Rimes & Jerry Heil",
+      "year": 2025,
+      "release_date": "2025-11-21",
+      "genre": null,
+      "mood": null,
+      "bpm": null,
+      "youtube_url": null,
+      "region": "RO",
+      "source": "https://music.apple.com/us/album/hora-single/1851421273"
+    },
+    {
+      "id": "track-10",
+      "title": "Talk To You Later",
+      "artist": "Holy Molly",
+      "year": 2025,
+      "release_date": "2025-07-04",
+      "genre": null,
+      "mood": null,
+      "bpm": null,
+      "youtube_url": null,
+      "region": "RO",
+      "source": "https://www.shazam.com/song/1820308858/talk-to-you-later",
+      "note": "Creator Records / Global Records."
+    },
+    {
+      "id": "track-11",
+      "title": "Rampampam",
+      "artist": "Minelli",
+      "year": 2021,
+      "release_date": "2021-03-18",
+      "genre": null,
+      "mood": null,
+      "bpm": null,
+      "youtube_url": null,
+      "region": "RO",
+      "source": "https://en.wikipedia.org/wiki/Rampampam",
+      "note": "Backtest (D19): #DoTheRampampam pe TikTok în iun 2021; #1 Rusia, Bulgaria, Cehia, Ungaria, Lituania."
+    },
+    {
+      "id": "track-12",
+      "title": "Up",
+      "artist": "INNA",
+      "year": 2021,
+      "release_date": "2021-10-22",
+      "genre": null,
+      "mood": null,
+      "bpm": null,
+      "youtube_url": null,
+      "region": "RO",
+      "source": "https://en.wikipedia.org/wiki/Up_(Inna_song)",
+      "note": "Virală pe TikTok; #1 România, Polonia, Rusia, Bulgaria."
+    },
+    {
+      "id": "track-13",
+      "title": "Flashbacks",
+      "artist": "INNA",
+      "year": 2020,
+      "release_date": "2020-11-27",
+      "genre": null,
+      "mood": null,
+      "bpm": null,
+      "youtube_url": null,
+      "region": "RO",
+      "source": "https://en.wikipedia.org/wiki/Flashbacks_(Inna_song)",
+      "note": "#1 radio România 2021 (Media Forest)."
+    },
+    {
+      "id": "track-14",
+      "title": "Sub pielea mea",
+      "artist": "Carla's Dreams",
+      "year": 2016,
+      "release_date": "2016-01-20",
+      "genre": null,
+      "mood": null,
+      "bpm": null,
+      "youtube_url": null,
+      "region": "RO",
+      "source": "https://en.wikipedia.org/wiki/Sub_pielea_mea",
+      "note": "#1 România și Rusia."
+    },
+    {
+      "id": "track-15",
+      "title": "Shot a friend",
+      "artist": "Holy Molly",
+      "year": 2021,
+      "release_date": "2021-11-05",
+      "genre": null,
+      "mood": null,
+      "bpm": null,
+      "youtube_url": null,
+      "region": "RO",
+      "source": "https://music.apple.com/us/album/shot-a-friend-single/1590405002",
+      "note": "#1 Rusia și Ucraina, #2 Polonia."
     }
   ],
   "GET /control": [
@@ -890,111 +1037,254 @@
     "generated_by_ai": true,
     "cached": true
   },
-  "_DRAFT GET /radar": [
+  "GET /radar": [
     {
       "track_id": "track-1",
-      "title": "[EXEMPLU] Titlu piesă",
-      "artist": "[EXEMPLU] Artist",
+      "title": "Să nu uiți cât te-am iubit",
+      "artist": "Irina Rimes",
+      "year": 2025,
+      "status": "no_data",
+      "alerts": [],
+      "early_score": 0,
+      "anomaly_z": null,
+      "sounds_count": 0,
+      "total_videos": 0,
+      "unofficial_share": null,
+      "sparkline": [],
+      "data_as_of": null
+    },
+    {
+      "track_id": "track-2",
+      "title": "I'll Be Waiting",
+      "artist": "INNA & R3HAB",
+      "year": 2025,
+      "status": "no_data",
+      "alerts": [],
+      "early_score": 0,
+      "anomaly_z": null,
+      "sounds_count": 0,
+      "total_videos": 0,
+      "unofficial_share": null,
+      "sparkline": [],
+      "data_as_of": null
+    },
+    {
+      "track_id": "track-3",
+      "title": "Mayana",
+      "artist": "INNA & MoBlack",
+      "year": 2025,
+      "status": "no_data",
+      "alerts": [],
+      "early_score": 0,
+      "anomaly_z": null,
+      "sounds_count": 0,
+      "total_videos": 0,
+      "unofficial_share": null,
+      "sparkline": [],
+      "data_as_of": null
+    },
+    {
+      "track_id": "track-4",
+      "title": "Nu te mai aștept",
+      "artist": "Alina Eremia",
+      "year": 2023,
+      "status": "no_data",
+      "alerts": [],
+      "early_score": 0,
+      "anomaly_z": null,
+      "sounds_count": 0,
+      "total_videos": 0,
+      "unofficial_share": null,
+      "sparkline": [],
+      "data_as_of": null
+    },
+    {
+      "track_id": "track-5",
+      "title": "Dudadu",
+      "artist": "Irina Rimes",
       "year": 2024,
-      "status": "alert",
-      "alerts": [
-        {
-          "type": "C",
-          "label": "Versiunea neoficială preia trendul",
-          "date": "2026-12-07"
-        }
-      ],
-      "early_score": 64,
-      "anomaly_z": 3.1,
-      "sounds_count": 5,
-      "total_videos": 182000,
-      "unofficial_share": 0.71,
-      "sparkline": [
-        {
-          "date": "2026-11-23",
-          "value": 2
-        },
-        {
-          "date": "2026-11-30",
-          "value": 9
-        }
-      ],
-      "data_as_of": "2026-12-12"
+      "status": "no_data",
+      "alerts": [],
+      "early_score": 0,
+      "anomaly_z": null,
+      "sounds_count": 0,
+      "total_videos": 0,
+      "unofficial_share": null,
+      "sparkline": [],
+      "data_as_of": null
+    },
+    {
+      "track_id": "track-6",
+      "title": "Totul meu",
+      "artist": "ADI feat. Holy Molly",
+      "year": 2023,
+      "status": "no_data",
+      "alerts": [],
+      "early_score": 0,
+      "anomaly_z": null,
+      "sounds_count": 0,
+      "total_videos": 0,
+      "unofficial_share": null,
+      "sparkline": [],
+      "data_as_of": null
+    },
+    {
+      "track_id": "track-7",
+      "title": "Cel mai fericit de pe pământ",
+      "artist": "rareș",
+      "year": 2025,
+      "status": "no_data",
+      "alerts": [],
+      "early_score": 0,
+      "anomaly_z": null,
+      "sounds_count": 0,
+      "total_videos": 0,
+      "unofficial_share": null,
+      "sparkline": [],
+      "data_as_of": null
+    },
+    {
+      "track_id": "track-8",
+      "title": "Îmi place când",
+      "artist": "Lazy Ed & Mario",
+      "year": 2025,
+      "status": "no_data",
+      "alerts": [],
+      "early_score": 0,
+      "anomaly_z": null,
+      "sounds_count": 0,
+      "total_videos": 0,
+      "unofficial_share": null,
+      "sparkline": [],
+      "data_as_of": null
+    },
+    {
+      "track_id": "track-9",
+      "title": "HORA",
+      "artist": "Irina Rimes & Jerry Heil",
+      "year": 2025,
+      "status": "no_data",
+      "alerts": [],
+      "early_score": 0,
+      "anomaly_z": null,
+      "sounds_count": 0,
+      "total_videos": 0,
+      "unofficial_share": null,
+      "sparkline": [],
+      "data_as_of": null
+    },
+    {
+      "track_id": "track-10",
+      "title": "Talk To You Later",
+      "artist": "Holy Molly",
+      "year": 2025,
+      "status": "no_data",
+      "alerts": [],
+      "early_score": 0,
+      "anomaly_z": null,
+      "sounds_count": 0,
+      "total_videos": 0,
+      "unofficial_share": null,
+      "sparkline": [],
+      "data_as_of": null
+    },
+    {
+      "track_id": "track-11",
+      "title": "Rampampam",
+      "artist": "Minelli",
+      "year": 2021,
+      "status": "no_data",
+      "alerts": [],
+      "early_score": 0,
+      "anomaly_z": null,
+      "sounds_count": 0,
+      "total_videos": 0,
+      "unofficial_share": null,
+      "sparkline": [],
+      "data_as_of": null
+    },
+    {
+      "track_id": "track-12",
+      "title": "Up",
+      "artist": "INNA",
+      "year": 2021,
+      "status": "no_data",
+      "alerts": [],
+      "early_score": 0,
+      "anomaly_z": null,
+      "sounds_count": 0,
+      "total_videos": 0,
+      "unofficial_share": null,
+      "sparkline": [],
+      "data_as_of": null
+    },
+    {
+      "track_id": "track-13",
+      "title": "Flashbacks",
+      "artist": "INNA",
+      "year": 2020,
+      "status": "no_data",
+      "alerts": [],
+      "early_score": 0,
+      "anomaly_z": null,
+      "sounds_count": 0,
+      "total_videos": 0,
+      "unofficial_share": null,
+      "sparkline": [],
+      "data_as_of": null
+    },
+    {
+      "track_id": "track-14",
+      "title": "Sub pielea mea",
+      "artist": "Carla's Dreams",
+      "year": 2016,
+      "status": "no_data",
+      "alerts": [],
+      "early_score": 0,
+      "anomaly_z": null,
+      "sounds_count": 0,
+      "total_videos": 0,
+      "unofficial_share": null,
+      "sparkline": [],
+      "data_as_of": null
+    },
+    {
+      "track_id": "track-15",
+      "title": "Shot a friend",
+      "artist": "Holy Molly",
+      "year": 2021,
+      "status": "no_data",
+      "alerts": [],
+      "early_score": 0,
+      "anomaly_z": null,
+      "sounds_count": 0,
+      "total_videos": 0,
+      "unofficial_share": null,
+      "sparkline": [],
+      "data_as_of": null
     }
   ],
-  "_DRAFT GET /radar/track-1": {
+  "GET /radar/track-1": {
     "track_id": "track-1",
-    "title": "[EXEMPLU] Titlu piesă",
-    "artist": "[EXEMPLU] Artist",
-    "year": 2024,
-    "status": "alert",
-    "alerts": [
-      {
-        "type": "C",
-        "label": "Versiunea neoficială preia trendul",
-        "date": "2026-12-07"
-      }
-    ],
-    "early_score": 64,
-    "anomaly_z": 3.1,
-    "sounds_count": 5,
-    "total_videos": 182000,
-    "unofficial_share": 0.71,
-    "sparkline": [
-      {
-        "date": "2026-11-23",
-        "value": 2
-      },
-      {
-        "date": "2026-11-30",
-        "value": 9
-      }
-    ],
-    "data_as_of": "2026-12-12",
-    "explanation": "Ce se întâmplă cu piesa (generat cu AI) sau null.",
-    "sounds": [
-      {
-        "sound_id": "7...",
-        "title": "[EXEMPLU] Titlu (sped up)",
-        "author": "[EXEMPLU] fan",
-        "kind": "original_sound",
-        "is_official": false,
-        "created_date": "2026-11-20",
-        "videos": 130000,
-        "recent_clips": 14
-      }
-    ],
-    "timeline": [
-      {
-        "week": "2026-11-30",
-        "clips": 9,
-        "small_creator_clips": 6,
-        "clip_views": 4100000,
-        "expected_clips": 2.0,
-        "anomaly_z": 3.1,
-        "early_score": 64
-      }
-    ],
-    "signals": [
-      {
-        "key": "unofficial_overtakes",
-        "label": "Sunetul neoficial crește mai repede",
-        "value": "14 clipuri noi vs. 3 pe oficial",
-        "date": "2026-12-07",
-        "weight": 0.3
-      }
-    ],
-    "example_posts": [
-      {
-        "post_id": "7...",
-        "url": "https://www.tiktok.com/@x/video/7...",
-        "created_date": "2026-12-05",
-        "views": 1200000,
-        "creator_bucket": "<10k"
-      }
-    ]
+    "title": "Să nu uiți cât te-am iubit",
+    "artist": "Irina Rimes",
+    "year": 2025,
+    "status": "no_data",
+    "alerts": [],
+    "early_score": 0,
+    "anomaly_z": null,
+    "sounds_count": 0,
+    "total_videos": 0,
+    "unofficial_share": null,
+    "sparkline": [],
+    "data_as_of": null,
+    "explanation": null,
+    "sounds": [],
+    "timeline": [],
+    "signals": [],
+    "example_posts": []
   },
-  "_DRAFT POST /plan": {
+  "POST /plan": {
     "track_id": "track-1",
     "headline": "[EXEMPLU] Fanii au mutat piesa pe un sunet sped-up: urcați versiunea oficială acum.",
     "situation": "Ce arată datele, cu cifrele din radar (fără cifre inventate).",
