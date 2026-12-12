@@ -1,11 +1,29 @@
 [
   {
     "id": "track-1",
-    "title": "[MOCK] Piesa 1",
-    "artist": "[MOCK] Artist Global Records",
-    "genre": "dance-pop",
-    "mood": "energic, de vară",
-    "bpm": 124,
+    "title": "Să nu uiți cât te-am iubit",
+    "artist": "Irina Rimes",
+    "genre": "pop, baladă",
+    "mood": "romantic, melancolic",
+    "bpm": null,
+    "youtube_url": null
+  },
+  {
+    "id": "track-2",
+    "title": "I'll Be Waiting",
+    "artist": "INNA & R3HAB",
+    "genre": "dance",
+    "mood": null,
+    "bpm": null,
+    "youtube_url": null
+  },
+  {
+    "id": "track-3",
+    "title": "Mayana",
+    "artist": "INNA & MoBlack",
+    "genre": "afro house",
+    "mood": null,
+    "bpm": null,
     "youtube_url": null
   }
 ]

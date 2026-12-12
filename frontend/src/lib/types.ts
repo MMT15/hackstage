@@ -109,8 +109,8 @@ export interface Track {
   title: string;
   artist: string;
   genre: string;
-  mood: string;
-  bpm: number;
+  mood: string | null; // gol dacă nu e sigur: AI-ul primește exact ce scriem
+  bpm: number | null;
   youtube_url: string | null;
 }
 
