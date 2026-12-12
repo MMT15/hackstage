@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { Suspense } from "react";
 import { FadeIn } from "@/components/fade-in";
 import { RadarSweep, type RadarBlip } from "@/components/radar-sweep";
@@ -34,6 +35,12 @@ async function Dashboard() {
             Urmărim accelerația pe TikTok, nu volumul: creatori mici cu milioane de views, sunete vechi
             redescoperite și clipuri virale care se înmulțesc de la o săptămână la alta.
           </p>
+          <Link
+            href="/catalog"
+            className="w-fit rounded-full border border-radar/40 bg-radar/10 px-4 py-1.5 text-sm text-radar hover:bg-radar/20"
+          >
+            Nou: Radarul catalogului Global Records (TikTok + Spotify România) →
+          </Link>
           <dl className="flex flex-wrap gap-8 pt-2">
             <Kpi label="Trenduri urmărite" value={String(trends.length)} />
             <div>

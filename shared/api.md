@@ -255,9 +255,15 @@ Toate câmpurile din `GET /radar`, plus:
 - `recent_window` (D21, sau `null`): cele mai noi clipuri găsite la căutarea piesei (sortare „Latest”).
   `{"clips", "official_clips", "unofficial_clips", "window_days": 14, "searched", "ro_share"}`: clipurile din ultimele 14 zile
   care țin sigur de piesă. Când există, alerta C se calculează pe ea (oficial vs. neoficial, în același eșantion); A/B rămân pe istoric.
+- `charts` (D23, sau `null`; și în `GET /radar`): `{"spotify_ro": {"pos", "pos_change", "days", "peak", "streams", "streams_change",
+  "streams_7d", "streams_7d_change", "growth_7d", "total", "spotify_id", "label", "weekly"}}` din topul zilnic Spotify România (kworb.net).
+- `alerts[].source`: `"tiktok"` sau `"spotify_ro"`. `discovered` (și în listă): `"spotify_ro"` dacă piesa a intrat automat în catalog.
 - `sounds[].kind`: ca la `/trends/{id}`. `is_official`: sunet urcat de artist/label. `recent_clips`: clipuri în ultimele 2 săptămâni (din eșantion).
 - `timeline[].expected_clips`: ritmul normal învățat (ML) pentru săptămâna respectivă; `anomaly_z`: abaterea față de el.
 - `example_posts`: fără username (GDPR), ca la `/trends/{id}`.
+
+## `GET /plan/{track_id}`
+Planul deja generat (din `data/cache/plans/`), fără apel la AI; 404 dacă nu există pentru datele curente. Folosit de pagina `/raport`.
 
 ## `POST /plan` și `POST /plan/stream`
 Planul de acțiune pentru label, pe o piesă din radar (înlocuiește brief-ul „trend + piesă”).

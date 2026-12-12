@@ -39,7 +39,15 @@ Fiecare alertă are un **plan de acțiune pentru label** (`POST /plan`): ce sune
 | 10 | Pagina „Catalogul vostru” (insigne A/B/C, sunete oficiale/neoficiale) + pagina planului; scoatem formulările „preluăm trendul”; text mai mare (`font-size: 112.5%`) | colegul | – | ✅ `/catalog` și `/catalog/[id]` (ritm normal, dovezi, sunete, plan), meniu, text 112,5%, metodologie |
 | 11 | Pitch nou în jurul A/B/C, cu backtest-ul GR ca dovadă; Q&A pentru ML, cloud, big data | amândoi | – | după 03:00 |
 
+## Extindere 13 dec (D23): semnalul cross-platform și descoperirea automată
+- `backend/pipeline/topuri.py`: topul zilnic Spotify România (kworb.net) + label verificat din linia ℗ (iTunes) + istoricul streamurilor. Gratuit.
+- `backend/pipeline/descopera.py`: piesele GR din top intră singure în catalog („descoperită automat”).
+- Alerte A/B și din Spotify RO (creștere săptămână/săptămână ≥ 20% pe ferestre complete). Prima alertă reală: **„Papaya” (Babasha), A, +29%**.
+- Pagini noi: tabelul „Ce urcă acum în România” și filtre în `/catalog`, panoul Spotify cu grafic pe pagina piesei, `/raport` (raportul săptămânii, se salvează ca PDF).
+- Mai multe conturi Apify: `APIFY_TOKEN_2`, `APIFY_TOKEN_3` în `.env`, alese cu `APIFY_ACCOUNT=2` / `3`.
+
 ## Cum rulezi radarul (după ce ai `APIFY_TOKEN` în `.env`)
+0. `python backend/pipeline/topuri.py` (topul Spotify RO, ~10 min prima dată) și `python backend/pipeline/descopera.py`.
 1. `python backend/pipeline/colecteaza_radar.py sunete` (arată costul) → apoi cu `--run`.
 2. `python backend/pipeline/colecteaza_radar.py clipuri --max 6` (arată ce sunete alege) → apoi cu `--run`.
 3. `python backend/pipeline/radar.py` → `data/processed/radar.json`.

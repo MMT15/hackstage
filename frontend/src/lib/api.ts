@@ -8,6 +8,7 @@ import type {
   Backtest,
   Brief,
   BriefRequest,
+  ActionPlan,
   ControlResult,
   RadarDetail,
   RadarSummary,
@@ -118,6 +119,16 @@ export async function getControls(): Promise<ControlResult[]> {
 export async function getRadar(): Promise<RadarSummary[]> {
   if (USING_MOCK) return (M["GET /radar"] as RadarSummary[] | undefined) ?? [];
   return get<RadarSummary[]>("/radar");
+}
+
+/** Planul deja generat pentru o piesă (cache), sau null. Nu apelează AI-ul. */
+export async function getCachedPlan(id: string): Promise<ActionPlan | null> {
+  if (USING_MOCK) return null;
+  try {
+    return await get<ActionPlan>(`/plan/${encodeURIComponent(id)}`);
+  } catch {
+    return null;
+  }
 }
 
 export async function getRadarTrack(id: string): Promise<RadarDetail> {

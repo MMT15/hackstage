@@ -4,8 +4,9 @@ import { Suspense } from "react";
 import { ArrowLeft, ExternalLink } from "lucide-react";
 import { AiLabel } from "@/components/ai-label";
 import { PlanGenerator } from "@/components/plan-generator";
-import { AlertBadge, RadarStatusBadge } from "@/components/radar-badges";
+import { AlertBadge, RadarStatusBadge, SpotifyBadge } from "@/components/radar-badges";
 import { RadarRhythmChart } from "@/components/radar-rhythm-chart";
+import { StreamsChart } from "@/components/streams-chart";
 import { ScoreRing } from "@/components/score-ring";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Skeleton } from "@/components/ui/skeleton";
@@ -64,6 +65,8 @@ async function Content({ params }: { params: Promise<{ id: string }> }) {
           </div>
         )}
       </header>
+
+      {t.charts?.spotify_ro && <SpotifyPanel chart={t.charts.spotify_ro} />}
 
       {empty ? (
         <Card>
@@ -227,5 +230,42 @@ function RecentStat({ label, value, accent }: { label: string; value: number | s
         {value == null ? "—" : typeof value === "number" ? value.toLocaleString("ro-RO") : value}
       </div>
     </div>
+  );
+}
+
+function SpotifyPanel({ chart }: { chart: NonNullable<RadarDetail["charts"]>["spotify_ro"] }) {
+  const g = chart.growth_7d;
+  return (
+    <Card className="ring-[#1DB954]/30">
+      <CardHeader>
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <CardTitle>Spotify România: topul zilnic</CardTitle>
+          <SpotifyBadge chart={chart} />
+        </div>
+        <CardDescription>
+          Sursa: kworb.net (topul zilnic Spotify România). Label verificat din linia ℗ a albumului: {chart.label}.
+        </CardDescription>
+      </CardHeader>
+      <CardContent className="flex flex-col gap-4">
+        <div className="grid gap-4 sm:grid-cols-4">
+        <RecentStat label="Poziția azi" value={`#${chart.pos} (${chart.pos_change})`} />
+        <RecentStat label="Streamuri în 7 zile" value={chart.streams_7d} />
+        <RecentStat label="Față de săptămâna trecută" value={g != null ? `${g >= 0 ? "+" : ""}${Math.round(g * 100)}%` : "—"} accent={(g ?? 0) >= 0.2} />
+        <RecentStat label="Zile în top · vârf" value={`${chart.days ?? "—"} · #${chart.peak ?? "—"}`} />
+        </div>
+        {chart.history_daily && chart.history_daily.length > 2 && (
+          <div>
+            <p className="mb-1 text-xs text-muted-foreground">Streamuri pe zi în România, ultima lună</p>
+            <StreamsChart data={chart.history_daily} />
+          </div>
+        )}
+        {chart.history_weekly && chart.history_weekly.length > 2 && (
+          <div>
+            <p className="mb-1 text-xs text-muted-foreground">Streamuri pe săptămână în România, de la intrarea în top</p>
+            <StreamsChart data={chart.history_weekly} />
+          </div>
+        )}
+      </CardContent>
+    </Card>
   );
 }

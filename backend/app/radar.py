@@ -25,7 +25,7 @@ CATALOG_FILE = ROOT / "shared" / "catalog.json"
 PLAN_CACHE = ROOT / "data" / "cache" / "plans"
 
 LIST_FIELDS = ("track_id", "title", "artist", "year", "status", "alerts", "early_score", "anomaly_z", "sounds_count",
-               "total_videos", "unofficial_share", "sparkline", "data_as_of")
+               "total_videos", "unofficial_share", "sparkline", "data_as_of", "charts", "discovered")
 STATUS_ORDER = {"alert": 0, "watch": 1, "quiet": 2, "no_data": 3}
 
 router = APIRouter()
@@ -36,7 +36,8 @@ def _empty(track: dict) -> dict:
     return {"track_id": track["id"], "title": track["title"], "artist": track["artist"], "year": track.get("year"),
             "status": "no_data", "alerts": [], "early_score": 0, "anomaly_z": None, "sounds_count": 0,
             "total_videos": 0, "unofficial_share": None, "sparkline": [], "data_as_of": None,
-            "explanation": None, "sounds": [], "timeline": [], "signals": [], "example_posts": [], "recent_window": None}
+            "explanation": None, "sounds": [], "timeline": [], "signals": [], "example_posts": [], "recent_window": None, "charts": None,
+            "discovered": track.get("discovered")}
 
 
 def load_radar() -> list[dict]:
@@ -45,7 +46,8 @@ def load_radar() -> list[dict]:
     built = {}
     if RADAR_FILE.exists():
         built = {t["track_id"]: t for t in json.loads(RADAR_FILE.read_text(encoding="utf-8"))["tracks"]}
-    tracks = [{**built[t["id"]], "title": t["title"], "artist": t["artist"], "year": t.get("year")}
+    tracks = [{**built[t["id"]], "title": t["title"], "artist": t["artist"], "year": t.get("year"),
+               "discovered": t.get("discovered"), "charts": built[t["id"]].get("charts")}
               if t["id"] in built else _empty(t) for t in catalog]
     return sorted(tracks, key=lambda t: (STATUS_ORDER[t["status"]], -t["early_score"]))
 
@@ -117,7 +119,8 @@ Radarul nostru urmărește piesele din catalogul nostru pe TikTok și a observat
 Principiul nostru: „seismograf, nu păcănea”. Nu ghicim gusturi: oameni reali fac deja ceva cu piesa,
 iar noi îi spunem label-ului ce să facă acum, cu dovezile în față. Decizia rămâne la om.
 
-Tipuri de alertă: A = piesă nouă care pornește; B = piesă veche redescoperită (mult peste ritmul ei normal);
+Alertele vin din TikTok (sursa „tiktok”) sau din topul Spotify România (sursa „spotify_ro”: streamuri în creștere
+față de săptămâna trecută sau intrare nouă în top). Tipuri de alertă: A = piesă nouă care pornește; B = piesă veche redescoperită (mult peste ritmul ei normal);
 C = o versiune neoficială (sped up, remix de fan, „original sound”) are mai multe clipuri noi decât sunetul oficial.
 
 Scrii un plan de acțiune scurt, în română, concret:
@@ -138,13 +141,15 @@ def _facts(track: dict) -> dict:
     """Doar date agregate (GDPR): fără username-uri, fără post_id, fără linkuri."""
     return {
         "piesa": track["title"], "artist": track["artist"], "an": track.get("year"), "stare": track["status"],
-        "alerte": [{"tip": a["type"], "eticheta": a["label"], "data": a["date"]} for a in track["alerts"]],
+        "alerte": [{"tip": a["type"], "eticheta": a["label"], "data": a["date"], "sursa": a.get("source")} for a in track["alerts"]],
         "scor_early": track["early_score"], "anomalie_z": track["anomaly_z"],
         "clipuri_totale_pe_sunete": track["total_videos"], "parte_neoficiala": track["unofficial_share"],
         "date_colectate_la": track["data_as_of"],
         "semnale": [{"semnal": s["label"], "valoare": s["value"], "data": s["date"]} for s in track["signals"]],
         "sunete": [{"titlu": s["title"], "tip": s["kind"], "oficial": s["is_official"], "creat": s["created_date"],
                     "clipuri": s["videos"], "clipuri_recente": s["recent_clips"]} for s in track["sounds"][:8]],
+        "spotify_romania": (track.get("charts") or {}).get("spotify_ro") and {
+            k: track["charts"]["spotify_ro"].get(k) for k in ("pos", "pos_change", "days", "peak", "streams_7d", "growth_7d")},
         "ultimele_14_zile": ({"clipuri_noi_gasite": track["recent_window"]["clips"],
                               "din_cate_cautate": track["recent_window"]["searched"],
                               "pe_oficial": track["recent_window"]["official_clips"],
@@ -197,6 +202,15 @@ def _kwargs(track: dict) -> dict:
 def _no_data(track: dict) -> None:
     if track["status"] == "no_data":
         raise HTTPException(409, f"Nu avem încă date pentru „{track['title']}”: rulează colectarea radarului.")
+
+
+@router.get("/plan/{track_id}")
+def get_cached_plan(track_id: str) -> dict:
+    """Planul deja generat (din cache), fără apel la AI. 404 dacă nu există încă un plan pentru datele curente."""
+    cached = _read_cache(find_track(track_id))
+    if not cached:
+        raise HTTPException(404, "Nu există încă un plan pentru această piesă (generează-l din pagina piesei).")
+    return cached
 
 
 @router.post("/plan")

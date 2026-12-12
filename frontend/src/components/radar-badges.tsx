@@ -1,5 +1,5 @@
 import { Badge } from "@/components/ui/badge";
-import type { AlertType, RadarAlert, RadarStatus } from "@/lib/types";
+import type { AlertType, RadarAlert, RadarStatus, SpotifyChart } from "@/lib/types";
 import { cn } from "@/lib/utils";
 
 export const ALERT_META: Record<AlertType, { icon: string; short: string; style: string }> = {
@@ -27,6 +27,7 @@ export function AlertBadge({ alert, className }: { alert: RadarAlert; className?
   return (
     <Badge variant="outline" className={cn(m.style, className)} title={alert.label}>
       <span aria-hidden>{m.icon}</span> {alert.type} · {m.short}
+      {alert.source && <span className="opacity-70">· {alert.source === "spotify_ro" ? "Spotify RO" : "TikTok"}</span>}
     </Badge>
   );
 }
@@ -35,6 +36,23 @@ export function RadarStatusBadge({ status, className }: { status: RadarStatus; c
   return (
     <Badge variant="outline" className={cn(STATUS_STYLE[status], className)}>
       {RADAR_STATUS_LABEL[status]}
+    </Badge>
+  );
+}
+
+/** „#12 ↑5 · +24% în 7 zile” din topul zilnic Spotify România. */
+export function SpotifyBadge({ chart, className }: { chart: SpotifyChart; className?: string }) {
+  const up = chart.pos_change.startsWith("+") || chart.pos_change === "NEW";
+  const g = chart.growth_7d;
+  return (
+    <Badge
+      variant="outline"
+      className={cn("border-[#1DB954]/40 bg-[#1DB954]/10 text-[#1DB954]", className)}
+      title="Topul zilnic Spotify România (kworb.net)"
+    >
+      Spotify RO #{chart.pos}
+      {chart.pos_change !== "=" && <span>{up ? " ↑" : " ↓"}{chart.pos_change.replace(/^[+-]/, "")}</span>}
+      {g != null && <span className="opacity-80"> · {g >= 0 ? "+" : ""}{Math.round(g * 100)}% / 7 zile</span>}
     </Badge>
   );
 }

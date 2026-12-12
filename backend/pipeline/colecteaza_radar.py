@@ -130,7 +130,9 @@ def main() -> None:
     if not run:
         print("Nu am rulat nimic. Adaugă --run ca să colectezi.")
         return
-    token = os.environ.get("APIFY_TOKEN")
+    # Alte conturi Apify (opțional): APIFY_TOKEN_2, APIFY_TOKEN_3 … alese cu APIFY_ACCOUNT=2, 3 …
+    acc = os.environ.get("APIFY_ACCOUNT", "1")
+    token = os.environ.get("APIFY_TOKEN" if acc == "1" else f"APIFY_TOKEN_{acc}")
     if not token:
         sys.exit("Lipsește APIFY_TOKEN în .env.")
     RAW.mkdir(parents=True, exist_ok=True)

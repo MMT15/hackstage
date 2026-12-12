@@ -1,0 +1,41 @@
+{
+  "track_id": "track-28",
+  "headline": "„Papaya” (Babasha) primește o alertă de pornire din Spotify România, dar semnalele sunt contradictorii și TikTok e liniștit; verificăm datele în 24h și testăm o reactivare mică pe sunetul oficial, fără buget mare.",
+  "situation": "Alerta vine doar din Spotify România (tip A, 2026-12-13). Piesa e pe #93 în topul zilnic, cu variația „-22”, și are 64.422 streamuri în 7 zile, +29% față de săptămâna trecută. Atenție, datele nu se leagă perfect. Piesa are 293 de zile în top și un vârf pe #5, deci nu e o piesă nouă, ci una cu istoric lung. Variația „-22” poate însemna o coborâre în clasament, ceea ce nu se potrivește cu creșterea de streamuri; trebuie verificat. Pe TikTok există un singur sunet, cel oficial „Papaya” (creat 2025-09-08), cu 442 de clipuri în total și 0 clipuri recente. Nu există versiuni neoficiale (parte neoficială 0.0). Nu avem istoric pe ultimele 14 zile și nici scor de anomalie. Concluzie: semnalul e unul singur, pe o singură sursă, iar pe TikTok nu se mișcă nimic acum.",
+  "actions": [
+    {
+      "who": "label",
+      "what": "Verificăm în Spotify for Artists sursa celor +29% (playlisturi, căutări, ascultări organice, regiuni) și clarificăm dacă „-22” înseamnă urcare sau coborâre în top.",
+      "when": "în 24h"
+    },
+    {
+      "who": "marketing",
+      "what": "Urmărim zilnic sunetul oficial „Papaya” pe TikTok: clipuri noi pe zi și apariția oricărei versiuni neoficiale (sped up, remix de fan).",
+      "when": "zilnic, 7 zile"
+    },
+    {
+      "who": "artist",
+      "what": "Filmează și postează un clip pe sunetul oficial „Papaya” (ideea de mai jos), ca test de reactivare.",
+      "when": "în 48h"
+    },
+    {
+      "who": "marketing",
+      "what": "Dacă streamurile cresc și săptămâna viitoare, pregătim pitch-uri pentru playlisturi editoriale și de sezon din România, folosind ca argument istoricul piesei (vârf #5, 293 de zile în top).",
+      "when": "în 7 zile, condiționat"
+    },
+    {
+      "who": "label",
+      "what": "Prag de escaladare: dacă sunetul oficial strânge din nou clipuri recente și creșterea pe Spotify se menține două săptămâni la rând, deblocăm buget de creatori. Dacă nu, rămânem pe monitorizare.",
+      "when": "decizie pe 2026-12-20"
+    }
+  ],
+  "artist_video": {
+    "idea": "Babasha reacționează la propriul parcurs cu „Papaya”: pe ecran apare textul „a ajuns pe #5, acum se aude din nou”, iar el le cere fanilor să-și posteze momentul cu piesa pe sunetul oficial. Filmare simplă, cu telefonul, fără producție.",
+    "hook": "Primele 3 secunde: Babasha se uită direct în cameră, cu textul pe ecran „Voi ați readus-o pe asta?”, iar sunetul oficial pornește imediat."
+  },
+  "sound_to_push": "Sunetul oficial „Papaya” (creat 2025-09-08, 442 de clipuri). E singurul sunet existent, nu are concurență neoficială și adună toate clipurile pe versiunea oficială. Momentan are însă 0 clipuri recente, deci trebuie reactivat, nu doar amplificat.",
+  "risks": "1) Semnalul e slab și ambiguu: o singură sursă, fără istoric pe 14 zile, iar variația de poziție poate contrazice creșterea de streamuri. Riscul e să cheltuim pe un vârf temporar, poate sezonier sau venit dintr-un singur playlist. 2) TikTok nu confirmă nimic (0 clipuri recente), așa că o reactivare pe TikTok s-ar putea să nu prindă, iar efortul artistului ar rămâne fără ecou.",
+  "generated_by_ai": true,
+  "cached": false,
+  "_key": "Papaya|Babasha|2026-12-13|['A']"
+}

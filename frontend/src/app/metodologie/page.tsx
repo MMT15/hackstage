@@ -71,6 +71,12 @@ export default function MethodologyPage() {
                   în ultimele 2 săptămâni decât sunetul oficial.
                 </li>
                 <li>Sub 5 clipuri recente nu dăm alertă: e prea puțin semnal.</li>
+                <li>
+                  <strong>Spotify România (cross-platform).</strong> Din topul zilnic public (kworb.net): A sau B când
+                  streamurile din ultimele 7 zile cresc cu cel puțin 20% față de săptămâna dinainte (minim 20.000), sau A
+                  când o piesă nouă intră în top 100. Label-ul se verifică automat din linia ℗ a albumului (iTunes): doar
+                  „Global Records”. Piesele GR găsite în top intră singure în catalog („descoperite automat”).
+                </li>
               </ul>
               <p>
                 <strong>Publicul din România:</strong> TikTok nu spune din ce țară e un clip, așa că numărăm clipurile cu

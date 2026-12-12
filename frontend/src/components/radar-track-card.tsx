@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { AlertBadge, RadarStatusBadge } from "@/components/radar-badges";
+import { AlertBadge, RadarStatusBadge, SpotifyBadge } from "@/components/radar-badges";
 import { Sparkline } from "@/components/sparkline";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { fmtCompact } from "@/lib/format";
@@ -21,11 +21,17 @@ export function RadarTrackCard({ track }: { track: RadarSummary }) {
           <div className="flex flex-wrap items-center gap-2">
             <RadarStatusBadge status={track.status} />
             {track.year && <span className="font-mono text-[11px] text-muted-foreground">{track.year}</span>}
+            {track.discovered && (
+              <span className="rounded-full border border-dashed px-2 py-0.5 text-[11px] text-muted-foreground">
+                descoperită automat
+              </span>
+            )}
           </div>
           <CardTitle className="text-lg leading-tight">{track.title}</CardTitle>
           <p className="text-sm text-muted-foreground">{track.artist}</p>
         </CardHeader>
         <CardContent className="flex flex-col gap-3">
+          {track.charts?.spotify_ro && <SpotifyBadge chart={track.charts.spotify_ro} className="w-fit" />}
           {track.alerts.length > 0 && (
             <div className="flex flex-wrap gap-1.5">
               {track.alerts.map((a) => (
@@ -33,13 +39,16 @@ export function RadarTrackCard({ track }: { track: RadarSummary }) {
               ))}
             </div>
           )}
-          {empty ? (
+          {empty && track.charts?.spotify_ro ? null : empty ? (
             <p className="text-sm text-muted-foreground">
               {track.sounds_count > 0
                 ? `${track.sounds_count} sunete găsite; clipurile nu au fost încă colectate, deci nu putem spune nimic.`
                 : "Nu am găsit încă sunetele piesei pe TikTok."}
             </p>
           ) : (
+            track.sounds_count === 0 ? (
+              <p className="text-xs text-muted-foreground">Semnal doar din topuri; sunetele TikTok nu au fost încă colectate.</p>
+            ) : (
             <>
               <Sparkline data={track.sparkline} id={track.track_id} />
               <dl className="grid grid-cols-3 gap-2 text-xs">
@@ -54,6 +63,7 @@ export function RadarTrackCard({ track }: { track: RadarSummary }) {
                 {track.sounds_count} sunete · {fmtCompact(track.total_videos)} clipuri în total
               </p>
             </>
+            )
           )}
         </CardContent>
       </Card>

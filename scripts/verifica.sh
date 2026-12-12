@@ -74,6 +74,12 @@ if curl -s "localhost:$PORT/health" | grep -q '"ok":true'; then
   if [ "$CODE" = "200" ] || { echo "$CODE" | grep -qE '^(409|502)$' && grep -q '"detail"' /tmp/verifica_plan.json; }; then ok "/plan fără AI: răspuns curat ($CODE: cache, fără date sau eroare explicată)"; else bad "/plan fără AI dă $CODE"; fi
   SSE=$(curl -s -m 60 -N -X POST -H 'content-type: application/json' -d "$B" "localhost:$PORT/plan/stream")
   if echo "$SSE" | grep -qE '^data: \{"(done|error)"|"detail"'; then ok "/plan/stream: se încheie cu done, error sau eroare JSON"; else bad "/plan/stream nu se încheie corect"; fi
+  CODE=$(curl -s -o /dev/null -w '%{http_code}' "localhost:$PORT/plan/nu-exista")
+  [ "$CODE" = "404" ] && ok "GET /plan: 404 pentru piesă inexistentă" || bad "GET /plan/nu-exista dă $CODE"
+  if [ -f data/processed/charts_ro.json ]; then
+    NG=$($PY -c "import json;d=json.load(open('data/processed/charts_ro.json',encoding='utf-8'));print(sum(1 for t in d['global_records_tracks'] if 'global records' not in (t.get('label') or '').lower()))" 2>/dev/null)
+    [ "$NG" = "0" ] && ok "topuri: toate piesele au „Global Records” în linia ℗" || bad "topuri: piese fără label Global Records verificat ($NG)"
+  fi
   if git ls-files data/processed | xargs -r grep -l 'original sound - ' >/dev/null 2>&1; then bad "titlu „original sound - <username>” în data/processed"; else ok "fără titluri de sunet cu username în data/processed"; fi
 else
   bad "API-ul nu pornește (vezi /tmp/verifica_uvicorn.log)"

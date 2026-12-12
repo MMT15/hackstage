@@ -36,6 +36,7 @@ RAW = ROOT / "data" / "raw"
 CATALOG = ROOT / "shared" / "catalog.json"
 OUT = ROOT / "data" / "processed" / "radar.json"
 EXPLANATIONS = ROOT / "data" / "processed" / "radar_explanations.json"  # opțional, generat cu AI
+CHARTS = ROOT / "data" / "processed" / "charts_ro.json"  # topuri.py (D23), opțional
 
 THRESHOLD = 60            # pragul scorului early (același ca în backtest)
 Z_ALERT = 3.0             # anomalie mare: alerta B
@@ -161,7 +162,10 @@ def belongs_to_track(title: str, kind: str, created: date | None, track: dict) -
     if not matches_title(title, track["title"]):
         return False
     if created and track.get("release_date"):
-        if created < date.fromisoformat(track["release_date"]) - timedelta(days=60):
+        floor = date.fromisoformat(track["release_date"]) - timedelta(days=60)
+        if track.get("label_year"):  # ℗ 2025 cu lansare pe Spotify în 2026: teaserele TikTok pot fi din 2025
+            floor = min(floor, date(int(track["label_year"]), 1, 1))
+        if created < floor:
             return False  # sunet mai vechi decât piesa: alt cântec cu același titlu
     return True
 
@@ -331,7 +335,8 @@ def recent_window(track: dict, sounds: list[dict], as_of: date) -> dict | None:
         if sid in official_ids:
             kind = "official"
         elif (sid in by_id and not by_id[sid]["is_official"]) or matches_title(mname, track["title"]) or \
-                (fold(mname).startswith(ORIGINAL_PREFIXES) and title_words in fold(desc)):
+                (fold(mname).startswith(ORIGINAL_PREFIXES) and title_words in fold(desc)
+                 and any(k in fold(desc) for k in artist_keys(track["artist"]))):  # „Taj Mahal” = și monumentul
             kind = "unofficial"
         else:
             continue  # găsit la căutare, dar fără legătură sigură cu piesa
@@ -349,12 +354,13 @@ def recent_window(track: dict, sounds: list[dict], as_of: date) -> dict | None:
             "_rows": rows, "_unofficial_top": max(unoff.items(), key=lambda kv: kv[1], default=None)}
 
 
-def build_track(track: dict, as_of: date) -> dict:
+def build_tiktok_track(track: dict, as_of: date) -> dict:
     base = {
         "track_id": track["id"], "title": track["title"], "artist": track["artist"], "year": track.get("year"),
         "status": "no_data", "alerts": [], "early_score": 0, "anomaly_z": None, "sounds_count": 0,
         "total_videos": 0, "unofficial_share": None, "sparkline": [], "data_as_of": as_of.isoformat(),
         "explanation": None, "sounds": [], "timeline": [], "signals": [], "example_posts": [], "recent_window": None,
+        "charts": None,
     }
     sounds = load_sounds(track)
     if not sounds:
@@ -483,6 +489,107 @@ def build_track(track: dict, as_of: date) -> dict:
     }
 
 
+# ---------- semnalul cross-platform: Spotify România (D23) ----------
+SPOTIFY_GROWTH = 0.20      # +20% streamuri în ultimele 7 zile față de cele 7 dinainte
+SPOTIFY_WATCH = 0.10
+SPOTIFY_MIN_7D = 20_000    # sub atât, procentele sunt zgomot
+NEW_ENTRY_DAYS = 14
+
+
+def streams_rhythm(points: list[dict]) -> list[dict]:
+    """Ritmul normal al streamurilor (medie mobilă exponențială, învățată doar din zilele/săptămânile dinainte)."""
+    out, rate = [], None
+    for p in points:
+        expected = rate if rate is not None else p["streams"]
+        out.append({**p, "expected": round(expected)})
+        rate = p["streams"] if rate is None else EWMA_ALPHA * p["streams"] + (1 - EWMA_ALPHA) * rate
+    return out
+
+
+def chart_match(track: dict, charts: list[dict]) -> dict | None:
+    """Aceeași piesă: titlul din top începe cu titlul din catalog și cel puțin un artist coincide."""
+    keys = artist_keys(track["artist"])
+    for c in charts:
+        if matches_title(c["title"], track["title"]) and any(k in fold(c["artist"]) for k in keys):
+            return c
+    return None
+
+
+def complete_growth(daily: list[dict]) -> tuple[float | None, int | None]:
+    """Creșterea pe 7 zile din istoricul zilnic: ultimele 7 zile calendaristice vs. cele 7 dinainte.
+
+    Valabilă doar dacă piesa a fost în top în cel puțin 6 din 7 zile în FIECARE fereastră. Altfel None.
+    (Coloana „7Day+” de pe kworb numără doar zilele în top: o piesă care intră și iese din top 200
+    pare că „crește” fără să crească. Așa a apărut o alertă falsă la „Te Rog”, 13 dec.)
+    """
+    if not daily:
+        return None, None
+    by_day = {date.fromisoformat(p["date"]): p["streams"] for p in daily}
+    last = max(by_day)
+    w1 = [by_day[last - timedelta(days=i)] for i in range(7) if last - timedelta(days=i) in by_day]
+    w0 = [by_day[last - timedelta(days=i)] for i in range(7, 14) if last - timedelta(days=i) in by_day]
+    if len(w1) < 6 or len(w0) < 6:
+        return None, None
+    s1, s0 = sum(w1) / len(w1) * 7, sum(w0) / len(w0) * 7
+    return round(s1 / s0 - 1, 3), round(s1)
+
+
+def chart_alerts(track: dict, c: dict, as_of: date) -> tuple[list[dict], list[dict], int, bool]:
+    """(alerte, semnale, scor 0–100, de urmărit). Reguli fixate înainte de a vedea datele (D23)."""
+    d = c["daily"]
+    g, s7 = complete_growth((c.get("history") or {}).get("daily", []))
+    s7 = s7 or 0
+    age = track_age_years({**track, "release_date": track.get("release_date") or c.get("release_date")}, as_of)
+    alerts, signals = [], []
+    pct = f"{g * 100:+.0f}%" if g is not None else "date insuficiente: n-a stat în top în toate zilele"
+    signals.append({"key": "spotify_ro", "label": "Spotify România (top zilnic)",
+                    "value": f"#{d['pos']} ({d['pos_change']}) · {s7:,} streamuri în 7 zile ({pct} față de săptămâna trecută)".replace(",", "."),
+                    "date": as_of.isoformat(), "weight": 0.5})
+    rising = g is not None and g >= SPOTIFY_GROWTH and s7 >= SPOTIFY_MIN_7D
+    new_entry = (d.get("days") or 99) <= NEW_ENTRY_DAYS and (d.get("pos") or 999) <= 100
+    if age is not None and age <= NEW_TRACK_YEARS and (rising or new_entry):
+        alerts.append({"type": "A", "label": ALERT_LABELS["A"], "date": as_of.isoformat(), "source": "spotify_ro"})
+    elif age is not None and age > NEW_TRACK_YEARS and rising:
+        alerts.append({"type": "B", "label": ALERT_LABELS["B"], "date": as_of.isoformat(), "source": "spotify_ro"})
+    if new_entry:
+        signals.append({"key": "new_entry", "label": "Intrare nouă în top", "value": f"{d['days']} zile în topul Spotify RO",
+                        "date": as_of.isoformat(), "weight": 0.3})
+    score = round(100 * min(1.0, max(0.0, g or 0) / 0.4)) if s7 >= SPOTIFY_MIN_7D else 0
+    if new_entry:
+        score = max(score, 60)
+    watch = g is not None and g >= SPOTIFY_WATCH
+    return alerts, signals, score, watch
+
+
+def build_track(track: dict, as_of: date, charts: list[dict] | None = None) -> dict:
+    t = build_tiktok_track(track, as_of)
+    for a in t["alerts"]:
+        a.setdefault("source", "tiktok")
+    c = chart_match(track, charts or [])
+    t["charts"] = None
+    if not c:
+        return t
+    hist = c.get("history") or {}
+    g, s7 = complete_growth(hist.get("daily", []))
+    t["charts"] = {"spotify_ro": {**c["daily"], "growth_7d": g, "streams_7d": s7 if s7 is not None else c["daily"].get("streams_7d"),
+                                  "growth_complete": g is not None, "spotify_id": c["spotify_id"], "label": c["label"],
+                                  "weekly": c.get("weekly"),
+                                  "history_daily": streams_rhythm(hist.get("daily", [])),
+                                  "history_weekly": streams_rhythm(hist.get("weekly", []))}}
+    alerts, signals, score, watch = chart_alerts(track, c, as_of)
+    have = {a["type"] for a in t["alerts"]}
+    t["alerts"] += [a for a in alerts if a["type"] not in have]
+    t["signals"] = signals + t["signals"]
+    t["early_score"] = max(t["early_score"], score)
+    if t["alerts"]:
+        t["status"] = "alert"
+    elif watch or t["status"] == "watch":
+        t["status"] = "watch"
+    elif t["status"] == "no_data":
+        t["status"] = "quiet"  # avem date din topuri, chiar dacă nu și de pe TikTok
+    return t
+
+
 def sort_key(t: dict) -> tuple:
     order = {"alert": 0, "watch": 1, "quiet": 2, "no_data": 3}
     return order[t["status"]], -t["early_score"]
@@ -499,7 +606,8 @@ def data_as_of() -> date:
 def main() -> None:
     catalog = json.loads(CATALOG.read_text(encoding="utf-8"))
     as_of = date.fromisoformat(sys.argv[1]) if len(sys.argv) > 1 else data_as_of()
-    tracks = sorted((build_track(t, as_of) for t in catalog), key=sort_key)
+    charts = json.loads(CHARTS.read_text(encoding="utf-8"))["global_records_tracks"] if CHARTS.exists() else []
+    tracks = sorted((build_track(t, as_of, charts) for t in catalog), key=sort_key)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     body = json.dumps({"generated_at": datetime.now().isoformat(timespec="seconds"), "data_as_of": as_of.isoformat(),
                        "tracks": tracks}, ensure_ascii=False, indent=2)

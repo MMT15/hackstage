@@ -1,0 +1,6516 @@
+{
+  "source": "kworb.net (Spotify România) + iTunes (label ℗)",
+  "collected_at": "2026-12-13T01:24",
+  "chart_size": 200,
+  "global_records_tracks": [
+    {
+      "spotify_id": "3VJgRYPFOnDdhfqWGuUPib",
+      "artist": "Babasha",
+      "title": "Nu răsăriți stele",
+      "history": {
+        "weekly": [
+          {
+            "date": "2026-10-01",
+            "pos": 15,
+            "streams": 109700
+          },
+          {
+            "date": "2026-10-08",
+            "pos": 9,
+            "streams": 145410
+          },
+          {
+            "date": "2026-10-15",
+            "pos": 2,
+            "streams": 183530
+          },
+          {
+            "date": "2026-10-22",
+            "pos": 3,
+            "streams": 169091
+          },
+          {
+            "date": "2026-10-29",
+            "pos": 3,
+            "streams": 158854
+          },
+          {
+            "date": "2026-11-05",
+            "pos": 5,
+            "streams": 131472
+          },
+          {
+            "date": "2026-11-12",
+            "pos": 6,
+            "streams": 140326
+          },
+          {
+            "date": "2026-11-19",
+            "pos": 6,
+            "streams": 135924
+          },
+          {
+            "date": "2026-11-26",
+            "pos": 7,
+            "streams": 130811
+          },
+          {
+            "date": "2026-12-03",
+            "pos": 12,
+            "streams": 115629
+          },
+          {
+            "date": "2026-12-10",
+            "pos": 14,
+            "streams": 120908
+          }
+        ],
+        "daily": [
+          {
+            "date": "2026-11-11",
+            "pos": 5,
+            "streams": 19693
+          },
+          {
+            "date": "2026-11-12",
+            "pos": 6,
+            "streams": 20228
+          },
+          {
+            "date": "2026-11-13",
+            "pos": 6,
+            "streams": 21701
+          },
+          {
+            "date": "2026-11-14",
+            "pos": 6,
+            "streams": 21407
+          },
+          {
+            "date": "2026-11-15",
+            "pos": 7,
+            "streams": 17020
+          },
+          {
+            "date": "2026-11-16",
+            "pos": 8,
+            "streams": 17674
+          },
+          {
+            "date": "2026-11-17",
+            "pos": 7,
+            "streams": 18042
+          },
+          {
+            "date": "2026-11-18",
+            "pos": 4,
+            "streams": 19887
+          },
+          {
+            "date": "2026-11-19",
+            "pos": 4,
+            "streams": 20193
+          },
+          {
+            "date": "2026-11-20",
+            "pos": 6,
+            "streams": 20899
+          },
+          {
+            "date": "2026-11-21",
+            "pos": 7,
+            "streams": 19646
+          },
+          {
+            "date": "2026-11-22",
+            "pos": 6,
+            "streams": 18197
+          },
+          {
+            "date": "2026-11-23",
+            "pos": 6,
+            "streams": 18672
+          },
+          {
+            "date": "2026-11-24",
+            "pos": 4,
+            "streams": 19512
+          },
+          {
+            "date": "2026-11-25",
+            "pos": 11,
+            "streams": 17033
+          },
+          {
+            "date": "2026-11-26",
+            "pos": 11,
+            "streams": 16852
+          },
+          {
+            "date": "2026-11-27",
+            "pos": 12,
+            "streams": 18451
+          },
+          {
+            "date": "2026-11-28",
+            "pos": 14,
+            "streams": 17603
+          },
+          {
+            "date": "2026-11-29",
+            "pos": 13,
+            "streams": 16014
+          },
+          {
+            "date": "2026-11-30",
+            "pos": 11,
+            "streams": 16952
+          },
+          {
+            "date": "2026-12-01",
+            "pos": 17,
+            "streams": 15118
+          },
+          {
+            "date": "2026-12-02",
+            "pos": 11,
+            "streams": 15610
+          },
+          {
+            "date": "2026-12-03",
+            "pos": 12,
+            "streams": 15881
+          },
+          {
+            "date": "2026-12-04",
+            "pos": 17,
+            "streams": 17218
+          },
+          {
+            "date": "2026-12-05",
+            "pos": 25,
+            "streams": 16594
+          },
+          {
+            "date": "2026-12-06",
+            "pos": 20,
+            "streams": 15263
+          },
+          {
+            "date": "2026-12-07",
+            "pos": 13,
+            "streams": 16908
+          },
+          {
+            "date": "2026-12-08",
+            "pos": 14,
+            "streams": 17005
+          },
+          {
+            "date": "2026-12-09",
+            "pos": 6,
+            "streams": 19165
+          },
+          {
+            "date": "2026-12-10",
+            "pos": 8,
+            "streams": 18755
+          },
+          {
+            "date": "2026-12-11",
+            "pos": 6,
+            "streams": 21923
+          }
+        ]
+      },
+      "label": "℗ 2026 Global Records",
+      "release_date": "2026-09-25",
+      "apple_url": "https://music.apple.com/ro/album/nu-r%C4%83s%C4%83ri%C8%9Bi-stele/6814807557",
+      "genre": "Europe",
+      "daily": {
+        "pos": 6,
+        "pos_change": "+2",
+        "days": 78,
+        "peak": 1,
+        "streams": 21923,
+        "streams_change": 3168,
+        "streams_7d": 125613,
+        "streams_7d_change": 4705,
+        "total": 1563578,
+        "growth_7d_kworb": 0.039
+      },
+      "weekly": {
+        "pos": 14,
+        "pos_change": "-2",
+        "weeks": 11,
+        "peak": 2,
+        "streams": 120908,
+        "streams_change": 5279
+      }
+    },
+    {
+      "spotify_id": "3lalW2qJFjoMXtFTUFQLt8",
+      "artist": "Babasha",
+      "title": "Sheik Yo Body (w/ Adi Ploiesteanu)",
+      "history": {
+        "weekly": [
+          {
+            "date": "2026-08-20",
+            "pos": 50,
+            "streams": 76585
+          },
+          {
+            "date": "2026-08-27",
+            "pos": 20,
+            "streams": 111389
+          },
+          {
+            "date": "2026-09-03",
+            "pos": 9,
+            "streams": 160370
+          },
+          {
+            "date": "2026-09-10",
+            "pos": 6,
+            "streams": 167727
+          },
+          {
+            "date": "2026-09-17",
+            "pos": 9,
+            "streams": 153430
+          },
+          {
+            "date": "2026-09-24",
+            "pos": 8,
+            "streams": 154897
+          },
+          {
+            "date": "2026-10-01",
+            "pos": 8,
+            "streams": 143253
+          },
+          {
+            "date": "2026-10-08",
+            "pos": 4,
+            "streams": 150803
+          },
+          {
+            "date": "2026-10-15",
+            "pos": 10,
+            "streams": 122920
+          },
+          {
+            "date": "2026-10-22",
+            "pos": 8,
+            "streams": 130926
+          },
+          {
+            "date": "2026-10-29",
+            "pos": 7,
+            "streams": 149579
+          },
+          {
+            "date": "2026-11-05",
+            "pos": 8,
+            "streams": 123050
+          },
+          {
+            "date": "2026-11-12",
+            "pos": 3,
+            "streams": 159076
+          },
+          {
+            "date": "2026-11-19",
+            "pos": 4,
+            "streams": 156306
+          },
+          {
+            "date": "2026-11-26",
+            "pos": 5,
+            "streams": 138041
+          },
+          {
+            "date": "2026-12-03",
+            "pos": 7,
+            "streams": 133090
+          },
+          {
+            "date": "2026-12-10",
+            "pos": 16,
+            "streams": 116750
+          }
+        ],
+        "daily": [
+          {
+            "date": "2026-11-11",
+            "pos": 4,
+            "streams": 23088
+          },
+          {
+            "date": "2026-11-12",
+            "pos": 4,
+            "streams": 23994
+          },
+          {
+            "date": "2026-11-13",
+            "pos": 2,
+            "streams": 27815
+          },
+          {
+            "date": "2026-11-14",
+            "pos": 2,
+            "streams": 26951
+          },
+          {
+            "date": "2026-11-15",
+            "pos": 2,
+            "streams": 22271
+          },
+          {
+            "date": "2026-11-16",
+            "pos": 6,
+            "streams": 18799
+          },
+          {
+            "date": "2026-11-17",
+            "pos": 3,
+            "streams": 21408
+          },
+          {
+            "date": "2026-11-18",
+            "pos": 5,
+            "streams": 19461
+          },
+          {
+            "date": "2026-11-19",
+            "pos": 5,
+            "streams": 19601
+          },
+          {
+            "date": "2026-11-20",
+            "pos": 4,
+            "streams": 22450
+          },
+          {
+            "date": "2026-11-21",
+            "pos": 3,
+            "streams": 22048
+          },
+          {
+            "date": "2026-11-22",
+            "pos": 14,
+            "streams": 15161
+          },
+          {
+            "date": "2026-11-23",
+            "pos": 5,
+            "streams": 19019
+          },
+          {
+            "date": "2026-11-24",
+            "pos": 6,
+            "streams": 19073
+          },
+          {
+            "date": "2026-11-25",
+            "pos": 7,
+            "streams": 19174
+          },
+          {
+            "date": "2026-11-26",
+            "pos": 4,
+            "streams": 21116
+          },
+          {
+            "date": "2026-11-27",
+            "pos": 3,
+            "streams": 23757
+          },
+          {
+            "date": "2026-11-28",
+            "pos": 5,
+            "streams": 22527
+          },
+          {
+            "date": "2026-11-29",
+            "pos": 4,
+            "streams": 21516
+          },
+          {
+            "date": "2026-11-30",
+            "pos": 5,
+            "streams": 22025
+          },
+          {
+            "date": "2026-12-01",
+            "pos": 12,
+            "streams": 16611
+          },
+          {
+            "date": "2026-12-02",
+            "pos": 30,
+            "streams": 12728
+          },
+          {
+            "date": "2026-12-03",
+            "pos": 27,
+            "streams": 13926
+          },
+          {
+            "date": "2026-12-04",
+            "pos": 31,
+            "streams": 15373
+          },
+          {
+            "date": "2026-12-05",
+            "pos": 16,
+            "streams": 18469
+          },
+          {
+            "date": "2026-12-06",
+            "pos": 17,
+            "streams": 15569
+          },
+          {
+            "date": "2026-12-07",
+            "pos": 10,
+            "streams": 17725
+          },
+          {
+            "date": "2026-12-08",
+            "pos": 16,
+            "streams": 16317
+          },
+          {
+            "date": "2026-12-09",
+            "pos": 12,
+            "streams": 16474
+          },
+          {
+            "date": "2026-12-10",
+            "pos": 13,
+            "streams": 16823
+          },
+          {
+            "date": "2026-12-11",
+            "pos": 9,
+            "streams": 20759
+          }
+        ]
+      },
+      "label": "℗ 2026 Global Records",
+      "release_date": "2026-08-14",
+      "apple_url": "https://music.apple.com/ro/album/sheik-yo-body/6799910316",
+      "genre": "Europe",
+      "daily": {
+        "pos": 9,
+        "pos_change": "+4",
+        "days": 120,
+        "peak": 2,
+        "streams": 20759,
+        "streams_change": 3936,
+        "streams_7d": 122136,
+        "streams_7d_change": 5386,
+        "total": 2368951,
+        "growth_7d_kworb": 0.046
+      },
+      "weekly": {
+        "pos": 16,
+        "pos_change": "-9",
+        "weeks": 17,
+        "peak": 3,
+        "streams": 116750,
+        "streams_change": -16340
+      }
+    },
+    {
+      "spotify_id": "5JVGD7bFXKxWbSt1KItPz0",
+      "artist": "rares",
+      "title": "Taj Mahal (w/ Lazy Ed, Costel Biju)",
+      "history": {
+        "weekly": [
+          {
+            "date": "2026-03-19",
+            "pos": 6,
+            "streams": 199422
+          },
+          {
+            "date": "2026-03-26",
+            "pos": 4,
+            "streams": 275542
+          },
+          {
+            "date": "2026-04-02",
+            "pos": 5,
+            "streams": 273701
+          },
+          {
+            "date": "2026-04-09",
+            "pos": 3,
+            "streams": 271483
+          },
+          {
+            "date": "2026-04-16",
+            "pos": 6,
+            "streams": 222710
+          },
+          {
+            "date": "2026-04-23",
+            "pos": 6,
+            "streams": 220718
+          },
+          {
+            "date": "2026-04-30",
+            "pos": 8,
+            "streams": 197854
+          },
+          {
+            "date": "2026-05-07",
+            "pos": 12,
+            "streams": 175375
+          },
+          {
+            "date": "2026-05-14",
+            "pos": 12,
+            "streams": 163847
+          },
+          {
+            "date": "2026-05-21",
+            "pos": 13,
+            "streams": 179254
+          },
+          {
+            "date": "2026-05-28",
+            "pos": 13,
+            "streams": 170417
+          },
+          {
+            "date": "2026-06-04",
+            "pos": 13,
+            "streams": 159500
+          },
+          {
+            "date": "2026-06-11",
+            "pos": 15,
+            "streams": 154577
+          },
+          {
+            "date": "2026-06-18",
+            "pos": 15,
+            "streams": 160900
+          },
+          {
+            "date": "2026-06-25",
+            "pos": 16,
+            "streams": 152118
+          },
+          {
+            "date": "2026-07-02",
+            "pos": 19,
+            "streams": 127956
+          },
+          {
+            "date": "2026-07-09",
+            "pos": 26,
+            "streams": 107549
+          },
+          {
+            "date": "2026-07-16",
+            "pos": 32,
+            "streams": 101897
+          },
+          {
+            "date": "2026-07-23",
+            "pos": 30,
+            "streams": 100060
+          },
+          {
+            "date": "2026-07-30",
+            "pos": 38,
+            "streams": 92015
+          },
+          {
+            "date": "2026-08-06",
+            "pos": 32,
+            "streams": 98053
+          },
+          {
+            "date": "2026-08-13",
+            "pos": 30,
+            "streams": 95535
+          },
+          {
+            "date": "2026-08-20",
+            "pos": 37,
+            "streams": 90372
+          },
+          {
+            "date": "2026-08-27",
+            "pos": 34,
+            "streams": 86486
+          },
+          {
+            "date": "2026-09-03",
+            "pos": 41,
+            "streams": 77945
+          },
+          {
+            "date": "2026-09-10",
+            "pos": 39,
+            "streams": 75965
+          },
+          {
+            "date": "2026-09-17",
+            "pos": 36,
+            "streams": 75771
+          },
+          {
+            "date": "2026-09-24",
+            "pos": 37,
+            "streams": 80478
+          },
+          {
+            "date": "2026-10-01",
+            "pos": 38,
+            "streams": 80910
+          },
+          {
+            "date": "2026-10-08",
+            "pos": 36,
+            "streams": 85207
+          },
+          {
+            "date": "2026-10-15",
+            "pos": 49,
+            "streams": 71644
+          },
+          {
+            "date": "2026-10-22",
+            "pos": 61,
+            "streams": 69470
+          },
+          {
+            "date": "2026-10-29",
+            "pos": 64,
+            "streams": 65942
+          },
+          {
+            "date": "2026-11-05",
+            "pos": 21,
+            "streams": 95339
+          },
+          {
+            "date": "2026-11-12",
+            "pos": 9,
+            "streams": 130510
+          },
+          {
+            "date": "2026-11-19",
+            "pos": 9,
+            "streams": 119318
+          },
+          {
+            "date": "2026-11-26",
+            "pos": 11,
+            "streams": 117652
+          },
+          {
+            "date": "2026-12-03",
+            "pos": 18,
+            "streams": 108982
+          },
+          {
+            "date": "2026-12-10",
+            "pos": 32,
+            "streams": 95630
+          }
+        ],
+        "daily": [
+          {
+            "date": "2026-11-11",
+            "pos": 8,
+            "streams": 18197
+          },
+          {
+            "date": "2026-11-12",
+            "pos": 8,
+            "streams": 18350
+          },
+          {
+            "date": "2026-11-13",
+            "pos": 10,
+            "streams": 19305
+          },
+          {
+            "date": "2026-11-14",
+            "pos": 8,
+            "streams": 19665
+          },
+          {
+            "date": "2026-11-15",
+            "pos": 9,
+            "streams": 16839
+          },
+          {
+            "date": "2026-11-16",
+            "pos": 9,
+            "streams": 17233
+          },
+          {
+            "date": "2026-11-17",
+            "pos": 11,
+            "streams": 15930
+          },
+          {
+            "date": "2026-11-18",
+            "pos": 16,
+            "streams": 15039
+          },
+          {
+            "date": "2026-11-19",
+            "pos": 17,
+            "streams": 15307
+          },
+          {
+            "date": "2026-11-20",
+            "pos": 14,
+            "streams": 18554
+          },
+          {
+            "date": "2026-11-21",
+            "pos": 8,
+            "streams": 19031
+          },
+          {
+            "date": "2026-11-22",
+            "pos": 8,
+            "streams": 16522
+          },
+          {
+            "date": "2026-11-23",
+            "pos": 15,
+            "streams": 15138
+          },
+          {
+            "date": "2026-11-24",
+            "pos": 11,
+            "streams": 16131
+          },
+          {
+            "date": "2026-11-25",
+            "pos": 12,
+            "streams": 17024
+          },
+          {
+            "date": "2026-11-26",
+            "pos": 18,
+            "streams": 15252
+          },
+          {
+            "date": "2026-11-27",
+            "pos": 14,
+            "streams": 18218
+          },
+          {
+            "date": "2026-11-28",
+            "pos": 20,
+            "streams": 16411
+          },
+          {
+            "date": "2026-11-29",
+            "pos": 19,
+            "streams": 14877
+          },
+          {
+            "date": "2026-11-30",
+            "pos": 19,
+            "streams": 15196
+          },
+          {
+            "date": "2026-12-01",
+            "pos": 24,
+            "streams": 13873
+          },
+          {
+            "date": "2026-12-02",
+            "pos": 15,
+            "streams": 15247
+          },
+          {
+            "date": "2026-12-03",
+            "pos": 16,
+            "streams": 15160
+          },
+          {
+            "date": "2026-12-04",
+            "pos": 41,
+            "streams": 14407
+          },
+          {
+            "date": "2026-12-05",
+            "pos": 21,
+            "streams": 17121
+          },
+          {
+            "date": "2026-12-06",
+            "pos": 27,
+            "streams": 14093
+          },
+          {
+            "date": "2026-12-07",
+            "pos": 26,
+            "streams": 14143
+          },
+          {
+            "date": "2026-12-08",
+            "pos": 36,
+            "streams": 12091
+          },
+          {
+            "date": "2026-12-09",
+            "pos": 42,
+            "streams": 11273
+          },
+          {
+            "date": "2026-12-10",
+            "pos": 37,
+            "streams": 12502
+          },
+          {
+            "date": "2026-12-11",
+            "pos": 25,
+            "streams": 15432
+          }
+        ]
+      },
+      "label": "℗ 2026 Global Records / Fresh Records",
+      "release_date": "2026-03-11",
+      "apple_url": "https://music.apple.com/ro/album/taj-mahal/1882057909",
+      "genre": "Europe",
+      "daily": {
+        "pos": 25,
+        "pos_change": "+12",
+        "days": 276,
+        "peak": 2,
+        "streams": 15432,
+        "streams_change": 2930,
+        "streams_7d": 96655,
+        "streams_7d_change": 1025,
+        "total": 5280346,
+        "growth_7d_kworb": 0.011
+      },
+      "weekly": {
+        "pos": 32,
+        "pos_change": "-14",
+        "weeks": 39,
+        "peak": 3,
+        "streams": 95630,
+        "streams_change": -13352
+      }
+    },
+    {
+      "spotify_id": "4szVVLf2Rb7C7u0cSxK0qt",
+      "artist": "Carla's Dreams",
+      "title": "Înapoi",
+      "history": {
+        "weekly": [
+          {
+            "date": "2022-06-02",
+            "pos": 45,
+            "streams": 38273
+          },
+          {
+            "date": "2022-06-09",
+            "pos": 85,
+            "streams": 30832
+          },
+          {
+            "date": "2022-06-16",
+            "pos": 113,
+            "streams": 27927
+          },
+          {
+            "date": "2022-06-23",
+            "pos": 123,
+            "streams": 26677
+          },
+          {
+            "date": "2022-06-30",
+            "pos": 152,
+            "streams": 23813
+          },
+          {
+            "date": "2022-07-07",
+            "pos": 172,
+            "streams": 22440
+          },
+          {
+            "date": "2022-07-14",
+            "pos": 187,
+            "streams": 21306
+          },
+          {
+            "date": "2022-09-08",
+            "pos": 197,
+            "streams": 22665
+          },
+          {
+            "date": "2026-11-26",
+            "pos": 52,
+            "streams": 70279
+          },
+          {
+            "date": "2026-12-03",
+            "pos": 34,
+            "streams": 92060
+          },
+          {
+            "date": "2026-12-10",
+            "pos": 29,
+            "streams": 99222
+          }
+        ],
+        "daily": [
+          {
+            "date": "2022-09-06",
+            "pos": 184,
+            "streams": 3165
+          },
+          {
+            "date": "2022-09-08",
+            "pos": 183,
+            "streams": 3345
+          },
+          {
+            "date": "2022-09-12",
+            "pos": 197,
+            "streams": 3315
+          },
+          {
+            "date": "2022-09-20",
+            "pos": 180,
+            "streams": 3687
+          },
+          {
+            "date": "2022-09-21",
+            "pos": 193,
+            "streams": 3552
+          },
+          {
+            "date": "2022-10-17",
+            "pos": 195,
+            "streams": 3714
+          },
+          {
+            "date": "2026-11-17",
+            "pos": 154,
+            "streams": 6557
+          },
+          {
+            "date": "2026-11-18",
+            "pos": 84,
+            "streams": 8140
+          },
+          {
+            "date": "2026-11-19",
+            "pos": 59,
+            "streams": 9337
+          },
+          {
+            "date": "2026-11-20",
+            "pos": 67,
+            "streams": 9928
+          },
+          {
+            "date": "2026-11-21",
+            "pos": 77,
+            "streams": 8757
+          },
+          {
+            "date": "2026-11-22",
+            "pos": 52,
+            "streams": 9502
+          },
+          {
+            "date": "2026-11-23",
+            "pos": 38,
+            "streams": 10600
+          },
+          {
+            "date": "2026-11-24",
+            "pos": 49,
+            "streams": 10192
+          },
+          {
+            "date": "2026-11-25",
+            "pos": 47,
+            "streams": 10582
+          },
+          {
+            "date": "2026-11-26",
+            "pos": 47,
+            "streams": 10718
+          },
+          {
+            "date": "2026-11-27",
+            "pos": 68,
+            "streams": 10317
+          },
+          {
+            "date": "2026-11-28",
+            "pos": 75,
+            "streams": 9863
+          },
+          {
+            "date": "2026-11-29",
+            "pos": 35,
+            "streams": 12581
+          },
+          {
+            "date": "2026-11-30",
+            "pos": 29,
+            "streams": 13789
+          },
+          {
+            "date": "2026-12-01",
+            "pos": 21,
+            "streams": 14263
+          },
+          {
+            "date": "2026-12-02",
+            "pos": 9,
+            "streams": 16282
+          },
+          {
+            "date": "2026-12-03",
+            "pos": 18,
+            "streams": 14965
+          },
+          {
+            "date": "2026-12-04",
+            "pos": 32,
+            "streams": 15324
+          },
+          {
+            "date": "2026-12-05",
+            "pos": 40,
+            "streams": 13965
+          },
+          {
+            "date": "2026-12-06",
+            "pos": 37,
+            "streams": 12353
+          },
+          {
+            "date": "2026-12-07",
+            "pos": 23,
+            "streams": 14437
+          },
+          {
+            "date": "2026-12-08",
+            "pos": 23,
+            "streams": 14718
+          },
+          {
+            "date": "2026-12-09",
+            "pos": 26,
+            "streams": 14237
+          },
+          {
+            "date": "2026-12-10",
+            "pos": 24,
+            "streams": 14188
+          },
+          {
+            "date": "2026-12-11",
+            "pos": 27,
+            "streams": 14828
+          }
+        ]
+      },
+      "label": "℗ 2022 Global Records",
+      "release_date": "2022-05-27",
+      "apple_url": "https://music.apple.com/ro/album/%C3%AEnapoi/1625910755",
+      "genre": "Pop",
+      "daily": {
+        "pos": 27,
+        "pos_change": "-3",
+        "days": 82,
+        "peak": 9,
+        "streams": 14828,
+        "streams_change": 640,
+        "streams_7d": 98726,
+        "streams_7d_change": -496,
+        "total": 520010,
+        "growth_7d_kworb": -0.005
+      },
+      "weekly": {
+        "pos": 29,
+        "pos_change": "+5",
+        "weeks": 11,
+        "peak": 29,
+        "streams": 99222,
+        "streams_change": 7162
+      }
+    },
+    {
+      "spotify_id": "14WRFJcCJpyQnPAj4hv7O7",
+      "artist": "Lazy Ed",
+      "title": "Mă sună nebunele",
+      "history": {
+        "weekly": [
+          {
+            "date": "2026-02-19",
+            "pos": 165,
+            "streams": 47954
+          },
+          {
+            "date": "2026-02-26",
+            "pos": 9,
+            "streams": 133721
+          },
+          {
+            "date": "2026-03-05",
+            "pos": 3,
+            "streams": 264260
+          },
+          {
+            "date": "2026-03-12",
+            "pos": 3,
+            "streams": 297911
+          },
+          {
+            "date": "2026-03-19",
+            "pos": 4,
+            "streams": 267138
+          },
+          {
+            "date": "2026-03-26",
+            "pos": 7,
+            "streams": 235759
+          },
+          {
+            "date": "2026-04-02",
+            "pos": 8,
+            "streams": 234944
+          },
+          {
+            "date": "2026-04-09",
+            "pos": 6,
+            "streams": 264521
+          },
+          {
+            "date": "2026-04-16",
+            "pos": 5,
+            "streams": 252369
+          },
+          {
+            "date": "2026-04-23",
+            "pos": 5,
+            "streams": 242470
+          },
+          {
+            "date": "2026-04-30",
+            "pos": 6,
+            "streams": 215458
+          },
+          {
+            "date": "2026-05-07",
+            "pos": 4,
+            "streams": 259744
+          },
+          {
+            "date": "2026-05-14",
+            "pos": 9,
+            "streams": 215766
+          },
+          {
+            "date": "2026-05-21",
+            "pos": 7,
+            "streams": 218493
+          },
+          {
+            "date": "2026-05-28",
+            "pos": 11,
+            "streams": 201542
+          },
+          {
+            "date": "2026-06-04",
+            "pos": 8,
+            "streams": 198088
+          },
+          {
+            "date": "2026-06-11",
+            "pos": 10,
+            "streams": 184287
+          },
+          {
+            "date": "2026-06-18",
+            "pos": 11,
+            "streams": 180793
+          },
+          {
+            "date": "2026-06-25",
+            "pos": 13,
+            "streams": 160336
+          },
+          {
+            "date": "2026-07-02",
+            "pos": 17,
+            "streams": 135299
+          },
+          {
+            "date": "2026-07-09",
+            "pos": 24,
+            "streams": 111150
+          },
+          {
+            "date": "2026-07-16",
+            "pos": 20,
+            "streams": 120646
+          },
+          {
+            "date": "2026-07-23",
+            "pos": 23,
+            "streams": 112478
+          },
+          {
+            "date": "2026-07-30",
+            "pos": 26,
+            "streams": 105930
+          },
+          {
+            "date": "2026-08-06",
+            "pos": 23,
+            "streams": 109561
+          },
+          {
+            "date": "2026-08-13",
+            "pos": 28,
+            "streams": 103466
+          },
+          {
+            "date": "2026-08-20",
+            "pos": 27,
+            "streams": 100959
+          },
+          {
+            "date": "2026-08-27",
+            "pos": 29,
+            "streams": 93494
+          },
+          {
+            "date": "2026-09-03",
+            "pos": 26,
+            "streams": 90958
+          },
+          {
+            "date": "2026-09-10",
+            "pos": 28,
+            "streams": 82045
+          },
+          {
+            "date": "2026-09-17",
+            "pos": 27,
+            "streams": 81330
+          },
+          {
+            "date": "2026-09-24",
+            "pos": 35,
+            "streams": 80789
+          },
+          {
+            "date": "2026-10-01",
+            "pos": 30,
+            "streams": 85614
+          },
+          {
+            "date": "2026-10-08",
+            "pos": 29,
+            "streams": 88005
+          },
+          {
+            "date": "2026-10-15",
+            "pos": 33,
+            "streams": 83835
+          },
+          {
+            "date": "2026-10-22",
+            "pos": 39,
+            "streams": 79701
+          },
+          {
+            "date": "2026-10-29",
+            "pos": 40,
+            "streams": 77646
+          },
+          {
+            "date": "2026-11-05",
+            "pos": 30,
+            "streams": 84162
+          },
+          {
+            "date": "2026-11-12",
+            "pos": 29,
+            "streams": 86146
+          },
+          {
+            "date": "2026-11-19",
+            "pos": 31,
+            "streams": 82930
+          },
+          {
+            "date": "2026-11-26",
+            "pos": 50,
+            "streams": 70428
+          },
+          {
+            "date": "2026-12-03",
+            "pos": 53,
+            "streams": 75001
+          },
+          {
+            "date": "2026-12-10",
+            "pos": 40,
+            "streams": 83229
+          }
+        ],
+        "daily": [
+          {
+            "date": "2026-11-11",
+            "pos": 31,
+            "streams": 11792
+          },
+          {
+            "date": "2026-11-12",
+            "pos": 30,
+            "streams": 12015
+          },
+          {
+            "date": "2026-11-13",
+            "pos": 25,
+            "streams": 14109
+          },
+          {
+            "date": "2026-11-14",
+            "pos": 22,
+            "streams": 14500
+          },
+          {
+            "date": "2026-11-15",
+            "pos": 22,
+            "streams": 12090
+          },
+          {
+            "date": "2026-11-16",
+            "pos": 38,
+            "streams": 10778
+          },
+          {
+            "date": "2026-11-17",
+            "pos": 27,
+            "streams": 11563
+          },
+          {
+            "date": "2026-11-18",
+            "pos": 51,
+            "streams": 9778
+          },
+          {
+            "date": "2026-11-19",
+            "pos": 50,
+            "streams": 10112
+          },
+          {
+            "date": "2026-11-20",
+            "pos": 49,
+            "streams": 10896
+          },
+          {
+            "date": "2026-11-21",
+            "pos": 49,
+            "streams": 10378
+          },
+          {
+            "date": "2026-11-22",
+            "pos": 50,
+            "streams": 9555
+          },
+          {
+            "date": "2026-11-23",
+            "pos": 61,
+            "streams": 9159
+          },
+          {
+            "date": "2026-11-24",
+            "pos": 55,
+            "streams": 9635
+          },
+          {
+            "date": "2026-11-25",
+            "pos": 49,
+            "streams": 10522
+          },
+          {
+            "date": "2026-11-26",
+            "pos": 54,
+            "streams": 10283
+          },
+          {
+            "date": "2026-11-27",
+            "pos": 56,
+            "streams": 11015
+          },
+          {
+            "date": "2026-11-28",
+            "pos": 54,
+            "streams": 11400
+          },
+          {
+            "date": "2026-11-29",
+            "pos": 56,
+            "streams": 10559
+          },
+          {
+            "date": "2026-11-30",
+            "pos": 55,
+            "streams": 10756
+          },
+          {
+            "date": "2026-12-01",
+            "pos": 60,
+            "streams": 9636
+          },
+          {
+            "date": "2026-12-02",
+            "pos": 50,
+            "streams": 10330
+          },
+          {
+            "date": "2026-12-03",
+            "pos": 45,
+            "streams": 11305
+          },
+          {
+            "date": "2026-12-04",
+            "pos": 48,
+            "streams": 13285
+          },
+          {
+            "date": "2026-12-05",
+            "pos": 45,
+            "streams": 13032
+          },
+          {
+            "date": "2026-12-06",
+            "pos": 43,
+            "streams": 11305
+          },
+          {
+            "date": "2026-12-07",
+            "pos": 42,
+            "streams": 11697
+          },
+          {
+            "date": "2026-12-08",
+            "pos": 45,
+            "streams": 11118
+          },
+          {
+            "date": "2026-12-09",
+            "pos": 58,
+            "streams": 10006
+          },
+          {
+            "date": "2026-12-10",
+            "pos": 32,
+            "streams": 12786
+          },
+          {
+            "date": "2026-12-11",
+            "pos": 31,
+            "streams": 14470
+          }
+        ]
+      },
+      "label": "℗ 2026 Global Records / Fresh Records",
+      "release_date": "2026-02-13",
+      "apple_url": "https://music.apple.com/ro/album/m%C4%83-sun%C4%83-nebunele/1876909507",
+      "genre": "Pop",
+      "daily": {
+        "pos": 31,
+        "pos_change": "+1",
+        "days": 299,
+        "peak": 2,
+        "streams": 14470,
+        "streams_change": 1684,
+        "streams_7d": 84414,
+        "streams_7d_change": 1185,
+        "total": 6300869,
+        "growth_7d_kworb": 0.014
+      },
+      "weekly": {
+        "pos": 40,
+        "pos_change": "+13",
+        "weeks": 43,
+        "peak": 3,
+        "streams": 83229,
+        "streams_change": 8228
+      }
+    },
+    {
+      "spotify_id": "2iv0HFAp8FNzH35irvm78r",
+      "artist": "Lazy Ed",
+      "title": "Cine te sună? (w/ Gya)",
+      "history": {
+        "weekly": [
+          {
+            "date": "2026-06-04",
+            "pos": 108,
+            "streams": 61251
+          },
+          {
+            "date": "2026-06-11",
+            "pos": 88,
+            "streams": 66130
+          },
+          {
+            "date": "2026-06-18",
+            "pos": 53,
+            "streams": 89360
+          },
+          {
+            "date": "2026-06-25",
+            "pos": 64,
+            "streams": 75716
+          },
+          {
+            "date": "2026-07-02",
+            "pos": 70,
+            "streams": 65666
+          },
+          {
+            "date": "2026-07-09",
+            "pos": 46,
+            "streams": 81836
+          },
+          {
+            "date": "2026-07-16",
+            "pos": 45,
+            "streams": 86951
+          },
+          {
+            "date": "2026-07-23",
+            "pos": 35,
+            "streams": 92439
+          },
+          {
+            "date": "2026-07-30",
+            "pos": 34,
+            "streams": 95828
+          },
+          {
+            "date": "2026-08-06",
+            "pos": 56,
+            "streams": 73267
+          },
+          {
+            "date": "2026-08-13",
+            "pos": 79,
+            "streams": 62337
+          },
+          {
+            "date": "2026-08-20",
+            "pos": 64,
+            "streams": 67864
+          },
+          {
+            "date": "2026-08-27",
+            "pos": 51,
+            "streams": 71470
+          },
+          {
+            "date": "2026-09-03",
+            "pos": 48,
+            "streams": 73093
+          },
+          {
+            "date": "2026-09-10",
+            "pos": 33,
+            "streams": 78240
+          },
+          {
+            "date": "2026-09-17",
+            "pos": 35,
+            "streams": 76841
+          },
+          {
+            "date": "2026-09-24",
+            "pos": 27,
+            "streams": 88258
+          },
+          {
+            "date": "2026-10-01",
+            "pos": 27,
+            "streams": 89523
+          },
+          {
+            "date": "2026-10-08",
+            "pos": 35,
+            "streams": 85686
+          },
+          {
+            "date": "2026-10-15",
+            "pos": 53,
+            "streams": 70383
+          },
+          {
+            "date": "2026-10-22",
+            "pos": 62,
+            "streams": 69126
+          },
+          {
+            "date": "2026-10-29",
+            "pos": 58,
+            "streams": 68367
+          },
+          {
+            "date": "2026-11-05",
+            "pos": 35,
+            "streams": 77112
+          },
+          {
+            "date": "2026-11-12",
+            "pos": 61,
+            "streams": 67601
+          },
+          {
+            "date": "2026-11-19",
+            "pos": 55,
+            "streams": 68421
+          },
+          {
+            "date": "2026-11-26",
+            "pos": 35,
+            "streams": 81750
+          },
+          {
+            "date": "2026-12-03",
+            "pos": 67,
+            "streams": 65800
+          },
+          {
+            "date": "2026-12-10",
+            "pos": 86,
+            "streams": 63308
+          }
+        ],
+        "daily": [
+          {
+            "date": "2026-11-11",
+            "pos": 92,
+            "streams": 7928
+          },
+          {
+            "date": "2026-11-12",
+            "pos": 96,
+            "streams": 7973
+          },
+          {
+            "date": "2026-11-13",
+            "pos": 70,
+            "streams": 9535
+          },
+          {
+            "date": "2026-11-14",
+            "pos": 84,
+            "streams": 8794
+          },
+          {
+            "date": "2026-11-15",
+            "pos": 70,
+            "streams": 8410
+          },
+          {
+            "date": "2026-11-16",
+            "pos": 60,
+            "streams": 9115
+          },
+          {
+            "date": "2026-11-17",
+            "pos": 71,
+            "streams": 8744
+          },
+          {
+            "date": "2026-11-18",
+            "pos": 28,
+            "streams": 11895
+          },
+          {
+            "date": "2026-11-19",
+            "pos": 31,
+            "streams": 11928
+          },
+          {
+            "date": "2026-11-20",
+            "pos": 35,
+            "streams": 12763
+          },
+          {
+            "date": "2026-11-21",
+            "pos": 35,
+            "streams": 11766
+          },
+          {
+            "date": "2026-11-22",
+            "pos": 34,
+            "streams": 10835
+          },
+          {
+            "date": "2026-11-23",
+            "pos": 31,
+            "streams": 11500
+          },
+          {
+            "date": "2026-11-24",
+            "pos": 30,
+            "streams": 11799
+          },
+          {
+            "date": "2026-11-25",
+            "pos": 37,
+            "streams": 11490
+          },
+          {
+            "date": "2026-11-26",
+            "pos": 40,
+            "streams": 11597
+          },
+          {
+            "date": "2026-11-27",
+            "pos": 40,
+            "streams": 12949
+          },
+          {
+            "date": "2026-11-28",
+            "pos": 70,
+            "streams": 10251
+          },
+          {
+            "date": "2026-11-29",
+            "pos": 76,
+            "streams": 9103
+          },
+          {
+            "date": "2026-11-30",
+            "pos": 70,
+            "streams": 9631
+          },
+          {
+            "date": "2026-12-01",
+            "pos": 118,
+            "streams": 7597
+          },
+          {
+            "date": "2026-12-02",
+            "pos": 100,
+            "streams": 7791
+          },
+          {
+            "date": "2026-12-03",
+            "pos": 94,
+            "streams": 8478
+          },
+          {
+            "date": "2026-12-04",
+            "pos": 100,
+            "streams": 9494
+          },
+          {
+            "date": "2026-12-05",
+            "pos": 143,
+            "streams": 7934
+          },
+          {
+            "date": "2026-12-06",
+            "pos": 103,
+            "streams": 7930
+          },
+          {
+            "date": "2026-12-07",
+            "pos": 73,
+            "streams": 9299
+          },
+          {
+            "date": "2026-12-08",
+            "pos": 61,
+            "streams": 10076
+          },
+          {
+            "date": "2026-12-09",
+            "pos": 74,
+            "streams": 9266
+          },
+          {
+            "date": "2026-12-10",
+            "pos": 76,
+            "streams": 9309
+          },
+          {
+            "date": "2026-12-11",
+            "pos": 46,
+            "streams": 12697
+          }
+        ]
+      },
+      "label": "℗ 2026 Global Records / Fresh Records",
+      "release_date": "2026-05-26",
+      "apple_url": "https://music.apple.com/ro/album/cine-te-sun%C4%83/6772286810",
+      "genre": "Pop",
+      "daily": {
+        "pos": 46,
+        "pos_change": "+30",
+        "days": 196,
+        "peak": 18,
+        "streams": 12697,
+        "streams_change": 3388,
+        "streams_7d": 66511,
+        "streams_7d_change": 3203,
+        "total": 2120424,
+        "growth_7d_kworb": 0.051
+      },
+      "weekly": {
+        "pos": 86,
+        "pos_change": "-19",
+        "weeks": 28,
+        "peak": 27,
+        "streams": 63308,
+        "streams_change": -2492
+      }
+    },
+    {
+      "spotify_id": "0JK8MMdQNg1hHV51b2lsBA",
+      "artist": "Lazy Ed",
+      "title": "Balans (w/ Mario )",
+      "history": {
+        "weekly": [
+          {
+            "date": "2026-04-09",
+            "pos": 80,
+            "streams": 71365
+          },
+          {
+            "date": "2026-04-16",
+            "pos": 36,
+            "streams": 94221
+          },
+          {
+            "date": "2026-04-23",
+            "pos": 39,
+            "streams": 94024
+          },
+          {
+            "date": "2026-04-30",
+            "pos": 44,
+            "streams": 88770
+          },
+          {
+            "date": "2026-05-07",
+            "pos": 51,
+            "streams": 83148
+          },
+          {
+            "date": "2026-05-14",
+            "pos": 64,
+            "streams": 70813
+          },
+          {
+            "date": "2026-05-21",
+            "pos": 65,
+            "streams": 76746
+          },
+          {
+            "date": "2026-05-28",
+            "pos": 70,
+            "streams": 74892
+          },
+          {
+            "date": "2026-06-04",
+            "pos": 68,
+            "streams": 74235
+          },
+          {
+            "date": "2026-06-11",
+            "pos": 59,
+            "streams": 83313
+          },
+          {
+            "date": "2026-06-18",
+            "pos": 47,
+            "streams": 93581
+          },
+          {
+            "date": "2026-06-25",
+            "pos": 53,
+            "streams": 81358
+          },
+          {
+            "date": "2026-07-02",
+            "pos": 62,
+            "streams": 69908
+          },
+          {
+            "date": "2026-07-09",
+            "pos": 53,
+            "streams": 76138
+          },
+          {
+            "date": "2026-07-16",
+            "pos": 63,
+            "streams": 70866
+          },
+          {
+            "date": "2026-07-23",
+            "pos": 67,
+            "streams": 68316
+          },
+          {
+            "date": "2026-07-30",
+            "pos": 59,
+            "streams": 73552
+          },
+          {
+            "date": "2026-08-06",
+            "pos": 54,
+            "streams": 74645
+          },
+          {
+            "date": "2026-08-13",
+            "pos": 63,
+            "streams": 66980
+          },
+          {
+            "date": "2026-08-20",
+            "pos": 54,
+            "streams": 74733
+          },
+          {
+            "date": "2026-08-27",
+            "pos": 43,
+            "streams": 79503
+          },
+          {
+            "date": "2026-09-03",
+            "pos": 38,
+            "streams": 80632
+          },
+          {
+            "date": "2026-09-10",
+            "pos": 29,
+            "streams": 81372
+          },
+          {
+            "date": "2026-09-17",
+            "pos": 22,
+            "streams": 92605
+          },
+          {
+            "date": "2026-09-24",
+            "pos": 32,
+            "streams": 81773
+          },
+          {
+            "date": "2026-10-01",
+            "pos": 40,
+            "streams": 80200
+          },
+          {
+            "date": "2026-10-08",
+            "pos": 24,
+            "streams": 95588
+          },
+          {
+            "date": "2026-10-15",
+            "pos": 17,
+            "streams": 111832
+          },
+          {
+            "date": "2026-10-22",
+            "pos": 30,
+            "streams": 87749
+          },
+          {
+            "date": "2026-10-29",
+            "pos": 37,
+            "streams": 79546
+          },
+          {
+            "date": "2026-11-05",
+            "pos": 29,
+            "streams": 84197
+          },
+          {
+            "date": "2026-11-12",
+            "pos": 20,
+            "streams": 98094
+          },
+          {
+            "date": "2026-11-19",
+            "pos": 27,
+            "streams": 84462
+          },
+          {
+            "date": "2026-11-26",
+            "pos": 36,
+            "streams": 79606
+          },
+          {
+            "date": "2026-12-03",
+            "pos": 50,
+            "streams": 76906
+          },
+          {
+            "date": "2026-12-10",
+            "pos": 67,
+            "streams": 68649
+          }
+        ],
+        "daily": [
+          {
+            "date": "2026-11-11",
+            "pos": 26,
+            "streams": 12712
+          },
+          {
+            "date": "2026-11-12",
+            "pos": 24,
+            "streams": 13081
+          },
+          {
+            "date": "2026-11-13",
+            "pos": 26,
+            "streams": 14079
+          },
+          {
+            "date": "2026-11-14",
+            "pos": 26,
+            "streams": 13473
+          },
+          {
+            "date": "2026-11-15",
+            "pos": 32,
+            "streams": 10927
+          },
+          {
+            "date": "2026-11-16",
+            "pos": 34,
+            "streams": 10969
+          },
+          {
+            "date": "2026-11-17",
+            "pos": 31,
+            "streams": 11448
+          },
+          {
+            "date": "2026-11-18",
+            "pos": 30,
+            "streams": 11666
+          },
+          {
+            "date": "2026-11-19",
+            "pos": 33,
+            "streams": 11900
+          },
+          {
+            "date": "2026-11-20",
+            "pos": 31,
+            "streams": 13046
+          },
+          {
+            "date": "2026-11-21",
+            "pos": 36,
+            "streams": 11739
+          },
+          {
+            "date": "2026-11-22",
+            "pos": 40,
+            "streams": 10253
+          },
+          {
+            "date": "2026-11-23",
+            "pos": 45,
+            "streams": 10067
+          },
+          {
+            "date": "2026-11-24",
+            "pos": 35,
+            "streams": 11034
+          },
+          {
+            "date": "2026-11-25",
+            "pos": 39,
+            "streams": 11378
+          },
+          {
+            "date": "2026-11-26",
+            "pos": 37,
+            "streams": 12089
+          },
+          {
+            "date": "2026-11-27",
+            "pos": 44,
+            "streams": 12754
+          },
+          {
+            "date": "2026-11-28",
+            "pos": 53,
+            "streams": 11424
+          },
+          {
+            "date": "2026-11-29",
+            "pos": 50,
+            "streams": 10857
+          },
+          {
+            "date": "2026-11-30",
+            "pos": 51,
+            "streams": 10993
+          },
+          {
+            "date": "2026-12-01",
+            "pos": 57,
+            "streams": 9750
+          },
+          {
+            "date": "2026-12-02",
+            "pos": 48,
+            "streams": 10484
+          },
+          {
+            "date": "2026-12-03",
+            "pos": 54,
+            "streams": 10644
+          },
+          {
+            "date": "2026-12-04",
+            "pos": 67,
+            "streams": 11489
+          },
+          {
+            "date": "2026-12-05",
+            "pos": 60,
+            "streams": 11490
+          },
+          {
+            "date": "2026-12-06",
+            "pos": 86,
+            "streams": 8468
+          },
+          {
+            "date": "2026-12-07",
+            "pos": 76,
+            "streams": 9106
+          },
+          {
+            "date": "2026-12-08",
+            "pos": 88,
+            "streams": 8699
+          },
+          {
+            "date": "2026-12-09",
+            "pos": 76,
+            "streams": 9139
+          },
+          {
+            "date": "2026-12-10",
+            "pos": 56,
+            "streams": 10258
+          },
+          {
+            "date": "2026-12-11",
+            "pos": 58,
+            "streams": 11652
+          }
+        ]
+      },
+      "label": "℗ 2026 Fresh Records / Global Records",
+      "release_date": "2026-01-15",
+      "apple_url": "https://music.apple.com/ro/album/balans/1867479243",
+      "genre": "Pop",
+      "daily": {
+        "pos": 58,
+        "pos_change": "-2",
+        "days": 255,
+        "peak": 9,
+        "streams": 11652,
+        "streams_change": 1394,
+        "streams_7d": 68812,
+        "streams_7d_change": 163,
+        "total": 2949885,
+        "growth_7d_kworb": 0.002
+      },
+      "weekly": {
+        "pos": 67,
+        "pos_change": "-17",
+        "weeks": 36,
+        "peak": 17,
+        "streams": 68649,
+        "streams_change": -8257
+      }
+    },
+    {
+      "spotify_id": "1yEqRiWmIaETc2FRHn7Jnr",
+      "artist": "Babasha",
+      "title": "Cât vrei tu",
+      "history": {
+        "weekly": [
+          {
+            "date": "2025-05-01",
+            "pos": 42,
+            "streams": 80592
+          },
+          {
+            "date": "2025-05-08",
+            "pos": 53,
+            "streams": 74583
+          },
+          {
+            "date": "2025-05-15",
+            "pos": 43,
+            "streams": 83944
+          },
+          {
+            "date": "2025-05-22",
+            "pos": 32,
+            "streams": 112668
+          },
+          {
+            "date": "2025-05-29",
+            "pos": 22,
+            "streams": 130535
+          },
+          {
+            "date": "2025-06-05",
+            "pos": 12,
+            "streams": 187583
+          },
+          {
+            "date": "2025-06-12",
+            "pos": 6,
+            "streams": 267837
+          },
+          {
+            "date": "2025-06-19",
+            "pos": 3,
+            "streams": 327159
+          },
+          {
+            "date": "2025-06-26",
+            "pos": 2,
+            "streams": 341863
+          },
+          {
+            "date": "2025-07-03",
+            "pos": 1,
+            "streams": 363463
+          },
+          {
+            "date": "2025-07-10",
+            "pos": 2,
+            "streams": 374390
+          },
+          {
+            "date": "2025-07-17",
+            "pos": 2,
+            "streams": 368499
+          },
+          {
+            "date": "2025-07-24",
+            "pos": 1,
+            "streams": 356322
+          },
+          {
+            "date": "2025-07-31",
+            "pos": 1,
+            "streams": 337983
+          },
+          {
+            "date": "2025-08-07",
+            "pos": 1,
+            "streams": 321769
+          },
+          {
+            "date": "2025-08-14",
+            "pos": 1,
+            "streams": 294593
+          },
+          {
+            "date": "2025-08-21",
+            "pos": 1,
+            "streams": 287786
+          },
+          {
+            "date": "2025-08-28",
+            "pos": 1,
+            "streams": 295389
+          },
+          {
+            "date": "2025-09-04",
+            "pos": 3,
+            "streams": 255937
+          },
+          {
+            "date": "2025-09-11",
+            "pos": 4,
+            "streams": 290853
+          },
+          {
+            "date": "2025-09-18",
+            "pos": 4,
+            "streams": 262858
+          },
+          {
+            "date": "2025-09-25",
+            "pos": 6,
+            "streams": 246012
+          },
+          {
+            "date": "2025-10-02",
+            "pos": 5,
+            "streams": 237869
+          },
+          {
+            "date": "2025-10-09",
+            "pos": 1,
+            "streams": 241105
+          },
+          {
+            "date": "2025-10-16",
+            "pos": 4,
+            "streams": 211236
+          },
+          {
+            "date": "2025-10-23",
+            "pos": 3,
+            "streams": 213795
+          },
+          {
+            "date": "2025-10-30",
+            "pos": 2,
+            "streams": 221564
+          },
+          {
+            "date": "2025-11-06",
+            "pos": 6,
+            "streams": 192358
+          },
+          {
+            "date": "2025-11-13",
+            "pos": 3,
+            "streams": 204229
+          },
+          {
+            "date": "2025-11-20",
+            "pos": 6,
+            "streams": 179986
+          },
+          {
+            "date": "2025-11-27",
+            "pos": 4,
+            "streams": 182550
+          },
+          {
+            "date": "2025-12-04",
+            "pos": 4,
+            "streams": 162005
+          },
+          {
+            "date": "2025-12-11",
+            "pos": 5,
+            "streams": 180915
+          },
+          {
+            "date": "2025-12-18",
+            "pos": 6,
+            "streams": 188746
+          },
+          {
+            "date": "2025-12-25",
+            "pos": 15,
+            "streams": 176212
+          },
+          {
+            "date": "2026-01-01",
+            "pos": 9,
+            "streams": 168652
+          },
+          {
+            "date": "2026-01-08",
+            "pos": 10,
+            "streams": 136891
+          },
+          {
+            "date": "2026-01-15",
+            "pos": 10,
+            "streams": 150607
+          },
+          {
+            "date": "2026-01-22",
+            "pos": 9,
+            "streams": 159237
+          },
+          {
+            "date": "2026-01-29",
+            "pos": 10,
+            "streams": 157939
+          },
+          {
+            "date": "2026-02-05",
+            "pos": 22,
+            "streams": 122670
+          },
+          {
+            "date": "2026-02-12",
+            "pos": 25,
+            "streams": 117489
+          },
+          {
+            "date": "2026-02-19",
+            "pos": 26,
+            "streams": 111430
+          },
+          {
+            "date": "2026-02-26",
+            "pos": 22,
+            "streams": 112508
+          },
+          {
+            "date": "2026-03-05",
+            "pos": 25,
+            "streams": 113204
+          },
+          {
+            "date": "2026-03-12",
+            "pos": 24,
+            "streams": 118273
+          },
+          {
+            "date": "2026-03-19",
+            "pos": 27,
+            "streams": 109890
+          },
+          {
+            "date": "2026-03-26",
+            "pos": 40,
+            "streams": 103995
+          },
+          {
+            "date": "2026-04-02",
+            "pos": 33,
+            "streams": 110303
+          },
+          {
+            "date": "2026-04-09",
+            "pos": 28,
+            "streams": 122375
+          },
+          {
+            "date": "2026-04-16",
+            "pos": 30,
+            "streams": 106894
+          },
+          {
+            "date": "2026-04-23",
+            "pos": 24,
+            "streams": 116214
+          },
+          {
+            "date": "2026-04-30",
+            "pos": 25,
+            "streams": 120617
+          },
+          {
+            "date": "2026-05-07",
+            "pos": 15,
+            "streams": 143673
+          },
+          {
+            "date": "2026-05-14",
+            "pos": 21,
+            "streams": 141063
+          },
+          {
+            "date": "2026-05-21",
+            "pos": 28,
+            "streams": 128252
+          },
+          {
+            "date": "2026-05-28",
+            "pos": 24,
+            "streams": 129505
+          },
+          {
+            "date": "2026-06-04",
+            "pos": 27,
+            "streams": 123196
+          },
+          {
+            "date": "2026-06-11",
+            "pos": 22,
+            "streams": 130288
+          },
+          {
+            "date": "2026-06-18",
+            "pos": 22,
+            "streams": 137120
+          },
+          {
+            "date": "2026-06-25",
+            "pos": 21,
+            "streams": 126267
+          },
+          {
+            "date": "2026-07-02",
+            "pos": 24,
+            "streams": 112409
+          },
+          {
+            "date": "2026-07-09",
+            "pos": 28,
+            "streams": 105825
+          },
+          {
+            "date": "2026-07-16",
+            "pos": 31,
+            "streams": 103035
+          },
+          {
+            "date": "2026-07-23",
+            "pos": 27,
+            "streams": 104652
+          },
+          {
+            "date": "2026-07-30",
+            "pos": 19,
+            "streams": 114296
+          },
+          {
+            "date": "2026-08-06",
+            "pos": 60,
+            "streams": 71000
+          },
+          {
+            "date": "2026-08-13",
+            "pos": 60,
+            "streams": 68288
+          },
+          {
+            "date": "2026-08-20",
+            "pos": 65,
+            "streams": 67778
+          },
+          {
+            "date": "2026-08-27",
+            "pos": 82,
+            "streams": 60192
+          },
+          {
+            "date": "2026-09-03",
+            "pos": 74,
+            "streams": 62654
+          },
+          {
+            "date": "2026-09-10",
+            "pos": 79,
+            "streams": 59503
+          },
+          {
+            "date": "2026-09-17",
+            "pos": 71,
+            "streams": 63477
+          },
+          {
+            "date": "2026-09-24",
+            "pos": 84,
+            "streams": 58241
+          },
+          {
+            "date": "2026-10-01",
+            "pos": 118,
+            "streams": 52379
+          },
+          {
+            "date": "2026-10-08",
+            "pos": 93,
+            "streams": 56687
+          },
+          {
+            "date": "2026-10-15",
+            "pos": 85,
+            "streams": 58758
+          },
+          {
+            "date": "2026-10-22",
+            "pos": 96,
+            "streams": 57502
+          },
+          {
+            "date": "2026-10-29",
+            "pos": 57,
+            "streams": 68393
+          },
+          {
+            "date": "2026-11-05",
+            "pos": 60,
+            "streams": 64758
+          },
+          {
+            "date": "2026-11-12",
+            "pos": 52,
+            "streams": 69733
+          },
+          {
+            "date": "2026-11-19",
+            "pos": 64,
+            "streams": 64672
+          },
+          {
+            "date": "2026-11-26",
+            "pos": 64,
+            "streams": 65630
+          },
+          {
+            "date": "2026-12-03",
+            "pos": 93,
+            "streams": 60231
+          },
+          {
+            "date": "2026-12-10",
+            "pos": 60,
+            "streams": 72059
+          }
+        ],
+        "daily": [
+          {
+            "date": "2026-11-11",
+            "pos": 67,
+            "streams": 8755
+          },
+          {
+            "date": "2026-11-12",
+            "pos": 79,
+            "streams": 8555
+          },
+          {
+            "date": "2026-11-13",
+            "pos": 68,
+            "streams": 9666
+          },
+          {
+            "date": "2026-11-14",
+            "pos": 57,
+            "streams": 10195
+          },
+          {
+            "date": "2026-11-15",
+            "pos": 68,
+            "streams": 8511
+          },
+          {
+            "date": "2026-11-16",
+            "pos": 74,
+            "streams": 8489
+          },
+          {
+            "date": "2026-11-17",
+            "pos": 60,
+            "streams": 9118
+          },
+          {
+            "date": "2026-11-18",
+            "pos": 62,
+            "streams": 8895
+          },
+          {
+            "date": "2026-11-19",
+            "pos": 53,
+            "streams": 9798
+          },
+          {
+            "date": "2026-11-20",
+            "pos": 57,
+            "streams": 10491
+          },
+          {
+            "date": "2026-11-21",
+            "pos": 50,
+            "streams": 10235
+          },
+          {
+            "date": "2026-11-22",
+            "pos": 38,
+            "streams": 10441
+          },
+          {
+            "date": "2026-11-23",
+            "pos": 70,
+            "streams": 8774
+          },
+          {
+            "date": "2026-11-24",
+            "pos": 70,
+            "streams": 8868
+          },
+          {
+            "date": "2026-11-25",
+            "pos": 76,
+            "streams": 8841
+          },
+          {
+            "date": "2026-11-26",
+            "pos": 110,
+            "streams": 7980
+          },
+          {
+            "date": "2026-11-27",
+            "pos": 116,
+            "streams": 8512
+          },
+          {
+            "date": "2026-11-28",
+            "pos": 95,
+            "streams": 8995
+          },
+          {
+            "date": "2026-11-29",
+            "pos": 107,
+            "streams": 7868
+          },
+          {
+            "date": "2026-11-30",
+            "pos": 95,
+            "streams": 8457
+          },
+          {
+            "date": "2026-12-01",
+            "pos": 63,
+            "streams": 9397
+          },
+          {
+            "date": "2026-12-02",
+            "pos": 111,
+            "streams": 7530
+          },
+          {
+            "date": "2026-12-03",
+            "pos": 68,
+            "streams": 9472
+          },
+          {
+            "date": "2026-12-04",
+            "pos": 78,
+            "streams": 10674
+          },
+          {
+            "date": "2026-12-05",
+            "pos": 70,
+            "streams": 10650
+          },
+          {
+            "date": "2026-12-06",
+            "pos": 63,
+            "streams": 9877
+          },
+          {
+            "date": "2026-12-07",
+            "pos": 59,
+            "streams": 10036
+          },
+          {
+            "date": "2026-12-08",
+            "pos": 50,
+            "streams": 10546
+          },
+          {
+            "date": "2026-12-09",
+            "pos": 40,
+            "streams": 11295
+          },
+          {
+            "date": "2026-12-10",
+            "pos": 90,
+            "streams": 8981
+          },
+          {
+            "date": "2026-12-11",
+            "pos": 65,
+            "streams": 10870
+          }
+        ]
+      },
+      "label": "℗ 2025 Global Records",
+      "release_date": "2025-04-25",
+      "apple_url": "https://music.apple.com/ro/album/c%C3%A2t-vrei-tu/1807260594",
+      "genre": "Europe",
+      "daily": {
+        "pos": 65,
+        "pos_change": "+25",
+        "days": 596,
+        "peak": 1,
+        "streams": 10870,
+        "streams_change": 1889,
+        "streams_7d": 72255,
+        "streams_7d_change": 196,
+        "total": 13326762,
+        "growth_7d_kworb": 0.003
+      },
+      "weekly": {
+        "pos": 60,
+        "pos_change": "+33",
+        "weeks": 85,
+        "peak": 1,
+        "streams": 72059,
+        "streams_change": 11828
+      }
+    },
+    {
+      "spotify_id": "1MlChz5MNNWw0MZwFZu7ho",
+      "artist": "Babasha",
+      "title": "Așa și așa (w/ Denis Ramniceanu)",
+      "history": {
+        "weekly": [
+          {
+            "date": "2026-05-07",
+            "pos": 52,
+            "streams": 82484
+          },
+          {
+            "date": "2026-05-14",
+            "pos": 2,
+            "streams": 368148
+          },
+          {
+            "date": "2026-05-21",
+            "pos": 2,
+            "streams": 488447
+          },
+          {
+            "date": "2026-05-28",
+            "pos": 2,
+            "streams": 433243
+          },
+          {
+            "date": "2026-06-04",
+            "pos": 2,
+            "streams": 304364
+          },
+          {
+            "date": "2026-06-11",
+            "pos": 4,
+            "streams": 243257
+          },
+          {
+            "date": "2026-06-18",
+            "pos": 4,
+            "streams": 228879
+          },
+          {
+            "date": "2026-06-25",
+            "pos": 5,
+            "streams": 208386
+          },
+          {
+            "date": "2026-07-02",
+            "pos": 5,
+            "streams": 186056
+          },
+          {
+            "date": "2026-07-09",
+            "pos": 4,
+            "streams": 216275
+          },
+          {
+            "date": "2026-07-16",
+            "pos": 7,
+            "streams": 187469
+          },
+          {
+            "date": "2026-07-23",
+            "pos": 6,
+            "streams": 179566
+          },
+          {
+            "date": "2026-07-30",
+            "pos": 7,
+            "streams": 162199
+          },
+          {
+            "date": "2026-08-06",
+            "pos": 18,
+            "streams": 125067
+          },
+          {
+            "date": "2026-08-13",
+            "pos": 15,
+            "streams": 115774
+          },
+          {
+            "date": "2026-08-20",
+            "pos": 20,
+            "streams": 109260
+          },
+          {
+            "date": "2026-08-27",
+            "pos": 27,
+            "streams": 95692
+          },
+          {
+            "date": "2026-09-03",
+            "pos": 32,
+            "streams": 85404
+          },
+          {
+            "date": "2026-09-10",
+            "pos": 45,
+            "streams": 72056
+          },
+          {
+            "date": "2026-09-17",
+            "pos": 46,
+            "streams": 72247
+          },
+          {
+            "date": "2026-09-24",
+            "pos": 53,
+            "streams": 73275
+          },
+          {
+            "date": "2026-10-01",
+            "pos": 54,
+            "streams": 69679
+          },
+          {
+            "date": "2026-10-08",
+            "pos": 56,
+            "streams": 69198
+          },
+          {
+            "date": "2026-10-15",
+            "pos": 38,
+            "streams": 78737
+          },
+          {
+            "date": "2026-10-22",
+            "pos": 40,
+            "streams": 79184
+          },
+          {
+            "date": "2026-10-29",
+            "pos": 41,
+            "streams": 76242
+          },
+          {
+            "date": "2026-11-05",
+            "pos": 42,
+            "streams": 71862
+          },
+          {
+            "date": "2026-11-12",
+            "pos": 40,
+            "streams": 77514
+          },
+          {
+            "date": "2026-11-19",
+            "pos": 41,
+            "streams": 73412
+          },
+          {
+            "date": "2026-11-26",
+            "pos": 56,
+            "streams": 68193
+          },
+          {
+            "date": "2026-12-03",
+            "pos": 70,
+            "streams": 64505
+          },
+          {
+            "date": "2026-12-10",
+            "pos": 88,
+            "streams": 63138
+          }
+        ],
+        "daily": [
+          {
+            "date": "2026-11-11",
+            "pos": 32,
+            "streams": 11695
+          },
+          {
+            "date": "2026-11-12",
+            "pos": 38,
+            "streams": 10832
+          },
+          {
+            "date": "2026-11-13",
+            "pos": 46,
+            "streams": 10992
+          },
+          {
+            "date": "2026-11-14",
+            "pos": 34,
+            "streams": 11837
+          },
+          {
+            "date": "2026-11-15",
+            "pos": 28,
+            "streams": 11053
+          },
+          {
+            "date": "2026-11-16",
+            "pos": 32,
+            "streams": 11238
+          },
+          {
+            "date": "2026-11-17",
+            "pos": 64,
+            "streams": 8940
+          },
+          {
+            "date": "2026-11-18",
+            "pos": 56,
+            "streams": 9380
+          },
+          {
+            "date": "2026-11-19",
+            "pos": 52,
+            "streams": 9972
+          },
+          {
+            "date": "2026-11-20",
+            "pos": 43,
+            "streams": 11509
+          },
+          {
+            "date": "2026-11-21",
+            "pos": 109,
+            "streams": 7759
+          },
+          {
+            "date": "2026-11-22",
+            "pos": 43,
+            "streams": 10021
+          },
+          {
+            "date": "2026-11-23",
+            "pos": 42,
+            "streams": 10304
+          },
+          {
+            "date": "2026-11-24",
+            "pos": 45,
+            "streams": 10481
+          },
+          {
+            "date": "2026-11-25",
+            "pos": 58,
+            "streams": 10095
+          },
+          {
+            "date": "2026-11-26",
+            "pos": 107,
+            "streams": 8024
+          },
+          {
+            "date": "2026-11-27",
+            "pos": 71,
+            "streams": 10056
+          },
+          {
+            "date": "2026-11-28",
+            "pos": 56,
+            "streams": 11249
+          },
+          {
+            "date": "2026-11-29",
+            "pos": 60,
+            "streams": 10221
+          },
+          {
+            "date": "2026-11-30",
+            "pos": 59,
+            "streams": 10190
+          },
+          {
+            "date": "2026-12-01",
+            "pos": 127,
+            "streams": 7324
+          },
+          {
+            "date": "2026-12-02",
+            "pos": 110,
+            "streams": 7530
+          },
+          {
+            "date": "2026-12-03",
+            "pos": 110,
+            "streams": 7935
+          },
+          {
+            "date": "2026-12-04",
+            "pos": 87,
+            "streams": 10038
+          },
+          {
+            "date": "2026-12-05",
+            "pos": 93,
+            "streams": 9427
+          },
+          {
+            "date": "2026-12-06",
+            "pos": 101,
+            "streams": 7985
+          },
+          {
+            "date": "2026-12-07",
+            "pos": 106,
+            "streams": 8114
+          },
+          {
+            "date": "2026-12-08",
+            "pos": 64,
+            "streams": 9689
+          },
+          {
+            "date": "2026-12-09",
+            "pos": 90,
+            "streams": 8468
+          },
+          {
+            "date": "2026-12-10",
+            "pos": 70,
+            "streams": 9417
+          },
+          {
+            "date": "2026-12-11",
+            "pos": 74,
+            "streams": 10311
+          }
+        ]
+      },
+      "label": "℗ 2026 Global Records",
+      "release_date": "2026-05-05",
+      "apple_url": "https://music.apple.com/ro/album/a%C8%99a-%C8%99i-a%C8%99a/1895599575",
+      "genre": "Europe",
+      "daily": {
+        "pos": 74,
+        "pos_change": "-4",
+        "days": 221,
+        "peak": 1,
+        "streams": 10311,
+        "streams_change": 894,
+        "streams_7d": 63411,
+        "streams_7d_change": 273,
+        "total": 4839234,
+        "growth_7d_kworb": 0.004
+      },
+      "weekly": {
+        "pos": 88,
+        "pos_change": "-18",
+        "weeks": 32,
+        "peak": 2,
+        "streams": 63138,
+        "streams_change": -1367
+      }
+    },
+    {
+      "spotify_id": "6iPBnOlhX2VSN8uVG3UEbo",
+      "artist": "rares",
+      "title": "Regele pe reggaeton (w/ Ursaru)",
+      "history": {
+        "weekly": [
+          {
+            "date": "2026-05-14",
+            "pos": 46,
+            "streams": 85522
+          },
+          {
+            "date": "2026-05-21",
+            "pos": 18,
+            "streams": 148450
+          },
+          {
+            "date": "2026-05-28",
+            "pos": 12,
+            "streams": 190014
+          },
+          {
+            "date": "2026-06-04",
+            "pos": 12,
+            "streams": 165727
+          },
+          {
+            "date": "2026-06-11",
+            "pos": 17,
+            "streams": 147812
+          },
+          {
+            "date": "2026-06-18",
+            "pos": 20,
+            "streams": 139260
+          },
+          {
+            "date": "2026-06-25",
+            "pos": 22,
+            "streams": 122506
+          },
+          {
+            "date": "2026-07-02",
+            "pos": 20,
+            "streams": 126840
+          },
+          {
+            "date": "2026-07-09",
+            "pos": 15,
+            "streams": 136062
+          },
+          {
+            "date": "2026-07-16",
+            "pos": 17,
+            "streams": 129616
+          },
+          {
+            "date": "2026-07-23",
+            "pos": 19,
+            "streams": 123814
+          },
+          {
+            "date": "2026-07-30",
+            "pos": 17,
+            "streams": 125436
+          },
+          {
+            "date": "2026-08-06",
+            "pos": 21,
+            "streams": 110314
+          },
+          {
+            "date": "2026-08-13",
+            "pos": 24,
+            "streams": 105600
+          },
+          {
+            "date": "2026-08-20",
+            "pos": 21,
+            "streams": 105574
+          },
+          {
+            "date": "2026-08-27",
+            "pos": 23,
+            "streams": 104240
+          },
+          {
+            "date": "2026-09-03",
+            "pos": 29,
+            "streams": 89305
+          },
+          {
+            "date": "2026-09-10",
+            "pos": 37,
+            "streams": 77453
+          },
+          {
+            "date": "2026-09-17",
+            "pos": 34,
+            "streams": 77204
+          },
+          {
+            "date": "2026-09-24",
+            "pos": 44,
+            "streams": 77341
+          },
+          {
+            "date": "2026-10-01",
+            "pos": 49,
+            "streams": 74781
+          },
+          {
+            "date": "2026-10-08",
+            "pos": 49,
+            "streams": 73754
+          },
+          {
+            "date": "2026-10-15",
+            "pos": 57,
+            "streams": 68522
+          },
+          {
+            "date": "2026-10-22",
+            "pos": 52,
+            "streams": 72822
+          },
+          {
+            "date": "2026-10-29",
+            "pos": 51,
+            "streams": 71082
+          },
+          {
+            "date": "2026-11-05",
+            "pos": 40,
+            "streams": 72679
+          },
+          {
+            "date": "2026-11-12",
+            "pos": 35,
+            "streams": 81671
+          },
+          {
+            "date": "2026-11-19",
+            "pos": 47,
+            "streams": 70213
+          },
+          {
+            "date": "2026-11-26",
+            "pos": 55,
+            "streams": 68265
+          },
+          {
+            "date": "2026-12-03",
+            "pos": 72,
+            "streams": 64197
+          },
+          {
+            "date": "2026-12-10",
+            "pos": 92,
+            "streams": 62185
+          }
+        ],
+        "daily": [
+          {
+            "date": "2026-11-11",
+            "pos": 48,
+            "streams": 10033
+          },
+          {
+            "date": "2026-11-12",
+            "pos": 42,
+            "streams": 10534
+          },
+          {
+            "date": "2026-11-13",
+            "pos": 39,
+            "streams": 11548
+          },
+          {
+            "date": "2026-11-14",
+            "pos": 47,
+            "streams": 10815
+          },
+          {
+            "date": "2026-11-15",
+            "pos": 61,
+            "streams": 8791
+          },
+          {
+            "date": "2026-11-16",
+            "pos": 45,
+            "streams": 10255
+          },
+          {
+            "date": "2026-11-17",
+            "pos": 55,
+            "streams": 9505
+          },
+          {
+            "date": "2026-11-18",
+            "pos": 52,
+            "streams": 9588
+          },
+          {
+            "date": "2026-11-19",
+            "pos": 55,
+            "streams": 9711
+          },
+          {
+            "date": "2026-11-20",
+            "pos": 54,
+            "streams": 10816
+          },
+          {
+            "date": "2026-11-21",
+            "pos": 59,
+            "streams": 9570
+          },
+          {
+            "date": "2026-11-22",
+            "pos": 47,
+            "streams": 9727
+          },
+          {
+            "date": "2026-11-23",
+            "pos": 72,
+            "streams": 8748
+          },
+          {
+            "date": "2026-11-24",
+            "pos": 58,
+            "streams": 9465
+          },
+          {
+            "date": "2026-11-25",
+            "pos": 62,
+            "streams": 9772
+          },
+          {
+            "date": "2026-11-26",
+            "pos": 57,
+            "streams": 10167
+          },
+          {
+            "date": "2026-11-27",
+            "pos": 66,
+            "streams": 10373
+          },
+          {
+            "date": "2026-11-28",
+            "pos": 66,
+            "streams": 10560
+          },
+          {
+            "date": "2026-11-29",
+            "pos": 65,
+            "streams": 9477
+          },
+          {
+            "date": "2026-11-30",
+            "pos": 76,
+            "streams": 9331
+          },
+          {
+            "date": "2026-12-01",
+            "pos": 122,
+            "streams": 7477
+          },
+          {
+            "date": "2026-12-02",
+            "pos": 91,
+            "streams": 7948
+          },
+          {
+            "date": "2026-12-03",
+            "pos": 76,
+            "streams": 9031
+          },
+          {
+            "date": "2026-12-04",
+            "pos": 98,
+            "streams": 9629
+          },
+          {
+            "date": "2026-12-05",
+            "pos": 85,
+            "streams": 9893
+          },
+          {
+            "date": "2026-12-06",
+            "pos": 119,
+            "streams": 7593
+          },
+          {
+            "date": "2026-12-07",
+            "pos": 114,
+            "streams": 7957
+          },
+          {
+            "date": "2026-12-08",
+            "pos": 78,
+            "streams": 8952
+          },
+          {
+            "date": "2026-12-09",
+            "pos": 77,
+            "streams": 9119
+          },
+          {
+            "date": "2026-12-10",
+            "pos": 87,
+            "streams": 9042
+          },
+          {
+            "date": "2026-12-11",
+            "pos": 79,
+            "streams": 10097
+          }
+        ]
+      },
+      "label": "℗ 2026 Global Records",
+      "release_date": "2026-05-08",
+      "apple_url": "https://music.apple.com/ro/album/regele-pe-reggaeton/1886714926",
+      "genre": "Latin Urban",
+      "daily": {
+        "pos": 79,
+        "pos_change": "+8",
+        "days": 218,
+        "peak": 9,
+        "streams": 10097,
+        "streams_change": 1055,
+        "streams_7d": 62653,
+        "streams_7d_change": 468,
+        "total": 3178358,
+        "growth_7d_kworb": 0.008
+      },
+      "weekly": {
+        "pos": 92,
+        "pos_change": "-20",
+        "weeks": 31,
+        "peak": 12,
+        "streams": 62185,
+        "streams_change": -2012
+      }
+    },
+    {
+      "spotify_id": "1wyENx3L7pUx7guf0fXhJk",
+      "artist": "Luci Diamantul",
+      "title": "Mesaje dimineața (w/ Babasha)",
+      "history": {
+        "weekly": [
+          {
+            "date": "2026-10-15",
+            "pos": 82,
+            "streams": 59559
+          },
+          {
+            "date": "2026-10-22",
+            "pos": 19,
+            "streams": 105467
+          },
+          {
+            "date": "2026-10-29",
+            "pos": 6,
+            "streams": 150837
+          },
+          {
+            "date": "2026-11-05",
+            "pos": 6,
+            "streams": 129861
+          },
+          {
+            "date": "2026-11-12",
+            "pos": 32,
+            "streams": 84461
+          },
+          {
+            "date": "2026-11-19",
+            "pos": 49,
+            "streams": 69833
+          },
+          {
+            "date": "2026-11-26",
+            "pos": 62,
+            "streams": 65748
+          },
+          {
+            "date": "2026-12-03",
+            "pos": 88,
+            "streams": 60990
+          },
+          {
+            "date": "2026-12-10",
+            "pos": 114,
+            "streams": 56087
+          }
+        ],
+        "daily": [
+          {
+            "date": "2026-11-11",
+            "pos": 40,
+            "streams": 10263
+          },
+          {
+            "date": "2026-11-12",
+            "pos": 50,
+            "streams": 9609
+          },
+          {
+            "date": "2026-11-13",
+            "pos": 40,
+            "streams": 11526
+          },
+          {
+            "date": "2026-11-14",
+            "pos": 46,
+            "streams": 10821
+          },
+          {
+            "date": "2026-11-15",
+            "pos": 58,
+            "streams": 8840
+          },
+          {
+            "date": "2026-11-16",
+            "pos": 62,
+            "streams": 8984
+          },
+          {
+            "date": "2026-11-17",
+            "pos": 62,
+            "streams": 9069
+          },
+          {
+            "date": "2026-11-18",
+            "pos": 48,
+            "streams": 10011
+          },
+          {
+            "date": "2026-11-19",
+            "pos": 43,
+            "streams": 10582
+          },
+          {
+            "date": "2026-11-20",
+            "pos": 42,
+            "streams": 11609
+          },
+          {
+            "date": "2026-11-21",
+            "pos": 48,
+            "streams": 10540
+          },
+          {
+            "date": "2026-11-22",
+            "pos": 57,
+            "streams": 9141
+          },
+          {
+            "date": "2026-11-23",
+            "pos": 60,
+            "streams": 9177
+          },
+          {
+            "date": "2026-11-24",
+            "pos": 62,
+            "streams": 9177
+          },
+          {
+            "date": "2026-11-25",
+            "pos": 96,
+            "streams": 8042
+          },
+          {
+            "date": "2026-11-26",
+            "pos": 105,
+            "streams": 8062
+          },
+          {
+            "date": "2026-11-27",
+            "pos": 89,
+            "streams": 9376
+          },
+          {
+            "date": "2026-11-28",
+            "pos": 76,
+            "streams": 9856
+          },
+          {
+            "date": "2026-11-29",
+            "pos": 88,
+            "streams": 8450
+          },
+          {
+            "date": "2026-11-30",
+            "pos": 74,
+            "streams": 9523
+          },
+          {
+            "date": "2026-12-01",
+            "pos": 87,
+            "streams": 8282
+          },
+          {
+            "date": "2026-12-02",
+            "pos": 96,
+            "streams": 7841
+          },
+          {
+            "date": "2026-12-03",
+            "pos": 121,
+            "streams": 7662
+          },
+          {
+            "date": "2026-12-04",
+            "pos": 120,
+            "streams": 8853
+          },
+          {
+            "date": "2026-12-05",
+            "pos": 151,
+            "streams": 7744
+          },
+          {
+            "date": "2026-12-06",
+            "pos": 128,
+            "streams": 7426
+          },
+          {
+            "date": "2026-12-07",
+            "pos": 117,
+            "streams": 7894
+          },
+          {
+            "date": "2026-12-08",
+            "pos": 87,
+            "streams": 8717
+          },
+          {
+            "date": "2026-12-09",
+            "pos": 142,
+            "streams": 7077
+          },
+          {
+            "date": "2026-12-10",
+            "pos": 103,
+            "streams": 8376
+          },
+          {
+            "date": "2026-12-11",
+            "pos": 89,
+            "streams": 9823
+          }
+        ]
+      },
+      "label": "℗ 2026 Global Records",
+      "release_date": "2026-10-09",
+      "apple_url": "https://music.apple.com/ro/album/mesaje-diminea%C8%9Ba/6819268159",
+      "genre": "Europe",
+      "daily": {
+        "pos": 89,
+        "pos_change": "+14",
+        "days": 64,
+        "peak": 2,
+        "streams": 9823,
+        "streams_change": 1447,
+        "streams_7d": 57057,
+        "streams_7d_change": 970,
+        "total": 792666,
+        "growth_7d_kworb": 0.017
+      },
+      "weekly": {
+        "pos": 114,
+        "pos_change": "-26",
+        "weeks": 9,
+        "peak": 6,
+        "streams": 56087,
+        "streams_change": -4903
+      }
+    },
+    {
+      "spotify_id": "3ia9wVJVCCxpixci3dXlxB",
+      "artist": "Lazy Ed",
+      "title": "Mor după tine (w/ JO)",
+      "history": {
+        "weekly": [
+          {
+            "date": "2026-04-09",
+            "pos": 4,
+            "streams": 271412
+          },
+          {
+            "date": "2026-04-16",
+            "pos": 1,
+            "streams": 354331
+          },
+          {
+            "date": "2026-04-23",
+            "pos": 1,
+            "streams": 362633
+          },
+          {
+            "date": "2026-04-30",
+            "pos": 2,
+            "streams": 298858
+          },
+          {
+            "date": "2026-05-07",
+            "pos": 6,
+            "streams": 241986
+          },
+          {
+            "date": "2026-05-14",
+            "pos": 10,
+            "streams": 192126
+          },
+          {
+            "date": "2026-05-21",
+            "pos": 12,
+            "streams": 200362
+          },
+          {
+            "date": "2026-05-28",
+            "pos": 9,
+            "streams": 209272
+          },
+          {
+            "date": "2026-06-04",
+            "pos": 7,
+            "streams": 201199
+          },
+          {
+            "date": "2026-06-11",
+            "pos": 7,
+            "streams": 204516
+          },
+          {
+            "date": "2026-06-18",
+            "pos": 9,
+            "streams": 183215
+          },
+          {
+            "date": "2026-06-25",
+            "pos": 6,
+            "streams": 186410
+          },
+          {
+            "date": "2026-07-02",
+            "pos": 8,
+            "streams": 158623
+          },
+          {
+            "date": "2026-07-09",
+            "pos": 18,
+            "streams": 123535
+          },
+          {
+            "date": "2026-07-16",
+            "pos": 19,
+            "streams": 121367
+          },
+          {
+            "date": "2026-07-23",
+            "pos": 21,
+            "streams": 117398
+          },
+          {
+            "date": "2026-07-30",
+            "pos": 20,
+            "streams": 113523
+          },
+          {
+            "date": "2026-08-06",
+            "pos": 28,
+            "streams": 104237
+          },
+          {
+            "date": "2026-08-13",
+            "pos": 27,
+            "streams": 103927
+          },
+          {
+            "date": "2026-08-20",
+            "pos": 22,
+            "streams": 104603
+          },
+          {
+            "date": "2026-08-27",
+            "pos": 33,
+            "streams": 89616
+          },
+          {
+            "date": "2026-09-03",
+            "pos": 34,
+            "streams": 84275
+          },
+          {
+            "date": "2026-09-10",
+            "pos": 26,
+            "streams": 82263
+          },
+          {
+            "date": "2026-09-17",
+            "pos": 31,
+            "streams": 78783
+          },
+          {
+            "date": "2026-09-24",
+            "pos": 39,
+            "streams": 79311
+          },
+          {
+            "date": "2026-10-01",
+            "pos": 48,
+            "streams": 75753
+          },
+          {
+            "date": "2026-10-08",
+            "pos": 44,
+            "streams": 75926
+          },
+          {
+            "date": "2026-10-15",
+            "pos": 47,
+            "streams": 72370
+          },
+          {
+            "date": "2026-10-22",
+            "pos": 70,
+            "streams": 66229
+          },
+          {
+            "date": "2026-10-29",
+            "pos": 85,
+            "streams": 59632
+          },
+          {
+            "date": "2026-11-05",
+            "pos": 63,
+            "streams": 62672
+          },
+          {
+            "date": "2026-11-12",
+            "pos": 65,
+            "streams": 66151
+          },
+          {
+            "date": "2026-11-19",
+            "pos": 91,
+            "streams": 55028
+          },
+          {
+            "date": "2026-11-26",
+            "pos": 72,
+            "streams": 60537
+          },
+          {
+            "date": "2026-12-03",
+            "pos": 65,
+            "streams": 66050
+          },
+          {
+            "date": "2026-12-10",
+            "pos": 63,
+            "streams": 70848
+          }
+        ],
+        "daily": [
+          {
+            "date": "2026-11-11",
+            "pos": 89,
+            "streams": 7987
+          },
+          {
+            "date": "2026-11-12",
+            "pos": 115,
+            "streams": 7478
+          },
+          {
+            "date": "2026-11-13",
+            "pos": 108,
+            "streams": 8336
+          },
+          {
+            "date": "2026-11-14",
+            "pos": 96,
+            "streams": 8343
+          },
+          {
+            "date": "2026-11-15",
+            "pos": 95,
+            "streams": 7446
+          },
+          {
+            "date": "2026-11-16",
+            "pos": 127,
+            "streams": 6959
+          },
+          {
+            "date": "2026-11-17",
+            "pos": 101,
+            "streams": 7545
+          },
+          {
+            "date": "2026-11-18",
+            "pos": 93,
+            "streams": 7921
+          },
+          {
+            "date": "2026-11-19",
+            "pos": 82,
+            "streams": 8478
+          },
+          {
+            "date": "2026-11-20",
+            "pos": 82,
+            "streams": 9196
+          },
+          {
+            "date": "2026-11-21",
+            "pos": 80,
+            "streams": 8687
+          },
+          {
+            "date": "2026-11-22",
+            "pos": 94,
+            "streams": 7506
+          },
+          {
+            "date": "2026-11-23",
+            "pos": 90,
+            "streams": 7909
+          },
+          {
+            "date": "2026-11-24",
+            "pos": 100,
+            "streams": 7811
+          },
+          {
+            "date": "2026-11-25",
+            "pos": 67,
+            "streams": 9402
+          },
+          {
+            "date": "2026-11-26",
+            "pos": 64,
+            "streams": 10026
+          },
+          {
+            "date": "2026-11-27",
+            "pos": 65,
+            "streams": 10381
+          },
+          {
+            "date": "2026-11-28",
+            "pos": 67,
+            "streams": 10524
+          },
+          {
+            "date": "2026-11-29",
+            "pos": 68,
+            "streams": 9417
+          },
+          {
+            "date": "2026-11-30",
+            "pos": 75,
+            "streams": 9381
+          },
+          {
+            "date": "2026-12-01",
+            "pos": 73,
+            "streams": 8890
+          },
+          {
+            "date": "2026-12-02",
+            "pos": 92,
+            "streams": 7944
+          },
+          {
+            "date": "2026-12-03",
+            "pos": 67,
+            "streams": 9513
+          },
+          {
+            "date": "2026-12-04",
+            "pos": 69,
+            "streams": 11313
+          },
+          {
+            "date": "2026-12-05",
+            "pos": 62,
+            "streams": 11307
+          },
+          {
+            "date": "2026-12-06",
+            "pos": 69,
+            "streams": 9600
+          },
+          {
+            "date": "2026-12-07",
+            "pos": 60,
+            "streams": 9925
+          },
+          {
+            "date": "2026-12-08",
+            "pos": 66,
+            "streams": 9525
+          },
+          {
+            "date": "2026-12-09",
+            "pos": 56,
+            "streams": 10072
+          },
+          {
+            "date": "2026-12-10",
+            "pos": 83,
+            "streams": 9106
+          },
+          {
+            "date": "2026-12-11",
+            "pos": 92,
+            "streams": 9724
+          }
+        ]
+      },
+      "label": "℗ 2026 Global Records / Fresh Records / HaHaHa Productions / JO",
+      "release_date": "2026-04-02",
+      "apple_url": "https://music.apple.com/ro/album/mor-dup%C4%83-tine/1888153520",
+      "genre": "Pop",
+      "daily": {
+        "pos": 92,
+        "pos_change": "-9",
+        "days": 254,
+        "peak": 1,
+        "streams": 9724,
+        "streams_change": 618,
+        "streams_7d": 69259,
+        "streams_7d_change": -1589,
+        "total": 5027841,
+        "growth_7d_kworb": -0.022
+      },
+      "weekly": {
+        "pos": 63,
+        "pos_change": "+2",
+        "weeks": 36,
+        "peak": 1,
+        "streams": 70848,
+        "streams_change": 4798
+      }
+    },
+    {
+      "spotify_id": "3x380J5Y7jLYz9x8vvzKvb",
+      "artist": "Babasha",
+      "title": "Papaya",
+      "history": {
+        "weekly": [
+          {
+            "date": "2026-02-26",
+            "pos": 70,
+            "streams": 67744
+          },
+          {
+            "date": "2026-03-05",
+            "pos": 82,
+            "streams": 65532
+          },
+          {
+            "date": "2026-03-12",
+            "pos": 61,
+            "streams": 76518
+          },
+          {
+            "date": "2026-03-19",
+            "pos": 22,
+            "streams": 128156
+          },
+          {
+            "date": "2026-03-26",
+            "pos": 22,
+            "streams": 137756
+          },
+          {
+            "date": "2026-04-02",
+            "pos": 14,
+            "streams": 159823
+          },
+          {
+            "date": "2026-04-09",
+            "pos": 11,
+            "streams": 204995
+          },
+          {
+            "date": "2026-04-16",
+            "pos": 9,
+            "streams": 193733
+          },
+          {
+            "date": "2026-04-23",
+            "pos": 7,
+            "streams": 206377
+          },
+          {
+            "date": "2026-04-30",
+            "pos": 7,
+            "streams": 203785
+          },
+          {
+            "date": "2026-05-07",
+            "pos": 7,
+            "streams": 237369
+          },
+          {
+            "date": "2026-05-14",
+            "pos": 8,
+            "streams": 220681
+          },
+          {
+            "date": "2026-05-21",
+            "pos": 9,
+            "streams": 215014
+          },
+          {
+            "date": "2026-05-28",
+            "pos": 10,
+            "streams": 205193
+          },
+          {
+            "date": "2026-06-04",
+            "pos": 10,
+            "streams": 184056
+          },
+          {
+            "date": "2026-06-11",
+            "pos": 9,
+            "streams": 184805
+          },
+          {
+            "date": "2026-06-18",
+            "pos": 7,
+            "streams": 188804
+          },
+          {
+            "date": "2026-06-25",
+            "pos": 8,
+            "streams": 185756
+          },
+          {
+            "date": "2026-07-02",
+            "pos": 12,
+            "streams": 143164
+          },
+          {
+            "date": "2026-07-09",
+            "pos": 29,
+            "streams": 104154
+          },
+          {
+            "date": "2026-07-16",
+            "pos": 30,
+            "streams": 103275
+          },
+          {
+            "date": "2026-07-23",
+            "pos": 34,
+            "streams": 94935
+          },
+          {
+            "date": "2026-07-30",
+            "pos": 35,
+            "streams": 95656
+          },
+          {
+            "date": "2026-08-06",
+            "pos": 41,
+            "streams": 82797
+          },
+          {
+            "date": "2026-08-13",
+            "pos": 42,
+            "streams": 82241
+          },
+          {
+            "date": "2026-08-20",
+            "pos": 48,
+            "streams": 77467
+          },
+          {
+            "date": "2026-08-27",
+            "pos": 60,
+            "streams": 68115
+          },
+          {
+            "date": "2026-09-03",
+            "pos": 57,
+            "streams": 68825
+          },
+          {
+            "date": "2026-09-10",
+            "pos": 50,
+            "streams": 68591
+          },
+          {
+            "date": "2026-09-17",
+            "pos": 75,
+            "streams": 62705
+          },
+          {
+            "date": "2026-09-24",
+            "pos": 57,
+            "streams": 68208
+          },
+          {
+            "date": "2026-10-01",
+            "pos": 93,
+            "streams": 55961
+          },
+          {
+            "date": "2026-10-08",
+            "pos": 72,
+            "streams": 61929
+          },
+          {
+            "date": "2026-10-15",
+            "pos": 77,
+            "streams": 61417
+          },
+          {
+            "date": "2026-10-22",
+            "pos": 120,
+            "streams": 53457
+          },
+          {
+            "date": "2026-10-29",
+            "pos": 103,
+            "streams": 54648
+          },
+          {
+            "date": "2026-11-05",
+            "pos": 121,
+            "streams": 48459
+          },
+          {
+            "date": "2026-11-12",
+            "pos": 119,
+            "streams": 52772
+          },
+          {
+            "date": "2026-11-19",
+            "pos": 135,
+            "streams": 49214
+          },
+          {
+            "date": "2026-11-26",
+            "pos": 178,
+            "streams": 45027
+          },
+          {
+            "date": "2026-12-03",
+            "pos": 157,
+            "streams": 48482
+          },
+          {
+            "date": "2026-12-10",
+            "pos": 83,
+            "streams": 63986
+          }
+        ],
+        "daily": [
+          {
+            "date": "2026-11-09",
+            "pos": 122,
+            "streams": 7517
+          },
+          {
+            "date": "2026-11-10",
+            "pos": 130,
+            "streams": 7223
+          },
+          {
+            "date": "2026-11-11",
+            "pos": 153,
+            "streams": 6765
+          },
+          {
+            "date": "2026-11-12",
+            "pos": 152,
+            "streams": 6741
+          },
+          {
+            "date": "2026-11-13",
+            "pos": 149,
+            "streams": 7508
+          },
+          {
+            "date": "2026-11-14",
+            "pos": 105,
+            "streams": 8192
+          },
+          {
+            "date": "2026-11-15",
+            "pos": 124,
+            "streams": 6960
+          },
+          {
+            "date": "2026-11-16",
+            "pos": 150,
+            "streams": 6662
+          },
+          {
+            "date": "2026-11-17",
+            "pos": 128,
+            "streams": 7012
+          },
+          {
+            "date": "2026-11-18",
+            "pos": 149,
+            "streams": 6540
+          },
+          {
+            "date": "2026-11-19",
+            "pos": 181,
+            "streams": 6340
+          },
+          {
+            "date": "2026-11-20",
+            "pos": 158,
+            "streams": 7228
+          },
+          {
+            "date": "2026-11-21",
+            "pos": 162,
+            "streams": 6814
+          },
+          {
+            "date": "2026-11-22",
+            "pos": 144,
+            "streams": 6347
+          },
+          {
+            "date": "2026-11-25",
+            "pos": 155,
+            "streams": 6747
+          },
+          {
+            "date": "2026-11-26",
+            "pos": 150,
+            "streams": 7076
+          },
+          {
+            "date": "2026-11-27",
+            "pos": 144,
+            "streams": 7804
+          },
+          {
+            "date": "2026-11-28",
+            "pos": 174,
+            "streams": 6793
+          },
+          {
+            "date": "2026-11-29",
+            "pos": 187,
+            "streams": 6084
+          },
+          {
+            "date": "2026-11-30",
+            "pos": 174,
+            "streams": 6478
+          },
+          {
+            "date": "2026-12-01",
+            "pos": 152,
+            "streams": 6705
+          },
+          {
+            "date": "2026-12-02",
+            "pos": 138,
+            "streams": 7115
+          },
+          {
+            "date": "2026-12-03",
+            "pos": 136,
+            "streams": 7503
+          },
+          {
+            "date": "2026-12-04",
+            "pos": 110,
+            "streams": 9247
+          },
+          {
+            "date": "2026-12-05",
+            "pos": 114,
+            "streams": 8571
+          },
+          {
+            "date": "2026-12-06",
+            "pos": 111,
+            "streams": 7692
+          },
+          {
+            "date": "2026-12-07",
+            "pos": 86,
+            "streams": 8814
+          },
+          {
+            "date": "2026-12-08",
+            "pos": 58,
+            "streams": 10292
+          },
+          {
+            "date": "2026-12-09",
+            "pos": 59,
+            "streams": 9968
+          },
+          {
+            "date": "2026-12-10",
+            "pos": 71,
+            "streams": 9402
+          },
+          {
+            "date": "2026-12-11",
+            "pos": 93,
+            "streams": 9683
+          }
+        ]
+      },
+      "label": "℗ 2025 Global Records",
+      "release_date": "2026-02-19",
+      "apple_url": "https://music.apple.com/ro/album/papaya/1838409113",
+      "genre": "Europe",
+      "daily": {
+        "pos": 93,
+        "pos_change": "-22",
+        "days": 293,
+        "peak": 5,
+        "streams": 9683,
+        "streams_change": 281,
+        "streams_7d": 64422,
+        "streams_7d_change": 436,
+        "total": 4780450,
+        "growth_7d_kworb": 0.007
+      },
+      "weekly": {
+        "pos": 83,
+        "pos_change": "+74",
+        "weeks": 42,
+        "peak": 7,
+        "streams": 63986,
+        "streams_change": 15504
+      }
+    },
+    {
+      "spotify_id": "5On1Z1lSOxRzTQ2N0aOTd6",
+      "artist": "Irina Rimes",
+      "title": "Să nu uiți cât te-am iubit",
+      "history": {
+        "weekly": [
+          {
+            "date": "2025-02-20",
+            "pos": 1,
+            "streams": 688533
+          },
+          {
+            "date": "2025-02-27",
+            "pos": 1,
+            "streams": 455943
+          },
+          {
+            "date": "2025-03-06",
+            "pos": 1,
+            "streams": 346957
+          },
+          {
+            "date": "2025-03-13",
+            "pos": 1,
+            "streams": 299757
+          },
+          {
+            "date": "2025-03-20",
+            "pos": 5,
+            "streams": 237669
+          },
+          {
+            "date": "2025-03-27",
+            "pos": 5,
+            "streams": 203601
+          },
+          {
+            "date": "2025-04-03",
+            "pos": 5,
+            "streams": 183914
+          },
+          {
+            "date": "2025-04-10",
+            "pos": 10,
+            "streams": 173405
+          },
+          {
+            "date": "2025-04-17",
+            "pos": 12,
+            "streams": 167036
+          },
+          {
+            "date": "2025-04-24",
+            "pos": 18,
+            "streams": 133216
+          },
+          {
+            "date": "2025-05-01",
+            "pos": 23,
+            "streams": 122190
+          },
+          {
+            "date": "2025-05-08",
+            "pos": 25,
+            "streams": 109466
+          },
+          {
+            "date": "2025-05-15",
+            "pos": 31,
+            "streams": 111143
+          },
+          {
+            "date": "2025-05-22",
+            "pos": 37,
+            "streams": 102110
+          },
+          {
+            "date": "2025-05-29",
+            "pos": 38,
+            "streams": 100114
+          },
+          {
+            "date": "2025-06-05",
+            "pos": 35,
+            "streams": 101091
+          },
+          {
+            "date": "2025-06-12",
+            "pos": 37,
+            "streams": 97087
+          },
+          {
+            "date": "2025-06-19",
+            "pos": 41,
+            "streams": 94394
+          },
+          {
+            "date": "2025-06-26",
+            "pos": 38,
+            "streams": 94195
+          },
+          {
+            "date": "2025-07-03",
+            "pos": 42,
+            "streams": 80639
+          },
+          {
+            "date": "2025-07-10",
+            "pos": 57,
+            "streams": 72517
+          },
+          {
+            "date": "2025-07-17",
+            "pos": 62,
+            "streams": 71292
+          },
+          {
+            "date": "2025-07-24",
+            "pos": 64,
+            "streams": 68216
+          },
+          {
+            "date": "2025-07-31",
+            "pos": 59,
+            "streams": 66483
+          },
+          {
+            "date": "2025-08-07",
+            "pos": 71,
+            "streams": 60827
+          },
+          {
+            "date": "2025-08-14",
+            "pos": 81,
+            "streams": 58201
+          },
+          {
+            "date": "2025-08-21",
+            "pos": 88,
+            "streams": 58605
+          },
+          {
+            "date": "2025-08-28",
+            "pos": 97,
+            "streams": 53379
+          },
+          {
+            "date": "2025-09-04",
+            "pos": 101,
+            "streams": 51823
+          },
+          {
+            "date": "2025-09-11",
+            "pos": 119,
+            "streams": 48378
+          },
+          {
+            "date": "2025-09-18",
+            "pos": 103,
+            "streams": 51665
+          },
+          {
+            "date": "2025-09-25",
+            "pos": 94,
+            "streams": 56469
+          },
+          {
+            "date": "2025-10-02",
+            "pos": 91,
+            "streams": 59179
+          },
+          {
+            "date": "2025-10-09",
+            "pos": 135,
+            "streams": 50820
+          },
+          {
+            "date": "2025-10-16",
+            "pos": 142,
+            "streams": 48355
+          },
+          {
+            "date": "2025-10-23",
+            "pos": 165,
+            "streams": 46014
+          },
+          {
+            "date": "2025-10-30",
+            "pos": 177,
+            "streams": 46553
+          },
+          {
+            "date": "2025-11-06",
+            "pos": 184,
+            "streams": 43324
+          },
+          {
+            "date": "2025-11-13",
+            "pos": 173,
+            "streams": 44967
+          },
+          {
+            "date": "2025-11-20",
+            "pos": 157,
+            "streams": 48145
+          },
+          {
+            "date": "2025-11-27",
+            "pos": 170,
+            "streams": 45301
+          },
+          {
+            "date": "2025-12-04",
+            "pos": 109,
+            "streams": 57375
+          },
+          {
+            "date": "2025-12-11",
+            "pos": 110,
+            "streams": 58953
+          },
+          {
+            "date": "2025-12-18",
+            "pos": 176,
+            "streams": 47943
+          },
+          {
+            "date": "2026-01-01",
+            "pos": 182,
+            "streams": 41756
+          },
+          {
+            "date": "2026-01-08",
+            "pos": 154,
+            "streams": 42937
+          },
+          {
+            "date": "2026-01-15",
+            "pos": 141,
+            "streams": 47069
+          },
+          {
+            "date": "2026-01-22",
+            "pos": 150,
+            "streams": 50221
+          },
+          {
+            "date": "2026-01-29",
+            "pos": 144,
+            "streams": 49646
+          },
+          {
+            "date": "2026-10-15",
+            "pos": 69,
+            "streams": 64147
+          },
+          {
+            "date": "2026-10-22",
+            "pos": 43,
+            "streams": 77081
+          },
+          {
+            "date": "2026-10-29",
+            "pos": 44,
+            "streams": 74586
+          },
+          {
+            "date": "2026-11-05",
+            "pos": 36,
+            "streams": 76390
+          },
+          {
+            "date": "2026-11-12",
+            "pos": 41,
+            "streams": 76548
+          },
+          {
+            "date": "2026-11-19",
+            "pos": 44,
+            "streams": 70595
+          },
+          {
+            "date": "2026-11-26",
+            "pos": 61,
+            "streams": 66826
+          },
+          {
+            "date": "2026-12-03",
+            "pos": 86,
+            "streams": 61292
+          },
+          {
+            "date": "2026-12-10",
+            "pos": 111,
+            "streams": 57095
+          }
+        ],
+        "daily": [
+          {
+            "date": "2026-11-11",
+            "pos": 41,
+            "streams": 10225
+          },
+          {
+            "date": "2026-11-12",
+            "pos": 46,
+            "streams": 10255
+          },
+          {
+            "date": "2026-11-13",
+            "pos": 48,
+            "streams": 10821
+          },
+          {
+            "date": "2026-11-14",
+            "pos": 56,
+            "streams": 10199
+          },
+          {
+            "date": "2026-11-15",
+            "pos": 47,
+            "streams": 9602
+          },
+          {
+            "date": "2026-11-16",
+            "pos": 54,
+            "streams": 9771
+          },
+          {
+            "date": "2026-11-17",
+            "pos": 53,
+            "streams": 9584
+          },
+          {
+            "date": "2026-11-18",
+            "pos": 43,
+            "streams": 10294
+          },
+          {
+            "date": "2026-11-19",
+            "pos": 47,
+            "streams": 10324
+          },
+          {
+            "date": "2026-11-20",
+            "pos": 55,
+            "streams": 10640
+          },
+          {
+            "date": "2026-11-21",
+            "pos": 65,
+            "streams": 9185
+          },
+          {
+            "date": "2026-11-22",
+            "pos": 62,
+            "streams": 8799
+          },
+          {
+            "date": "2026-11-23",
+            "pos": 55,
+            "streams": 9513
+          },
+          {
+            "date": "2026-11-24",
+            "pos": 59,
+            "streams": 9451
+          },
+          {
+            "date": "2026-11-25",
+            "pos": 73,
+            "streams": 9095
+          },
+          {
+            "date": "2026-11-26",
+            "pos": 59,
+            "streams": 10143
+          },
+          {
+            "date": "2026-11-27",
+            "pos": 63,
+            "streams": 10598
+          },
+          {
+            "date": "2026-11-28",
+            "pos": 97,
+            "streams": 8923
+          },
+          {
+            "date": "2026-11-29",
+            "pos": 98,
+            "streams": 8186
+          },
+          {
+            "date": "2026-11-30",
+            "pos": 111,
+            "streams": 8002
+          },
+          {
+            "date": "2026-12-01",
+            "pos": 81,
+            "streams": 8394
+          },
+          {
+            "date": "2026-12-02",
+            "pos": 73,
+            "streams": 8739
+          },
+          {
+            "date": "2026-12-03",
+            "pos": 95,
+            "streams": 8450
+          },
+          {
+            "date": "2026-12-04",
+            "pos": 122,
+            "streams": 8777
+          },
+          {
+            "date": "2026-12-05",
+            "pos": 134,
+            "streams": 8131
+          },
+          {
+            "date": "2026-12-06",
+            "pos": 114,
+            "streams": 7653
+          },
+          {
+            "date": "2026-12-07",
+            "pos": 108,
+            "streams": 8093
+          },
+          {
+            "date": "2026-12-08",
+            "pos": 103,
+            "streams": 8191
+          },
+          {
+            "date": "2026-12-09",
+            "pos": 103,
+            "streams": 7986
+          },
+          {
+            "date": "2026-12-10",
+            "pos": 105,
+            "streams": 8264
+          },
+          {
+            "date": "2026-12-11",
+            "pos": 114,
+            "streams": 8868
+          }
+        ]
+      },
+      "label": "℗ 2025 Global Records",
+      "release_date": "2025-02-14",
+      "apple_url": "https://music.apple.com/ro/album/s%C4%83-nu-ui%C8%9Bi-c%C3%A2t-te-am-iubit/1795745280",
+      "genre": "Pop",
+      "daily": {
+        "pos": 114,
+        "pos_change": "-9",
+        "days": 401,
+        "peak": 1,
+        "streams": 8868,
+        "streams_change": 604,
+        "streams_7d": 57186,
+        "streams_7d_change": 91,
+        "total": 6053714,
+        "growth_7d_kworb": 0.002
+      },
+      "weekly": {
+        "pos": 111,
+        "pos_change": "-25",
+        "weeks": 58,
+        "peak": 1,
+        "streams": 57095,
+        "streams_change": -4197
+      }
+    },
+    {
+      "spotify_id": "1gwsXF1G0j7uOS53KtRQYu",
+      "artist": "Alina Eremia",
+      "title": "Genul ăla (w/ Puya)",
+      "history": {
+        "weekly": [
+          {
+            "date": "2026-06-18",
+            "pos": 127,
+            "streams": 56622
+          },
+          {
+            "date": "2026-06-25",
+            "pos": 199,
+            "streams": 43644
+          },
+          {
+            "date": "2026-07-02",
+            "pos": 168,
+            "streams": 45113
+          },
+          {
+            "date": "2026-07-09",
+            "pos": 143,
+            "streams": 48793
+          },
+          {
+            "date": "2026-07-16",
+            "pos": 189,
+            "streams": 43097
+          },
+          {
+            "date": "2026-07-23",
+            "pos": 183,
+            "streams": 43225
+          },
+          {
+            "date": "2026-07-30",
+            "pos": 191,
+            "streams": 43283
+          },
+          {
+            "date": "2026-08-06",
+            "pos": 105,
+            "streams": 53826
+          },
+          {
+            "date": "2026-08-13",
+            "pos": 83,
+            "streams": 59759
+          },
+          {
+            "date": "2026-08-20",
+            "pos": 62,
+            "streams": 68492
+          },
+          {
+            "date": "2026-08-27",
+            "pos": 80,
+            "streams": 60992
+          },
+          {
+            "date": "2026-09-03",
+            "pos": 92,
+            "streams": 58202
+          },
+          {
+            "date": "2026-09-10",
+            "pos": 64,
+            "streams": 63657
+          },
+          {
+            "date": "2026-09-17",
+            "pos": 53,
+            "streams": 69577
+          },
+          {
+            "date": "2026-09-24",
+            "pos": 71,
+            "streams": 63217
+          },
+          {
+            "date": "2026-10-01",
+            "pos": 61,
+            "streams": 66360
+          },
+          {
+            "date": "2026-10-08",
+            "pos": 57,
+            "streams": 68675
+          },
+          {
+            "date": "2026-10-15",
+            "pos": 59,
+            "streams": 67329
+          },
+          {
+            "date": "2026-10-22",
+            "pos": 71,
+            "streams": 64246
+          },
+          {
+            "date": "2026-10-29",
+            "pos": 83,
+            "streams": 59946
+          },
+          {
+            "date": "2026-11-05",
+            "pos": 95,
+            "streams": 53620
+          },
+          {
+            "date": "2026-11-12",
+            "pos": 104,
+            "streams": 55805
+          },
+          {
+            "date": "2026-11-19",
+            "pos": 88,
+            "streams": 56545
+          },
+          {
+            "date": "2026-11-26",
+            "pos": 118,
+            "streams": 51444
+          },
+          {
+            "date": "2026-12-03",
+            "pos": 167,
+            "streams": 47196
+          },
+          {
+            "date": "2026-12-10",
+            "pos": 193,
+            "streams": 46040
+          }
+        ],
+        "daily": [
+          {
+            "date": "2026-11-08",
+            "pos": 153,
+            "streams": 6658
+          },
+          {
+            "date": "2026-11-09",
+            "pos": 110,
+            "streams": 7839
+          },
+          {
+            "date": "2026-11-10",
+            "pos": 108,
+            "streams": 7709
+          },
+          {
+            "date": "2026-11-11",
+            "pos": 66,
+            "streams": 8777
+          },
+          {
+            "date": "2026-11-12",
+            "pos": 68,
+            "streams": 8848
+          },
+          {
+            "date": "2026-11-13",
+            "pos": 82,
+            "streams": 9135
+          },
+          {
+            "date": "2026-11-14",
+            "pos": 89,
+            "streams": 8613
+          },
+          {
+            "date": "2026-11-15",
+            "pos": 103,
+            "streams": 7308
+          },
+          {
+            "date": "2026-11-16",
+            "pos": 109,
+            "streams": 7346
+          },
+          {
+            "date": "2026-11-17",
+            "pos": 90,
+            "streams": 7855
+          },
+          {
+            "date": "2026-11-18",
+            "pos": 95,
+            "streams": 7794
+          },
+          {
+            "date": "2026-11-19",
+            "pos": 80,
+            "streams": 8494
+          },
+          {
+            "date": "2026-11-20",
+            "pos": 107,
+            "streams": 8378
+          },
+          {
+            "date": "2026-11-21",
+            "pos": 116,
+            "streams": 7565
+          },
+          {
+            "date": "2026-11-22",
+            "pos": 124,
+            "streams": 6681
+          },
+          {
+            "date": "2026-11-23",
+            "pos": 111,
+            "streams": 7272
+          },
+          {
+            "date": "2026-11-24",
+            "pos": 119,
+            "streams": 7281
+          },
+          {
+            "date": "2026-11-25",
+            "pos": 128,
+            "streams": 7194
+          },
+          {
+            "date": "2026-11-26",
+            "pos": 151,
+            "streams": 7073
+          },
+          {
+            "date": "2026-11-27",
+            "pos": 138,
+            "streams": 7966
+          },
+          {
+            "date": "2026-11-28",
+            "pos": 165,
+            "streams": 7002
+          },
+          {
+            "date": "2026-11-29",
+            "pos": 179,
+            "streams": 6187
+          },
+          {
+            "date": "2026-11-30",
+            "pos": 170,
+            "streams": 6541
+          },
+          {
+            "date": "2026-12-01",
+            "pos": 166,
+            "streams": 6436
+          },
+          {
+            "date": "2026-12-02",
+            "pos": 174,
+            "streams": 6511
+          },
+          {
+            "date": "2026-12-03",
+            "pos": 192,
+            "streams": 6553
+          },
+          {
+            "date": "2026-12-04",
+            "pos": 197,
+            "streams": 7157
+          },
+          {
+            "date": "2026-12-08",
+            "pos": 192,
+            "streams": 6369
+          },
+          {
+            "date": "2026-12-09",
+            "pos": 173,
+            "streams": 6649
+          },
+          {
+            "date": "2026-12-10",
+            "pos": 131,
+            "streams": 7543
+          },
+          {
+            "date": "2026-12-11",
+            "pos": 168,
+            "streams": 7486
+          }
+        ]
+      },
+      "label": "℗ 2026 Global Records /  Scandalos Music",
+      "release_date": "2026-06-11",
+      "apple_url": "https://music.apple.com/ro/album/genul-%C4%83la/6773314260",
+      "genre": "Pop",
+      "daily": {
+        "pos": 168,
+        "pos_change": "-37",
+        "days": 168,
+        "peak": 40,
+        "streams": 7486,
+        "streams_change": -57,
+        "streams_7d": 28047,
+        "streams_7d_change": 329,
+        "total": 1380424,
+        "growth_7d_kworb": 0.012
+      },
+      "weekly": {
+        "pos": 193,
+        "pos_change": "-26",
+        "weeks": 26,
+        "peak": 53,
+        "streams": 46040,
+        "streams_change": -1156
+      }
+    },
+    {
+      "spotify_id": "30Qx8p1Fr1qIZCY7Rp83sG",
+      "artist": "Babasha",
+      "title": "Walla Eh",
+      "history": {
+        "weekly": [
+          {
+            "date": "2026-03-19",
+            "pos": 46,
+            "streams": 88741
+          },
+          {
+            "date": "2026-03-26",
+            "pos": 52,
+            "streams": 88452
+          },
+          {
+            "date": "2026-04-02",
+            "pos": 64,
+            "streams": 80916
+          },
+          {
+            "date": "2026-04-09",
+            "pos": 59,
+            "streams": 84750
+          },
+          {
+            "date": "2026-04-16",
+            "pos": 61,
+            "streams": 73836
+          },
+          {
+            "date": "2026-04-23",
+            "pos": 43,
+            "streams": 90985
+          },
+          {
+            "date": "2026-04-30",
+            "pos": 49,
+            "streams": 87438
+          },
+          {
+            "date": "2026-05-07",
+            "pos": 29,
+            "streams": 111782
+          },
+          {
+            "date": "2026-05-14",
+            "pos": 34,
+            "streams": 104985
+          },
+          {
+            "date": "2026-05-21",
+            "pos": 44,
+            "streams": 96196
+          },
+          {
+            "date": "2026-05-28",
+            "pos": 42,
+            "streams": 96937
+          },
+          {
+            "date": "2026-06-04",
+            "pos": 56,
+            "streams": 87817
+          },
+          {
+            "date": "2026-06-11",
+            "pos": 50,
+            "streams": 89855
+          },
+          {
+            "date": "2026-06-18",
+            "pos": 59,
+            "streams": 83380
+          },
+          {
+            "date": "2026-06-25",
+            "pos": 56,
+            "streams": 79144
+          },
+          {
+            "date": "2026-07-02",
+            "pos": 76,
+            "streams": 64763
+          },
+          {
+            "date": "2026-07-09",
+            "pos": 113,
+            "streams": 53039
+          },
+          {
+            "date": "2026-07-16",
+            "pos": 128,
+            "streams": 52996
+          },
+          {
+            "date": "2026-07-23",
+            "pos": 145,
+            "streams": 49283
+          },
+          {
+            "date": "2026-07-30",
+            "pos": 179,
+            "streams": 44511
+          },
+          {
+            "date": "2026-08-13",
+            "pos": 178,
+            "streams": 43723
+          }
+        ],
+        "daily": [
+          {
+            "date": "2026-07-07",
+            "pos": 124,
+            "streams": 7260
+          },
+          {
+            "date": "2026-07-08",
+            "pos": 112,
+            "streams": 7819
+          },
+          {
+            "date": "2026-07-09",
+            "pos": 103,
+            "streams": 8201
+          },
+          {
+            "date": "2026-07-10",
+            "pos": 114,
+            "streams": 8308
+          },
+          {
+            "date": "2026-07-11",
+            "pos": 117,
+            "streams": 7781
+          },
+          {
+            "date": "2026-07-12",
+            "pos": 131,
+            "streams": 6737
+          },
+          {
+            "date": "2026-07-13",
+            "pos": 165,
+            "streams": 6878
+          },
+          {
+            "date": "2026-07-14",
+            "pos": 136,
+            "streams": 7197
+          },
+          {
+            "date": "2026-07-15",
+            "pos": 119,
+            "streams": 7785
+          },
+          {
+            "date": "2026-07-16",
+            "pos": 102,
+            "streams": 8310
+          },
+          {
+            "date": "2026-07-17",
+            "pos": 92,
+            "streams": 9088
+          },
+          {
+            "date": "2026-07-18",
+            "pos": 109,
+            "streams": 7962
+          },
+          {
+            "date": "2026-07-19",
+            "pos": 149,
+            "streams": 6078
+          },
+          {
+            "date": "2026-07-20",
+            "pos": 177,
+            "streams": 6227
+          },
+          {
+            "date": "2026-07-21",
+            "pos": 172,
+            "streams": 6500
+          },
+          {
+            "date": "2026-07-22",
+            "pos": 179,
+            "streams": 6319
+          },
+          {
+            "date": "2026-07-23",
+            "pos": 154,
+            "streams": 7109
+          },
+          {
+            "date": "2026-07-24",
+            "pos": 152,
+            "streams": 7323
+          },
+          {
+            "date": "2026-07-26",
+            "pos": 181,
+            "streams": 5881
+          },
+          {
+            "date": "2026-07-27",
+            "pos": 143,
+            "streams": 6995
+          },
+          {
+            "date": "2026-07-28",
+            "pos": 136,
+            "streams": 7141
+          },
+          {
+            "date": "2026-07-31",
+            "pos": 173,
+            "streams": 7064
+          },
+          {
+            "date": "2026-08-01",
+            "pos": 187,
+            "streams": 6355
+          },
+          {
+            "date": "2026-08-07",
+            "pos": 192,
+            "streams": 6088
+          },
+          {
+            "date": "2026-08-10",
+            "pos": 191,
+            "streams": 6047
+          },
+          {
+            "date": "2026-08-11",
+            "pos": 197,
+            "streams": 5966
+          },
+          {
+            "date": "2026-08-12",
+            "pos": 141,
+            "streams": 7102
+          },
+          {
+            "date": "2026-08-13",
+            "pos": 127,
+            "streams": 7480
+          },
+          {
+            "date": "2026-08-14",
+            "pos": 146,
+            "streams": 7414
+          },
+          {
+            "date": "2026-12-10",
+            "pos": 129,
+            "streams": 7603
+          },
+          {
+            "date": "2026-12-11",
+            "pos": 171,
+            "streams": 7461
+          }
+        ]
+      },
+      "label": "℗ 2026 Global Records",
+      "release_date": "2026-03-12",
+      "apple_url": "https://music.apple.com/ro/album/walla-eh/1880079089",
+      "genre": "Europe",
+      "daily": {
+        "pos": 171,
+        "pos_change": "-42",
+        "days": 148,
+        "peak": 24,
+        "streams": 7461,
+        "streams_change": -142,
+        "streams_7d": 15064,
+        "streams_7d_change": 7461,
+        "total": 1670861,
+        "growth_7d_kworb": 0.981
+      },
+      "weekly": null
+    },
+    {
+      "spotify_id": "5ycCO6HJZXBW2HOMT36ZhO",
+      "artist": "Carla's Dreams",
+      "title": "Te Rog",
+      "history": {
+        "weekly": [
+          {
+            "date": "2024-06-06",
+            "pos": 189,
+            "streams": 43032
+          },
+          {
+            "date": "2025-01-23",
+            "pos": 198,
+            "streams": 44671
+          },
+          {
+            "date": "2025-02-20",
+            "pos": 190,
+            "streams": 45313
+          },
+          {
+            "date": "2025-02-27",
+            "pos": 135,
+            "streams": 54113
+          },
+          {
+            "date": "2025-03-06",
+            "pos": 149,
+            "streams": 49715
+          },
+          {
+            "date": "2025-03-13",
+            "pos": 168,
+            "streams": 47241
+          },
+          {
+            "date": "2025-03-20",
+            "pos": 182,
+            "streams": 48165
+          },
+          {
+            "date": "2025-03-27",
+            "pos": 165,
+            "streams": 46591
+          },
+          {
+            "date": "2025-04-03",
+            "pos": 191,
+            "streams": 43178
+          },
+          {
+            "date": "2025-04-17",
+            "pos": 196,
+            "streams": 42472
+          },
+          {
+            "date": "2025-09-04",
+            "pos": 140,
+            "streams": 45110
+          },
+          {
+            "date": "2025-09-11",
+            "pos": 172,
+            "streams": 39662
+          },
+          {
+            "date": "2025-09-18",
+            "pos": 169,
+            "streams": 41302
+          },
+          {
+            "date": "2025-09-25",
+            "pos": 142,
+            "streams": 46747
+          },
+          {
+            "date": "2025-10-02",
+            "pos": 158,
+            "streams": 45200
+          },
+          {
+            "date": "2025-10-09",
+            "pos": 194,
+            "streams": 42708
+          },
+          {
+            "date": "2025-10-16",
+            "pos": 183,
+            "streams": 42925
+          },
+          {
+            "date": "2025-10-30",
+            "pos": 180,
+            "streams": 46385
+          },
+          {
+            "date": "2025-11-06",
+            "pos": 164,
+            "streams": 44994
+          },
+          {
+            "date": "2025-11-13",
+            "pos": 192,
+            "streams": 42819
+          },
+          {
+            "date": "2025-11-27",
+            "pos": 152,
+            "streams": 47658
+          },
+          {
+            "date": "2026-02-12",
+            "pos": 194,
+            "streams": 44957
+          },
+          {
+            "date": "2026-12-03",
+            "pos": 193,
+            "streams": 44228
+          }
+        ],
+        "daily": [
+          {
+            "date": "2026-02-12",
+            "pos": 172,
+            "streams": 6910
+          },
+          {
+            "date": "2026-02-20",
+            "pos": 200,
+            "streams": 6606
+          },
+          {
+            "date": "2026-02-24",
+            "pos": 197,
+            "streams": 5989
+          },
+          {
+            "date": "2026-03-06",
+            "pos": 184,
+            "streams": 7315
+          },
+          {
+            "date": "2026-03-08",
+            "pos": 171,
+            "streams": 6514
+          },
+          {
+            "date": "2026-03-15",
+            "pos": 172,
+            "streams": 6277
+          },
+          {
+            "date": "2026-03-16",
+            "pos": 172,
+            "streams": 6505
+          },
+          {
+            "date": "2026-03-19",
+            "pos": 189,
+            "streams": 5985
+          },
+          {
+            "date": "2026-03-22",
+            "pos": 192,
+            "streams": 6014
+          },
+          {
+            "date": "2026-03-29",
+            "pos": 181,
+            "streams": 6273
+          },
+          {
+            "date": "2026-03-30",
+            "pos": 173,
+            "streams": 7172
+          },
+          {
+            "date": "2026-04-03",
+            "pos": 174,
+            "streams": 7677
+          },
+          {
+            "date": "2026-04-13",
+            "pos": 190,
+            "streams": 5891
+          },
+          {
+            "date": "2026-04-26",
+            "pos": 190,
+            "streams": 5562
+          },
+          {
+            "date": "2026-04-27",
+            "pos": 198,
+            "streams": 5918
+          },
+          {
+            "date": "2026-08-27",
+            "pos": 186,
+            "streams": 6077
+          },
+          {
+            "date": "2026-09-01",
+            "pos": 180,
+            "streams": 6175
+          },
+          {
+            "date": "2026-09-10",
+            "pos": 196,
+            "streams": 5714
+          },
+          {
+            "date": "2026-09-24",
+            "pos": 172,
+            "streams": 6434
+          },
+          {
+            "date": "2026-09-25",
+            "pos": 173,
+            "streams": 6992
+          },
+          {
+            "date": "2026-10-20",
+            "pos": 181,
+            "streams": 6507
+          },
+          {
+            "date": "2026-11-04",
+            "pos": 181,
+            "streams": 6303
+          },
+          {
+            "date": "2026-11-05",
+            "pos": 180,
+            "streams": 6527
+          },
+          {
+            "date": "2026-11-26",
+            "pos": 186,
+            "streams": 6442
+          },
+          {
+            "date": "2026-12-01",
+            "pos": 158,
+            "streams": 6517
+          },
+          {
+            "date": "2026-12-02",
+            "pos": 159,
+            "streams": 6685
+          },
+          {
+            "date": "2026-12-03",
+            "pos": 190,
+            "streams": 6581
+          },
+          {
+            "date": "2026-12-06",
+            "pos": 200,
+            "streams": 6123
+          },
+          {
+            "date": "2026-12-07",
+            "pos": 185,
+            "streams": 6615
+          },
+          {
+            "date": "2026-12-10",
+            "pos": 154,
+            "streams": 7067
+          },
+          {
+            "date": "2026-12-11",
+            "pos": 184,
+            "streams": 7273
+          }
+        ]
+      },
+      "label": "℗ 2016 Global Records",
+      "release_date": "2015-04-11",
+      "apple_url": "https://music.apple.com/ro/album/te-rog-pascal-junior-remix/1186742009",
+      "genre": "Pop",
+      "daily": {
+        "pos": 184,
+        "pos_change": "-30",
+        "days": 207,
+        "peak": 80,
+        "streams": 7273,
+        "streams_change": 206,
+        "streams_7d": 27078,
+        "streams_7d_change": 7273,
+        "total": 1345501,
+        "growth_7d_kworb": 0.367
+      },
+      "weekly": null
+    },
+    {
+      "spotify_id": "2beoq3iRO5pp23aeJlgK87",
+      "artist": "Babasha",
+      "title": "Tratamente",
+      "history": {
+        "weekly": [
+          {
+            "date": "2025-05-01",
+            "pos": 52,
+            "streams": 74136
+          },
+          {
+            "date": "2025-05-08",
+            "pos": 42,
+            "streams": 82563
+          },
+          {
+            "date": "2025-05-15",
+            "pos": 27,
+            "streams": 121531
+          },
+          {
+            "date": "2025-05-22",
+            "pos": 17,
+            "streams": 152275
+          },
+          {
+            "date": "2025-05-29",
+            "pos": 25,
+            "streams": 123497
+          },
+          {
+            "date": "2025-06-05",
+            "pos": 15,
+            "streams": 175204
+          },
+          {
+            "date": "2025-06-12",
+            "pos": 12,
+            "streams": 198995
+          },
+          {
+            "date": "2025-06-19",
+            "pos": 10,
+            "streams": 194789
+          },
+          {
+            "date": "2025-06-26",
+            "pos": 15,
+            "streams": 163015
+          },
+          {
+            "date": "2025-07-03",
+            "pos": 11,
+            "streams": 174752
+          },
+          {
+            "date": "2025-07-10",
+            "pos": 9,
+            "streams": 184297
+          },
+          {
+            "date": "2025-07-17",
+            "pos": 9,
+            "streams": 167621
+          },
+          {
+            "date": "2025-07-24",
+            "pos": 8,
+            "streams": 173917
+          },
+          {
+            "date": "2025-07-31",
+            "pos": 7,
+            "streams": 172174
+          },
+          {
+            "date": "2025-08-07",
+            "pos": 9,
+            "streams": 178473
+          },
+          {
+            "date": "2025-08-14",
+            "pos": 12,
+            "streams": 148376
+          },
+          {
+            "date": "2025-08-21",
+            "pos": 12,
+            "streams": 136558
+          },
+          {
+            "date": "2025-08-28",
+            "pos": 13,
+            "streams": 135068
+          },
+          {
+            "date": "2025-09-04",
+            "pos": 11,
+            "streams": 127112
+          },
+          {
+            "date": "2025-09-11",
+            "pos": 13,
+            "streams": 122792
+          },
+          {
+            "date": "2025-09-18",
+            "pos": 11,
+            "streams": 142040
+          },
+          {
+            "date": "2025-09-25",
+            "pos": 14,
+            "streams": 137078
+          },
+          {
+            "date": "2025-10-02",
+            "pos": 11,
+            "streams": 144938
+          },
+          {
+            "date": "2025-10-09",
+            "pos": 12,
+            "streams": 126521
+          },
+          {
+            "date": "2025-10-16",
+            "pos": 12,
+            "streams": 127266
+          },
+          {
+            "date": "2025-10-23",
+            "pos": 14,
+            "streams": 129268
+          },
+          {
+            "date": "2025-10-30",
+            "pos": 12,
+            "streams": 147275
+          },
+          {
+            "date": "2025-11-06",
+            "pos": 13,
+            "streams": 129577
+          },
+          {
+            "date": "2025-11-13",
+            "pos": 13,
+            "streams": 123817
+          },
+          {
+            "date": "2025-11-20",
+            "pos": 18,
+            "streams": 113023
+          },
+          {
+            "date": "2025-11-27",
+            "pos": 16,
+            "streams": 113838
+          },
+          {
+            "date": "2025-12-04",
+            "pos": 23,
+            "streams": 106414
+          },
+          {
+            "date": "2025-12-11",
+            "pos": 21,
+            "streams": 116205
+          },
+          {
+            "date": "2025-12-18",
+            "pos": 31,
+            "streams": 110379
+          },
+          {
+            "date": "2025-12-25",
+            "pos": 42,
+            "streams": 104731
+          },
+          {
+            "date": "2026-01-01",
+            "pos": 27,
+            "streams": 101851
+          },
+          {
+            "date": "2026-01-08",
+            "pos": 70,
+            "streams": 59555
+          },
+          {
+            "date": "2026-01-15",
+            "pos": 67,
+            "streams": 67971
+          },
+          {
+            "date": "2026-01-22",
+            "pos": 64,
+            "streams": 73598
+          },
+          {
+            "date": "2026-01-29",
+            "pos": 60,
+            "streams": 73107
+          },
+          {
+            "date": "2026-02-05",
+            "pos": 63,
+            "streams": 73430
+          },
+          {
+            "date": "2026-02-12",
+            "pos": 58,
+            "streams": 77568
+          },
+          {
+            "date": "2026-02-19",
+            "pos": 52,
+            "streams": 80430
+          },
+          {
+            "date": "2026-02-26",
+            "pos": 48,
+            "streams": 79130
+          },
+          {
+            "date": "2026-03-05",
+            "pos": 61,
+            "streams": 73781
+          },
+          {
+            "date": "2026-03-12",
+            "pos": 60,
+            "streams": 76555
+          },
+          {
+            "date": "2026-03-19",
+            "pos": 65,
+            "streams": 72043
+          },
+          {
+            "date": "2026-03-26",
+            "pos": 92,
+            "streams": 66362
+          },
+          {
+            "date": "2026-04-02",
+            "pos": 77,
+            "streams": 72947
+          },
+          {
+            "date": "2026-04-09",
+            "pos": 71,
+            "streams": 78480
+          },
+          {
+            "date": "2026-04-16",
+            "pos": 67,
+            "streams": 70707
+          },
+          {
+            "date": "2026-04-23",
+            "pos": 55,
+            "streams": 82805
+          },
+          {
+            "date": "2026-04-30",
+            "pos": 55,
+            "streams": 81777
+          },
+          {
+            "date": "2026-05-07",
+            "pos": 47,
+            "streams": 83730
+          },
+          {
+            "date": "2026-05-14",
+            "pos": 47,
+            "streams": 85325
+          },
+          {
+            "date": "2026-05-21",
+            "pos": 69,
+            "streams": 74797
+          },
+          {
+            "date": "2026-05-28",
+            "pos": 66,
+            "streams": 77486
+          },
+          {
+            "date": "2026-06-04",
+            "pos": 60,
+            "streams": 85799
+          },
+          {
+            "date": "2026-06-11",
+            "pos": 42,
+            "streams": 95542
+          },
+          {
+            "date": "2026-06-18",
+            "pos": 43,
+            "streams": 97272
+          },
+          {
+            "date": "2026-06-25",
+            "pos": 39,
+            "streams": 91420
+          },
+          {
+            "date": "2026-07-02",
+            "pos": 46,
+            "streams": 81776
+          },
+          {
+            "date": "2026-07-09",
+            "pos": 50,
+            "streams": 78409
+          },
+          {
+            "date": "2026-07-16",
+            "pos": 62,
+            "streams": 73444
+          },
+          {
+            "date": "2026-07-23",
+            "pos": 57,
+            "streams": 74074
+          },
+          {
+            "date": "2026-07-30",
+            "pos": 63,
+            "streams": 72049
+          },
+          {
+            "date": "2026-08-06",
+            "pos": 116,
+            "streams": 51459
+          },
+          {
+            "date": "2026-08-13",
+            "pos": 170,
+            "streams": 44810
+          },
+          {
+            "date": "2026-08-20",
+            "pos": 180,
+            "streams": 44135
+          },
+          {
+            "date": "2026-08-27",
+            "pos": 172,
+            "streams": 43929
+          },
+          {
+            "date": "2026-09-03",
+            "pos": 188,
+            "streams": 42259
+          },
+          {
+            "date": "2026-11-05",
+            "pos": 190,
+            "streams": 42664
+          },
+          {
+            "date": "2026-11-19",
+            "pos": 163,
+            "streams": 46866
+          },
+          {
+            "date": "2026-11-26",
+            "pos": 196,
+            "streams": 43542
+          }
+        ],
+        "daily": [
+          {
+            "date": "2026-08-25",
+            "pos": 190,
+            "streams": 6102
+          },
+          {
+            "date": "2026-08-26",
+            "pos": 177,
+            "streams": 6145
+          },
+          {
+            "date": "2026-08-27",
+            "pos": 154,
+            "streams": 6540
+          },
+          {
+            "date": "2026-08-28",
+            "pos": 147,
+            "streams": 7250
+          },
+          {
+            "date": "2026-08-31",
+            "pos": 168,
+            "streams": 6505
+          },
+          {
+            "date": "2026-09-01",
+            "pos": 166,
+            "streams": 6395
+          },
+          {
+            "date": "2026-10-08",
+            "pos": 196,
+            "streams": 6022
+          },
+          {
+            "date": "2026-10-09",
+            "pos": 180,
+            "streams": 6778
+          },
+          {
+            "date": "2026-10-10",
+            "pos": 166,
+            "streams": 6848
+          },
+          {
+            "date": "2026-10-28",
+            "pos": 166,
+            "streams": 6704
+          },
+          {
+            "date": "2026-10-29",
+            "pos": 128,
+            "streams": 7289
+          },
+          {
+            "date": "2026-10-30",
+            "pos": 142,
+            "streams": 7307
+          },
+          {
+            "date": "2026-10-31",
+            "pos": 136,
+            "streams": 6840
+          },
+          {
+            "date": "2026-11-01",
+            "pos": 182,
+            "streams": 5611
+          },
+          {
+            "date": "2026-11-02",
+            "pos": 172,
+            "streams": 6120
+          },
+          {
+            "date": "2026-11-03",
+            "pos": 184,
+            "streams": 6033
+          },
+          {
+            "date": "2026-11-11",
+            "pos": 181,
+            "streams": 6394
+          },
+          {
+            "date": "2026-11-12",
+            "pos": 142,
+            "streams": 6911
+          },
+          {
+            "date": "2026-11-13",
+            "pos": 165,
+            "streams": 7147
+          },
+          {
+            "date": "2026-11-14",
+            "pos": 166,
+            "streams": 6957
+          },
+          {
+            "date": "2026-11-15",
+            "pos": 154,
+            "streams": 6475
+          },
+          {
+            "date": "2026-11-16",
+            "pos": 172,
+            "streams": 6346
+          },
+          {
+            "date": "2026-11-17",
+            "pos": 182,
+            "streams": 6252
+          },
+          {
+            "date": "2026-11-18",
+            "pos": 138,
+            "streams": 6748
+          },
+          {
+            "date": "2026-11-19",
+            "pos": 141,
+            "streams": 6941
+          },
+          {
+            "date": "2026-11-20",
+            "pos": 151,
+            "streams": 7320
+          },
+          {
+            "date": "2026-11-21",
+            "pos": 176,
+            "streams": 6570
+          },
+          {
+            "date": "2026-11-22",
+            "pos": 166,
+            "streams": 6176
+          },
+          {
+            "date": "2026-11-23",
+            "pos": 187,
+            "streams": 6117
+          },
+          {
+            "date": "2026-11-24",
+            "pos": 166,
+            "streams": 6444
+          },
+          {
+            "date": "2026-12-11",
+            "pos": 197,
+            "streams": 7100
+          }
+        ]
+      },
+      "label": "℗ 2025 Global Records",
+      "release_date": "2025-04-25",
+      "apple_url": "https://music.apple.com/ro/album/tratamente/1807260594",
+      "genre": "Europe",
+      "daily": {
+        "pos": 197,
+        "pos_change": "RE",
+        "days": 515,
+        "peak": 6,
+        "streams": 7100,
+        "streams_change": null,
+        "streams_7d": 7100,
+        "streams_7d_change": 7100,
+        "total": 7665267,
+        "growth_7d_kworb": null
+      },
+      "weekly": null
+    }
+  ]
+}

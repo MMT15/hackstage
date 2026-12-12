@@ -16,6 +16,9 @@ export function SiteHeader() {
           <Link href="/catalog" className="font-medium text-foreground transition-colors hover:text-radar">
             Catalogul vostru
           </Link>
+          <Link href="/raport" className="transition-colors hover:text-foreground">
+            Raport
+          </Link>
           <Link href="/" className="transition-colors hover:text-foreground">
             Radar
           </Link>
