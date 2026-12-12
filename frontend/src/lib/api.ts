@@ -4,7 +4,6 @@
 
 import mock from "@shared/mock_trends.json";
 import catalog from "@shared/catalog.json";
-import controlData from "../../../data/processed/control.json";
 import type {
   Backtest,
   Brief,
@@ -104,10 +103,8 @@ export async function postBrief(req: BriefRequest): Promise<Brief> {
   return res.json() as Promise<Brief>;
 }
 
-/**
- * Grupul de control. API-ul nu are încă endpoint pentru el, așa că îl citim direct din
- * data/processed/control.json (date reale, generate de backend/pipeline/control.py), și pe mock, și pe API.
- */
+/** Grupul de control: sunete care n-au explodat, trecute prin același scor și prag (GET /control). */
 export async function getControls(): Promise<ControlResult[]> {
-  return controlData as ControlResult[];
+  if (USING_MOCK) return (M["GET /control"] as ControlResult[] | undefined) ?? [];
+  return get<ControlResult[]>("/control");
 }
