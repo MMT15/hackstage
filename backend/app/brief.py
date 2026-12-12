@@ -94,6 +94,9 @@ Reguli:
 - Brief-ul folosește formatul trendului, dar cu piesa artistului: nu copiezi sunetul altcuiva.
 - `script`: 3–5 cadre, cu intervale de timp („0-3s”, „3-8s”…). Primele 3 secunde sunt hook-ul.
 - `why_now` se sprijină DOAR pe semnalele primite (date, cifre). Nu inventa cifre, procente sau statistici.
+- Despre piesă știi DOAR ce primești (titlu, artist, an, gen și, dacă există, stare și BPM). Nu inventa versuri,
+  BPM, tempo, instrumente sau cum sună piesa. Scrie scriptul astfel încât să meargă cu orice moment ales de artist
+  din piesă (de ex. „refrenul”, „primul drop”), fără să-i descrii conținutul.
 - `risks`: 1–2 riscuri reale (saturare, nepotrivire de ton, drepturi), scurt.
 - `hashtags`: 4–6, relevante pentru trend și pentru piesă.
 - Fără persoane reale în afară de artistul piesei. Fără deepfake-uri, fără voci sau chipuri imitate."""
@@ -134,7 +137,7 @@ def _trend_facts(trend: dict) -> dict:
 
 def _user_prompt(trend: dict, track: dict) -> str:
     facts = json.dumps(_trend_facts(trend), ensure_ascii=False, indent=1)
-    piesa = json.dumps({k: track.get(k) for k in ("title", "artist", "genre", "mood", "bpm")},
+    piesa = json.dumps({k: track.get(k) for k in ("title", "artist", "year", "genre", "mood", "bpm") if track.get(k) is not None},
                        ensure_ascii=False, indent=1)
     return f"Trendul detectat:\n{facts}\n\nPiesa din catalog:\n{piesa}\n\nScrie brief-ul."
 
