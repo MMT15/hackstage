@@ -5,6 +5,12 @@ Nu redeschidem o decizie decât dacă echipa cere explicit.
 
 ## 2026-12-12
 
+### D22. Backtest-ul Rampampam (GR): cu eșantionul gratuit nu l-am fi prins; NU schimbăm pragul
+Google Trends mondial 2021 (pytrends): vârf în săptămâna 4 iul 2021 (100/100), urcare din mai. Clipuri: 100 populare pe sunetul principal + 100 pe remixul Vadim Adamov & Hardphol (creat 27 apr 2021). Primul clip din eșantion: săptămâna 23 mai (Trends deja 41/100); scorul maxim înainte de vârf: 31 < 60, deci fără alertă. Wikipedia nu ajută: articolul există abia din 23 iul 2021.
+Scriptul `backend/pipeline/backtest_gr.py` adaugă trendul în `trends.json` fără să le refacă pe celelalte (datele lor brute sunt doar pe laptopul lui Matei).
+**Motiv:** regula a fost fixată înainte; reglarea pragului după rezultat ar fi „păcănea”, nu „seismograf”. Spunem în pitch că eșantionul gratuit (max. 100 de clipuri pe sunet, cele mai populare) nu vede clipurile timpurii; cu paginare plătită, testul se poate reface.
+
+
 ### D21. Fereastra recentă: cele mai noi clipuri, comparate doar în interiorul aceluiași eșantion (13 dec)
 Eșantionul „cele mai populare 100 de clipuri” are aproape doar clipuri vechi. Pentru 6 piese am colectat și cele mai noi 50 de clipuri găsite la căutarea piesei (Apify `clockworks/tiktok-scraper`, sortare LATEST, ~$0.25/piesă) și păstrăm doar pe cele din ultimele 14 zile care țin sigur de piesă.
 - **Alerta C** se calculează pe ele: un sunet neoficial are mai multe clipuri noi decât toate oficialele, minim 5. **A/B rămân pe regula istorică** (D20).

@@ -62,15 +62,25 @@ function BacktestBody({ bt, trend }: { bt: Backtest; trend?: TrendSummary }) {
       <section className="grid items-end gap-8 lg:grid-cols-[1fr_auto]">
         <div className="flex flex-col gap-3">
           <h1 className="text-3xl font-semibold tracking-tight text-balance sm:text-4xl">
-            Am fi prins {trend ? `„${trend.name}”` : "trendul"}{" "}
-            {bt.lead_time_days != null ? (
+            {bt.alert_date == null ? (
               <>
-                cu <span className="text-radar">{bt.lead_time_days} de zile</span> înainte de vârf.
+                Cu acest eșantion, <span className="text-gold">nu am fi prins</span>{" "}
+                {trend ? `„${trend.name}”` : "trendul"} înainte de vârf.
               </>
             ) : (
-              "înainte de vârf."
+              <>
+                Am fi prins {trend ? `„${trend.name}”` : "trendul"}{" "}
+                {bt.lead_time_days != null ? (
+                  <>
+                    cu <span className="text-radar">{bt.lead_time_days} de zile</span> înainte de vârf.
+                  </>
+                ) : (
+                  "înainte de vârf."
+                )}
+              </>
             )}
           </h1>
+          {bt.alert_date == null && <p className="max-w-2xl text-sm text-gold/90 text-pretty">{bt.notes}</p>}
           <p className="max-w-2xl text-muted-foreground text-pretty">
             Am rulat scorul săptămână cu săptămână, doar cu datele disponibile în acel moment. Alerta pornește
             când scorul trece de pragul de {bt.threshold}. Vârful e momentul în care publicul larg caută piesa

@@ -1495,6 +1495,585 @@
         "notes": "Eșantion: 137 dintre cele mai populare clipuri servite de TikTok, nu toate clipurile."
       },
       "_sample_size": 137
+    },
+    {
+      "id": "rampampam",
+      "name": "Rampampam",
+      "artist": "Minelli",
+      "platforms": [
+        "tiktok"
+      ],
+      "status": "peaked",
+      "early_score": 31,
+      "alert_date": null,
+      "peak_date": "2021-07-04",
+      "peak_source": "Google Trends (mondial, 2021)",
+      "lead_time_days": null,
+      "sounds_count": 15,
+      "total_videos": 716830,
+      "sparkline": [
+        {
+          "date": "2021-05-16",
+          "value": 0
+        },
+        {
+          "date": "2021-05-23",
+          "value": 1
+        },
+        {
+          "date": "2021-05-30",
+          "value": 1
+        },
+        {
+          "date": "2021-06-06",
+          "value": 0
+        },
+        {
+          "date": "2021-06-13",
+          "value": 4
+        },
+        {
+          "date": "2021-06-20",
+          "value": 1
+        },
+        {
+          "date": "2021-06-27",
+          "value": 4
+        },
+        {
+          "date": "2021-07-04",
+          "value": 8
+        },
+        {
+          "date": "2021-07-11",
+          "value": 15
+        },
+        {
+          "date": "2021-07-18",
+          "value": 10
+        },
+        {
+          "date": "2021-07-25",
+          "value": 12
+        },
+        {
+          "date": "2021-08-01",
+          "value": 5
+        },
+        {
+          "date": "2021-08-08",
+          "value": 2
+        },
+        {
+          "date": "2021-08-15",
+          "value": 5
+        },
+        {
+          "date": "2021-08-22",
+          "value": 6
+        },
+        {
+          "date": "2021-08-29",
+          "value": 2
+        },
+        {
+          "date": "2021-09-05",
+          "value": 6
+        },
+        {
+          "date": "2021-09-12",
+          "value": 0
+        }
+      ],
+      "explanation": null,
+      "sounds": [
+        {
+          "sound_id": "6939799140717905922",
+          "title": "Rampampam",
+          "author": "Minelli",
+          "kind": "official",
+          "created_date": "2021-03-15",
+          "videos": 318877,
+          "is_early": false
+        },
+        {
+          "sound_id": "6974011129929222146",
+          "title": "Rampampam",
+          "author": "Minelli",
+          "kind": "official",
+          "created_date": "2021-06-15",
+          "videos": 309299,
+          "is_early": false
+        },
+        {
+          "sound_id": "6982881173194196994",
+          "title": "Rampampam - Ferki Remix",
+          "author": "alt cont (anonim)",
+          "kind": "remix",
+          "created_date": "2021-07-09",
+          "videos": 35889,
+          "is_early": false
+        },
+        {
+          "sound_id": "6981850307354216450",
+          "title": "Rampampam (Ferki Remix)",
+          "author": "alt cont (anonim)",
+          "kind": "remix",
+          "created_date": "2021-07-06",
+          "videos": 35432,
+          "is_early": false
+        },
+        {
+          "sound_id": "6955771267681093634",
+          "title": "Rampampam - Vadim Adamov & Hardphol Remix",
+          "author": "alt cont (anonim)",
+          "kind": "remix",
+          "created_date": "2021-04-27",
+          "videos": 7798,
+          "is_early": false
+        },
+        {
+          "sound_id": "6973980385348683777",
+          "title": "Rampampam (French Version)",
+          "author": "Minelli",
+          "kind": "official",
+          "created_date": "2021-06-15",
+          "videos": 3774,
+          "is_early": false
+        },
+        {
+          "sound_id": "6964583390075734018",
+          "title": "Rampampam - Kean Dysso Remix",
+          "author": "alt cont (anonim)",
+          "kind": "remix",
+          "created_date": "2021-05-21",
+          "videos": 1834,
+          "is_early": false
+        },
+        {
+          "sound_id": "6973980708930848769",
+          "title": "Rampampam",
+          "author": "Minelli",
+          "kind": "official",
+          "created_date": "2021-06-15",
+          "videos": 1504,
+          "is_early": false
+        },
+        {
+          "sound_id": "6973980331037460481",
+          "title": "Rampampam (Kean Dysso Remix)",
+          "author": "alt cont (anonim)",
+          "kind": "remix",
+          "created_date": "2021-06-15",
+          "videos": 1090,
+          "is_early": false
+        },
+        {
+          "sound_id": "6958559568058124289",
+          "title": "Rampampam - Filatov & Karas Remix",
+          "author": "alt cont (anonim)",
+          "kind": "remix",
+          "created_date": "2021-05-04",
+          "videos": 1007,
+          "is_early": false
+        },
+        {
+          "sound_id": "6958559596411619329",
+          "title": "Rampampam - French Version",
+          "author": "Minelli",
+          "kind": "official",
+          "created_date": "2021-05-04",
+          "videos": 314,
+          "is_early": false
+        },
+        {
+          "sound_id": "6981850305038141442",
+          "title": "Rampampam (Hayasa G x Kazu Remix)",
+          "author": "alt cont (anonim)",
+          "kind": "remix",
+          "created_date": "2021-07-06",
+          "videos": 5,
+          "is_early": false
+        },
+        {
+          "sound_id": "6982881173764573185",
+          "title": "Rampampam - Get Better Remix",
+          "author": "alt cont (anonim)",
+          "kind": "remix",
+          "created_date": "2021-07-09",
+          "videos": 5,
+          "is_early": false
+        },
+        {
+          "sound_id": "6982881170212816898",
+          "title": "Rampampam - DaWho Remix",
+          "author": "alt cont (anonim)",
+          "kind": "remix",
+          "created_date": "2021-07-09",
+          "videos": 2,
+          "is_early": false
+        },
+        {
+          "sound_id": "7037492509680863234",
+          "title": "Rampampam (Karaoke Version Originally Performed by Minelli)",
+          "author": "alt cont (anonim)",
+          "kind": "other",
+          "created_date": "2021-12-03",
+          "videos": null,
+          "is_early": false
+        }
+      ],
+      "timeline": [
+        {
+          "week": "2021-05-16",
+          "viral_clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "early_score": 0,
+          "google_trends": 37.0,
+          "wikipedia_views": null
+        },
+        {
+          "week": "2021-05-23",
+          "viral_clips": 1,
+          "small_creator_clips": 1,
+          "clip_views": 3509,
+          "early_score": 12,
+          "google_trends": 41.0,
+          "wikipedia_views": null
+        },
+        {
+          "week": "2021-05-30",
+          "viral_clips": 1,
+          "small_creator_clips": 0,
+          "clip_views": 25000,
+          "early_score": 8,
+          "google_trends": 57.0,
+          "wikipedia_views": null
+        },
+        {
+          "week": "2021-06-06",
+          "viral_clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "early_score": 0,
+          "google_trends": 64.0,
+          "wikipedia_views": null
+        },
+        {
+          "week": "2021-06-13",
+          "viral_clips": 4,
+          "small_creator_clips": 4,
+          "clip_views": 12605016,
+          "early_score": 31,
+          "google_trends": 82.0,
+          "wikipedia_views": null
+        },
+        {
+          "week": "2021-06-20",
+          "viral_clips": 1,
+          "small_creator_clips": 0,
+          "clip_views": 574000,
+          "early_score": 2,
+          "google_trends": 87.0,
+          "wikipedia_views": null
+        },
+        {
+          "week": "2021-06-27",
+          "viral_clips": 4,
+          "small_creator_clips": 1,
+          "clip_views": 4058700,
+          "early_score": 5,
+          "google_trends": 96.0,
+          "wikipedia_views": null
+        },
+        {
+          "week": "2021-07-04",
+          "viral_clips": 8,
+          "small_creator_clips": 2,
+          "clip_views": 31239200,
+          "early_score": 16,
+          "google_trends": 100.0,
+          "wikipedia_views": null
+        },
+        {
+          "week": "2021-07-11",
+          "viral_clips": 15,
+          "small_creator_clips": 2,
+          "clip_views": 61495900,
+          "early_score": 46,
+          "google_trends": 92.0,
+          "wikipedia_views": null
+        },
+        {
+          "week": "2021-07-18",
+          "viral_clips": 10,
+          "small_creator_clips": 4,
+          "clip_views": 29877067,
+          "early_score": 1,
+          "google_trends": 95.0,
+          "wikipedia_views": 105
+        },
+        {
+          "week": "2021-07-25",
+          "viral_clips": 12,
+          "small_creator_clips": 4,
+          "clip_views": 12747300,
+          "early_score": 2,
+          "google_trends": 88.0,
+          "wikipedia_views": 782
+        },
+        {
+          "week": "2021-08-01",
+          "viral_clips": 5,
+          "small_creator_clips": 1,
+          "clip_views": 14910400,
+          "early_score": 20,
+          "google_trends": 81.0,
+          "wikipedia_views": 996
+        },
+        {
+          "week": "2021-08-08",
+          "viral_clips": 2,
+          "small_creator_clips": 0,
+          "clip_views": 969800,
+          "early_score": 3,
+          "google_trends": 77.0,
+          "wikipedia_views": 889
+        },
+        {
+          "week": "2021-08-15",
+          "viral_clips": 5,
+          "small_creator_clips": 3,
+          "clip_views": 2549000,
+          "early_score": 9,
+          "google_trends": 70.0,
+          "wikipedia_views": 1162
+        },
+        {
+          "week": "2021-08-22",
+          "viral_clips": 6,
+          "small_creator_clips": 2,
+          "clip_views": 31244700,
+          "early_score": 13,
+          "google_trends": 62.0,
+          "wikipedia_views": 1290
+        },
+        {
+          "week": "2021-08-29",
+          "viral_clips": 2,
+          "small_creator_clips": 1,
+          "clip_views": 10400000,
+          "early_score": 7,
+          "google_trends": 56.0,
+          "wikipedia_views": 1273
+        },
+        {
+          "week": "2021-09-05",
+          "viral_clips": 6,
+          "small_creator_clips": 4,
+          "clip_views": 16165800,
+          "early_score": 31,
+          "google_trends": 53.0,
+          "wikipedia_views": 1345
+        },
+        {
+          "week": "2021-09-12",
+          "viral_clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "early_score": 0,
+          "google_trends": 50.0,
+          "wikipedia_views": 1418
+        }
+      ],
+      "signals": [],
+      "example_posts": [
+        {
+          "post_id": "6967780895881301254",
+          "url": "https://www.tiktok.com/player/v1/6967780895881301254",
+          "created_date": "2021-05-29",
+          "views": 3509,
+          "creator_bucket": "<10k"
+        },
+        {
+          "post_id": "6970338033228975361",
+          "url": "https://www.tiktok.com/player/v1/6970338033228975361",
+          "created_date": "2021-06-05",
+          "views": 25000,
+          "creator_bucket": "50k-500k"
+        },
+        {
+          "post_id": "6973331918095977734",
+          "url": "https://www.tiktok.com/player/v1/6973331918095977734",
+          "created_date": "2021-06-13",
+          "views": 3200000,
+          "creator_bucket": "<10k"
+        },
+        {
+          "post_id": "6974340971140074754",
+          "url": "https://www.tiktok.com/player/v1/6974340971140074754",
+          "created_date": "2021-06-16",
+          "views": 9300000,
+          "creator_bucket": "10k-50k"
+        },
+        {
+          "post_id": "6974994921581317382",
+          "url": "https://www.tiktok.com/player/v1/6974994921581317382",
+          "created_date": "2021-06-18",
+          "views": 98600,
+          "creator_bucket": "10k-50k"
+        },
+        {
+          "post_id": "6975514727384419586",
+          "url": "https://www.tiktok.com/player/v1/6975514727384419586",
+          "created_date": "2021-06-19",
+          "views": 6416,
+          "creator_bucket": "10k-50k"
+        }
+      ],
+      "backtest": {
+        "trend_id": "rampampam",
+        "alert_date": null,
+        "peak_date": "2021-07-04",
+        "peak_source": "Google Trends (mondial, 2021)",
+        "lead_time_days": null,
+        "threshold": 60,
+        "series": [
+          {
+            "week": "2021-05-16",
+            "early_score": 0,
+            "google_trends": 37.0,
+            "wikipedia_views": null
+          },
+          {
+            "week": "2021-05-23",
+            "early_score": 12,
+            "google_trends": 41.0,
+            "wikipedia_views": null
+          },
+          {
+            "week": "2021-05-30",
+            "early_score": 8,
+            "google_trends": 57.0,
+            "wikipedia_views": null
+          },
+          {
+            "week": "2021-06-06",
+            "early_score": 0,
+            "google_trends": 64.0,
+            "wikipedia_views": null
+          },
+          {
+            "week": "2021-06-13",
+            "early_score": 31,
+            "google_trends": 82.0,
+            "wikipedia_views": null
+          },
+          {
+            "week": "2021-06-20",
+            "early_score": 2,
+            "google_trends": 87.0,
+            "wikipedia_views": null
+          },
+          {
+            "week": "2021-06-27",
+            "early_score": 5,
+            "google_trends": 96.0,
+            "wikipedia_views": null
+          },
+          {
+            "week": "2021-07-04",
+            "early_score": 16,
+            "google_trends": 100.0,
+            "wikipedia_views": null
+          },
+          {
+            "week": "2021-07-11",
+            "early_score": 46,
+            "google_trends": 92.0,
+            "wikipedia_views": null
+          },
+          {
+            "week": "2021-07-18",
+            "early_score": 1,
+            "google_trends": 95.0,
+            "wikipedia_views": 105
+          },
+          {
+            "week": "2021-07-25",
+            "early_score": 2,
+            "google_trends": 88.0,
+            "wikipedia_views": 782
+          },
+          {
+            "week": "2021-08-01",
+            "early_score": 20,
+            "google_trends": 81.0,
+            "wikipedia_views": 996
+          },
+          {
+            "week": "2021-08-08",
+            "early_score": 3,
+            "google_trends": 77.0,
+            "wikipedia_views": 889
+          },
+          {
+            "week": "2021-08-15",
+            "early_score": 9,
+            "google_trends": 70.0,
+            "wikipedia_views": 1162
+          },
+          {
+            "week": "2021-08-22",
+            "early_score": 13,
+            "google_trends": 62.0,
+            "wikipedia_views": 1290
+          },
+          {
+            "week": "2021-08-29",
+            "early_score": 7,
+            "google_trends": 56.0,
+            "wikipedia_views": 1273
+          },
+          {
+            "week": "2021-09-05",
+            "early_score": 31,
+            "google_trends": 53.0,
+            "wikipedia_views": 1345
+          },
+          {
+            "week": "2021-09-12",
+            "early_score": 0,
+            "google_trends": 50.0,
+            "wikipedia_views": 1418
+          }
+        ],
+        "lag_correlation": [
+          {
+            "lag_weeks": 0,
+            "google_r": 0.63,
+            "wikipedia_r": -0.02
+          },
+          {
+            "lag_weeks": 1,
+            "google_r": 0.41,
+            "wikipedia_r": 0.21
+          },
+          {
+            "lag_weeks": 2,
+            "google_r": 0.21,
+            "wikipedia_r": 0.37
+          },
+          {
+            "lag_weeks": 3,
+            "google_r": -0.12,
+            "wikipedia_r": 0.59
+          }
+        ],
+        "notes": "Eșantion: 200 dintre cele mai populare clipuri servite de TikTok, nu toate clipurile. Eșantionul gratuit Apify dă max. 100 de clipuri pe sunet, cele mai populare; primul clip din eșantion e din săptămâna 2021-05-23, când Google Trends era deja la 41/100. Cu aceleași reguli și același prag (60), alerta NU vine înainte de vârf: nu l-am fi prins cu acest eșantion. Clipurile timpurii (martie–mai 2021) cer un plan Apify plătit (paginare dincolo de 100 de clipuri)."
+      },
+      "_sample_size": 200
     }
   ]
 }

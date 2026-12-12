@@ -267,6 +267,95 @@
           "value": 0
         }
       ]
+    },
+    {
+      "id": "rampampam",
+      "name": "Rampampam",
+      "artist": "Minelli",
+      "platforms": [
+        "tiktok"
+      ],
+      "status": "peaked",
+      "early_score": 31,
+      "alert_date": null,
+      "peak_date": "2021-07-04",
+      "lead_time_days": null,
+      "sounds_count": 15,
+      "total_videos": 716830,
+      "sparkline": [
+        {
+          "date": "2021-05-16",
+          "value": 0
+        },
+        {
+          "date": "2021-05-23",
+          "value": 1
+        },
+        {
+          "date": "2021-05-30",
+          "value": 1
+        },
+        {
+          "date": "2021-06-06",
+          "value": 0
+        },
+        {
+          "date": "2021-06-13",
+          "value": 4
+        },
+        {
+          "date": "2021-06-20",
+          "value": 1
+        },
+        {
+          "date": "2021-06-27",
+          "value": 4
+        },
+        {
+          "date": "2021-07-04",
+          "value": 8
+        },
+        {
+          "date": "2021-07-11",
+          "value": 15
+        },
+        {
+          "date": "2021-07-18",
+          "value": 10
+        },
+        {
+          "date": "2021-07-25",
+          "value": 12
+        },
+        {
+          "date": "2021-08-01",
+          "value": 5
+        },
+        {
+          "date": "2021-08-08",
+          "value": 2
+        },
+        {
+          "date": "2021-08-15",
+          "value": 5
+        },
+        {
+          "date": "2021-08-22",
+          "value": 6
+        },
+        {
+          "date": "2021-08-29",
+          "value": 2
+        },
+        {
+          "date": "2021-09-05",
+          "value": 6
+        },
+        {
+          "date": "2021-09-12",
+          "value": 0
+        }
+      ]
     }
   ],
   "GET /trends/pretty-little-baby": {
@@ -1859,5 +1948,146 @@
     "risks": "…",
     "generated_by_ai": true,
     "cached": false
+  },
+  "GET /backtest/rampampam": {
+    "trend_id": "rampampam",
+    "alert_date": null,
+    "peak_date": "2021-07-04",
+    "peak_source": "Google Trends (mondial, 2021)",
+    "lead_time_days": null,
+    "threshold": 60,
+    "series": [
+      {
+        "week": "2021-05-16",
+        "early_score": 0,
+        "google_trends": 37.0,
+        "wikipedia_views": null
+      },
+      {
+        "week": "2021-05-23",
+        "early_score": 12,
+        "google_trends": 41.0,
+        "wikipedia_views": null
+      },
+      {
+        "week": "2021-05-30",
+        "early_score": 8,
+        "google_trends": 57.0,
+        "wikipedia_views": null
+      },
+      {
+        "week": "2021-06-06",
+        "early_score": 0,
+        "google_trends": 64.0,
+        "wikipedia_views": null
+      },
+      {
+        "week": "2021-06-13",
+        "early_score": 31,
+        "google_trends": 82.0,
+        "wikipedia_views": null
+      },
+      {
+        "week": "2021-06-20",
+        "early_score": 2,
+        "google_trends": 87.0,
+        "wikipedia_views": null
+      },
+      {
+        "week": "2021-06-27",
+        "early_score": 5,
+        "google_trends": 96.0,
+        "wikipedia_views": null
+      },
+      {
+        "week": "2021-07-04",
+        "early_score": 16,
+        "google_trends": 100.0,
+        "wikipedia_views": null
+      },
+      {
+        "week": "2021-07-11",
+        "early_score": 46,
+        "google_trends": 92.0,
+        "wikipedia_views": null
+      },
+      {
+        "week": "2021-07-18",
+        "early_score": 1,
+        "google_trends": 95.0,
+        "wikipedia_views": 105
+      },
+      {
+        "week": "2021-07-25",
+        "early_score": 2,
+        "google_trends": 88.0,
+        "wikipedia_views": 782
+      },
+      {
+        "week": "2021-08-01",
+        "early_score": 20,
+        "google_trends": 81.0,
+        "wikipedia_views": 996
+      },
+      {
+        "week": "2021-08-08",
+        "early_score": 3,
+        "google_trends": 77.0,
+        "wikipedia_views": 889
+      },
+      {
+        "week": "2021-08-15",
+        "early_score": 9,
+        "google_trends": 70.0,
+        "wikipedia_views": 1162
+      },
+      {
+        "week": "2021-08-22",
+        "early_score": 13,
+        "google_trends": 62.0,
+        "wikipedia_views": 1290
+      },
+      {
+        "week": "2021-08-29",
+        "early_score": 7,
+        "google_trends": 56.0,
+        "wikipedia_views": 1273
+      },
+      {
+        "week": "2021-09-05",
+        "early_score": 31,
+        "google_trends": 53.0,
+        "wikipedia_views": 1345
+      },
+      {
+        "week": "2021-09-12",
+        "early_score": 0,
+        "google_trends": 50.0,
+        "wikipedia_views": 1418
+      }
+    ],
+    "lag_correlation": [
+      {
+        "lag_weeks": 0,
+        "google_r": 0.63,
+        "wikipedia_r": -0.02
+      },
+      {
+        "lag_weeks": 1,
+        "google_r": 0.41,
+        "wikipedia_r": 0.21
+      },
+      {
+        "lag_weeks": 2,
+        "google_r": 0.21,
+        "wikipedia_r": 0.37
+      },
+      {
+        "lag_weeks": 3,
+        "google_r": -0.12,
+        "wikipedia_r": 0.59
+      }
+    ],
+    "notes": "Eșantion: 200 dintre cele mai populare clipuri servite de TikTok, nu toate clipurile. Eșantionul gratuit Apify dă max. 100 de clipuri pe sunet, cele mai populare; primul clip din eșantion e din săptămâna 2021-05-23, când Google Trends era deja la 41/100. Cu aceleași reguli și același prag (60), alerta NU vine înainte de vârf: nu l-am fi prins cu acest eșantion. Clipurile timpurii (martie–mai 2021) cer un plan Apify plătit (paginare dincolo de 100 de clipuri)."
   }
 }
