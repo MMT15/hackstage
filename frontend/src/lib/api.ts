@@ -126,7 +126,7 @@ export async function getRadarTrack(id: string): Promise<RadarDetail> {
     if (detail) return detail;
     const summary = ((M["GET /radar"] as RadarSummary[] | undefined) ?? []).find((t) => t.track_id === id);
     if (!summary) throw new ApiError(404, `Piesa „${id}” nu există în catalog.`);
-    return { ...summary, explanation: null, sounds: [], timeline: [], signals: [], example_posts: [] };
+    return { ...summary, recent_window: null, explanation: null, sounds: [], timeline: [], signals: [], example_posts: [] };
   }
   return get<RadarDetail>(`/radar/${encodeURIComponent(id)}`);
 }

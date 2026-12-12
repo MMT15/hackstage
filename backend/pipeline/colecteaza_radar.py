@@ -6,6 +6,7 @@ Doi pași (fiecare arată întâi planul și costul; cheltuie credit DOAR cu --r
     python backend/pipeline/colecteaza_radar.py sunete --run track-11  # doar anumite piese
     python backend/pipeline/colecteaza_radar.py clipuri                # plan: ce sunete merită clipuri (din pasul 1)
     python backend/pipeline/colecteaza_radar.py clipuri --run --max 6  # ~$0.30 / sunet (max. 100 de clipuri pe rulare)
+    python backend/pipeline/colecteaza_radar.py recente --run --n 50   # cele mai NOI clipuri (D21), ~$0.25 / piesă
 
 Apoi:  python backend/pipeline/radar.py
 
@@ -27,12 +28,14 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 from dotenv import load_dotenv  # noqa: E402
 
 from backend.pipeline.colecteaza import run_actor  # noqa: E402
-from backend.pipeline.radar import CATALOG, RAW, belongs_to_track, classify_sound, load_raw, sound_created, track_age_years  # noqa: E402
+from backend.pipeline.radar import CATALOG, RAW, belongs_to_track, fold, classify_sound, load_raw, sound_created, track_age_years  # noqa: E402
 
 ROOT = Path(__file__).resolve().parents[2]
 load_dotenv(ROOT / ".env")
 
 SOUND_ACTOR, SOUND_COST = "coregent~tiktok-sound-music-scraper", 0.07
+RECENT_ACTOR, RECENT_PER_CLIP = "clockworks~tiktok-scraper", 0.005  # rezultat $0.0037 + sortare LATEST $0.0013 (plan Free)
+RECENT_CLIPS = 50
 CLIP_ACTOR, CLIP_COST = "xmolodtsov~tiktok-sound-scraper", 0.30
 RECENT_DAYS = 180
 MIN_USES = 500  # sub atâtea clipuri pe sunet nu merită 0,30$: n-avem ce măsura
@@ -44,6 +47,15 @@ def sound_job(track: dict) -> dict:
         "maxSounds": 15, "maxVideosPerSound": 1, "includeSoundSummary": True, "includeVideoFields": False,
         "enrichCreators": False, "downloadCovers": False,
     }
+
+
+def recent_job(track: dict, n: int) -> dict:
+    """Cele mai NOI clipuri găsite la căutarea piesei (sortare LATEST), cu sunetul fiecăruia (D21)."""
+    # Fără diacritice: cu „pământ rareș” căutarea TikTok a întors clipuri fără legătură (13 dec).
+    q = track.get("search_query") or fold(f"{track['title']} {track['artist'].split('&')[0].split(' feat')[0].strip()}")
+    return {"searchQueries": [q], "searchSection": "/video", "resultsPerPage": n, "maxItems": n,
+            "videoSearchSorting": "LATEST", "shouldDownloadVideos": False, "shouldDownloadCovers": False,
+            "shouldDownloadSubtitles": False, "shouldDownloadSlideshowImages": False}
 
 
 def clip_job(sound_id: str) -> dict:
@@ -85,7 +97,7 @@ def pick_sounds(catalog: list[dict], limit: int) -> list[tuple]:
 
 def main() -> None:
     args = sys.argv[1:]
-    step = args[0] if args and args[0] in ("sunete", "clipuri") else None
+    step = args[0] if args and args[0] in ("sunete", "clipuri", "recente") else None
     if not step:
         sys.exit(__doc__)
     run = "--run" in args
@@ -93,7 +105,14 @@ def main() -> None:
     only = [a for a in args[1:] if a.startswith("track-")]
     catalog = [t for t in json.loads(CATALOG.read_text(encoding="utf-8")) if not only or t["id"] in only]
 
-    if step == "sunete":
+    n_recent = int(args[args.index("--n") + 1]) if "--n" in args else RECENT_CLIPS
+    if step == "recente":
+        # Implicit: piesele care au deja clipuri colectate (au ritmul normal al sunetului oficial).
+        have = {p.name.split("__")[1] for p in RAW.glob("radar_clipuri__*.json")} if RAW.exists() else set()
+        chosen = [t for t in catalog if only or t["id"] in have]
+        jobs = [(f"radar_recente__{t['id']}.json", RECENT_ACTOR, recent_job(t, n_recent), RECENT_PER_CLIP * n_recent + 0.001)
+                for t in chosen]
+    elif step == "sunete":
         jobs = [(f"radar_sunete__{t['id']}.json", SOUND_ACTOR, sound_job(t), SOUND_COST) for t in catalog]
     else:
         jobs = [(f"radar_clipuri__{tid}__{sid}.json", CLIP_ACTOR, clip_job(sid), CLIP_COST)

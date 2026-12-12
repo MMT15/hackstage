@@ -299,20 +299,70 @@ def track_age_years(track: dict, as_of: date) -> float | None:
     return (as_of - released).days / 365.25
 
 
+RECENT_WINDOW_DAYS = 14
+
+
+def recent_window(track: dict, sounds: list[dict], as_of: date) -> dict | None:
+    """Fereastra recentă (D21): cele mai NOI clipuri găsite la căutarea piesei, din ultimele 14 zile.
+
+    Comparăm DOAR în interiorul aceluiași eșantion: câte clipuri noi sunt pe sunete oficiale vs. neoficiale (alerta C),
+    creatori mici cu views mari, cât e în română. NU comparăm cu totalul de clipuri al sunetului: căutarea întoarce
+    doar o parte din clipuri, iar comparația ar ieși mereu „mult sub normal” (am încercat: z de −50 până la −1.300).
+    """
+    path = RAW / f"radar_recente__{track['id']}.json"
+    items = load_raw(path.name)
+    if not items:
+        return None
+    by_id = {s["sound_id"]: s for s in sounds}
+    official_ids = {s["sound_id"] for s in sounds if s["is_official"]}
+    collected = datetime.fromtimestamp(path.stat().st_mtime, timezone.utc)
+    since = collected - timedelta(days=RECENT_WINDOW_DAYS)
+    title_words = fold(track["title"])
+    rows = []
+    for it in items:
+        if not it.get("createTimeISO") or not it.get("id"):
+            continue
+        created = datetime.fromisoformat(it["createTimeISO"].replace("Z", "+00:00"))
+        if created < since:
+            continue  # căutarea „Latest” mai întoarce și clipuri vechi: le ignorăm
+        m = it.get("musicMeta") or {}
+        sid, mname = str(m.get("musicId") or ""), m.get("musicName") or ""
+        desc = it.get("text") or ""
+        if sid in official_ids:
+            kind = "official"
+        elif (sid in by_id and not by_id[sid]["is_official"]) or matches_title(mname, track["title"]) or \
+                (fold(mname).startswith(ORIGINAL_PREFIXES) and title_words in fold(desc)):
+            kind = "unofficial"
+        else:
+            continue  # găsit la căutare, dar fără legătură sigură cu piesa
+        author = it.get("authorMeta") or {}
+        rows.append({"post_id": str(it["id"]), "created_at": created, "views": int(it.get("playCount") or 0),
+                     "fans": author.get("fans"), "sound_id": sid, "kind": kind, "is_ro": is_romanian(desc)})
+    unoff: dict[str, int] = defaultdict(int)
+    for r in rows:
+        if r["kind"] == "unofficial":
+            unoff[r["sound_id"]] += 1
+    n_off = sum(1 for r in rows if r["kind"] == "official")
+    return {"clips": len(rows), "official_clips": n_off, "unofficial_clips": sum(unoff.values()),
+            "window_days": RECENT_WINDOW_DAYS, "searched": len(items),
+            "ro_share": round(sum(r["is_ro"] for r in rows) / len(rows), 2) if rows else None,
+            "_rows": rows, "_unofficial_top": max(unoff.items(), key=lambda kv: kv[1], default=None)}
+
 
 def build_track(track: dict, as_of: date) -> dict:
     base = {
         "track_id": track["id"], "title": track["title"], "artist": track["artist"], "year": track.get("year"),
         "status": "no_data", "alerts": [], "early_score": 0, "anomaly_z": None, "sounds_count": 0,
         "total_videos": 0, "unofficial_share": None, "sparkline": [], "data_as_of": as_of.isoformat(),
-        "explanation": None, "sounds": [], "timeline": [], "signals": [], "example_posts": [],
+        "explanation": None, "sounds": [], "timeline": [], "signals": [], "example_posts": [], "recent_window": None,
     }
     sounds = load_sounds(track)
     if not sounds:
         return base
     by_id = {s["sound_id"]: s for s in sounds}
     clips = load_clips(track, by_id)
-    if not clips:
+    rw = recent_window(track, sounds, as_of)
+    if not clips and not (rw and rw["clips"]):
         # Sunetele există, dar clipurile nu au fost colectate: NU spunem „liniște”, pentru că n-am măsurat.
         total = sum(s["videos"] or 0 for s in sounds)
         unofficial_total = sum(s["videos"] or 0 for s in sounds if not s["is_official"])
@@ -368,6 +418,38 @@ def build_track(track: dict, as_of: date) -> dict:
                         "value": " → ".join(str(t["clips"]) for t in timeline[-4:]) + " clipuri / săptămână",
                         "date": recent_weeks[-1]["week"], "weight": WEIGHTS["acceleration"]})
 
+    examples = sorted(recent_clips or audience[-20:], key=lambda c: -c["views"])[:6]
+    if rw and rw["clips"]:
+        # D21: în ultimele 14 zile avem cele mai noi clipuri. A/B rămân pe regula istorică; C și semnalele vin de aici.
+        rows = rw["_rows"]
+        for s in sounds:
+            s["recent_clips"] = sum(1 for r in rows if r["sound_id"] == s["sound_id"])
+        n_off = rw["official_clips"]
+        day = max(r["created_at"] for r in rows).date().isoformat()
+        alerts = [a for a in alerts if a["type"] != "C"]
+        signals = [x for x in signals if x["key"] != "unofficial_overtakes"]
+        top = rw["_unofficial_top"]
+        if top and top[1] > n_off and top[1] >= MIN_RECENT:
+            alerts.append({"type": "C", "label": ALERT_LABELS["C"], "date": day})
+            signals.insert(0, {"key": "unofficial_overtakes", "label": "Un sunet neoficial are mai multe clipuri noi",
+                               "value": f"{top[1]} clipuri noi vs. {n_off} pe sunetele oficiale (ultimele {RECENT_WINDOW_DAYS} zile)",
+                               "date": day, "weight": WEIGHTS["unofficial"]})
+        signals.append({"key": "recent_window", "label": f"Clipuri noi (ultimele {RECENT_WINDOW_DAYS} zile)",
+                        "value": f"{rw['clips']} găsite: {n_off} pe oficial, {rw['unofficial_clips']} pe neoficiale",
+                        "date": day, "weight": WEIGHTS["unofficial"]})
+        breakouts = [r for r in rows if (r["fans"] or 10**9) < BREAKOUT_MAX_FANS and r["views"] >= BREAKOUT_MIN_VIEWS]
+        if breakouts:
+            b = max(breakouts, key=lambda r: r["views"])
+            signals = [x for x in signals if x["key"] != "small_creator_breakout"]
+            signals.append({"key": "small_creator_breakout", "label": "Creator mic cu views mari (recent)",
+                            "value": f"{b['fans']:,}".replace(",", ".") + " followeri → " + f"{b['views']:,}".replace(",", ".") + " views",
+                            "date": b["created_at"].date().isoformat(), "weight": WEIGHTS["breakout"]})
+        comp = {"breakout": min(1.0, len(breakouts) / 2), "acceleration": 0.0,
+                "anomaly": max(0.0, min(1.0, (z_recent or 0) / 4)), "unofficial": rw["unofficial_clips"] / rw["clips"]}
+        early = max(early, round(100 * sum(WEIGHTS[k] * v for k, v in comp.items())))
+        examples = [{"post_id": r["post_id"], "created": r["created_at"].date(), "views": r["views"], "fans": r["fans"]}
+                    for r in sorted(rows, key=lambda r: -r["views"])[:6]]
+
     total = sum(s["videos"] or 0 for s in sounds)
     unofficial_total = sum(s["videos"] or 0 for s in sounds if not s["is_official"])
     if alerts:
@@ -377,7 +459,6 @@ def build_track(track: dict, as_of: date) -> dict:
     else:
         status = "quiet"
 
-    examples = sorted(recent_clips or audience[-20:], key=lambda c: -c["views"])[:6]
     explanations = json.loads(EXPLANATIONS.read_text(encoding="utf-8")) if EXPLANATIONS.exists() else {}
     public_tl = [{k: v for k, v in t.items() if not k.startswith("_")} for t in timeline]
     return {
@@ -397,6 +478,7 @@ def build_track(track: dict, as_of: date) -> dict:
         "example_posts": [{"post_id": c["post_id"], "url": f"https://www.tiktok.com/player/v1/{c['post_id']}",
                            "created_date": c["created"].isoformat(), "views": c["views"],
                            "creator_bucket": bucket(c["fans"])} for c in examples],
+        "recent_window": {k: v for k, v in rw.items() if not k.startswith("_")} if rw else None,
         "_sample": {"clips": len(clips), "audience_clips": len(audience), "region": region},
     }
 

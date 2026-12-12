@@ -87,12 +87,38 @@ async function Content({ params }: { params: Promise<{ id: string }> }) {
             </Card>
           )}
 
+          {t.recent_window && (
+            <Card className="ring-radar/30">
+              <CardHeader>
+                <CardTitle>Ultimele {t.recent_window.window_days} zile</CardTitle>
+                <CardDescription>
+                  Din cele mai noi {t.recent_window.searched} clipuri găsite la căutarea piesei pe TikTok, câte sunt din
+                  ultimele {t.recent_window.window_days} zile și pe ce sunete. Căutarea nu întoarce toate clipurile, deci
+                  comparăm doar oficial cu neoficial, în același eșantion.
+                </CardDescription>
+              </CardHeader>
+              <CardContent className="grid gap-4 sm:grid-cols-4">
+                <RecentStat label="Clipuri noi găsite" value={t.recent_window.clips} />
+                <RecentStat label="Pe sunetele oficiale" value={t.recent_window.official_clips} />
+                <RecentStat
+                  label="Pe sunete neoficiale"
+                  value={t.recent_window.unofficial_clips}
+                  accent={t.recent_window.unofficial_clips > t.recent_window.official_clips}
+                />
+                <RecentStat
+                  label="Cu descriere în română"
+                  value={t.recent_window.ro_share != null ? `${Math.round(t.recent_window.ro_share * 100)}%` : "—"}
+                />
+              </CardContent>
+            </Card>
+          )}
+
           <Card>
             <CardHeader>
-              <CardTitle>Clipuri pe săptămână față de ritmul normal</CardTitle>
+              <CardTitle>Istoric: clipuri pe săptămână față de ritmul normal</CardTitle>
               <CardDescription>
-                Modelul învață din săptămânile anterioare câte clipuri sunt normale pentru piesa asta (linia) și
-                semnalează abaterile mari. Ultima anomalie:{" "}
+                Din eșantionul celor mai populare clipuri (puține recente). Modelul învață din săptămânile anterioare câte
+                clipuri sunt normale (linia). Abaterea folosită la alerte:{" "}
                 <span className="font-mono text-foreground">{t.anomaly_z != null ? `z = ${t.anomaly_z.toFixed(1)}` : "—"}</span>
               </CardDescription>
             </CardHeader>
@@ -189,6 +215,17 @@ async function Content({ params }: { params: Promise<{ id: string }> }) {
       )}
 
       <PlanGenerator trackId={t.track_id} disabled={empty} />
+    </div>
+  );
+}
+
+function RecentStat({ label, value, accent }: { label: string; value: number | string | null; accent?: boolean }) {
+  return (
+    <div className="rounded-lg bg-muted/50 p-3">
+      <div className="text-xs text-muted-foreground">{label}</div>
+      <div className={cn("font-mono text-2xl font-semibold tabular-nums", accent && "text-gold")}>
+        {value == null ? "—" : typeof value === "number" ? value.toLocaleString("ro-RO") : value}
+      </div>
     </div>
   );
 }

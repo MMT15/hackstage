@@ -5,6 +5,14 @@ Nu redeschidem o decizie decât dacă echipa cere explicit.
 
 ## 2026-12-12
 
+### D21. Fereastra recentă: cele mai noi clipuri, comparate doar în interiorul aceluiași eșantion (13 dec)
+Eșantionul „cele mai populare 100 de clipuri” are aproape doar clipuri vechi. Pentru 6 piese am colectat și cele mai noi 50 de clipuri găsite la căutarea piesei (Apify `clockworks/tiktok-scraper`, sortare LATEST, ~$0.25/piesă) și păstrăm doar pe cele din ultimele 14 zile care țin sigur de piesă.
+- **Alerta C** se calculează pe ele: un sunet neoficial are mai multe clipuri noi decât toate oficialele, minim 5. **A/B rămân pe regula istorică** (D20).
+- **Respins după test:** compararea clipurilor găsite la căutare cu totalul de clipuri al sunetului (media de-o viață). Căutarea întoarce doar o parte din clipuri, deci ieșea mereu „mult sub normal” (z între −50 și −1.300): comparație invalidă.
+- Căutarea se face **fără diacritice**: cu „pământ rareș” TikTok a întors clipuri fără legătură (3 piese de refăcut: rareș, Irina Rimes, Lazy Ed & Mario).
+**Motiv:** „liniștea” pe eșantionul popular era un efect al eșantionului; nu înlocuim un efect de eșantion cu altul.
+
+
 ### D20. Regulile radarului (fixate înainte de date) și catalogul extins la 15 piese
 - **Ritmul normal (ML):** rată Poisson per piesă, medie mobilă exponențială (α = 0,3) învățată doar din săptămânile anterioare; anomalie = scor z. Primele 4 săptămâni doar învață.
 - **Alerte, pe ultimele 2 săptămâni, minim 5 clipuri recente:** A = piesă lansată în ultimii 2 ani (după `release_date`) cu scor early ≥ 60; B = piesă mai veche de 2 ani cu z ≥ 3; C = un sunet neoficial are mai multe clipuri recente decât toate sunetele oficiale.

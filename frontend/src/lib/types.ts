@@ -204,7 +204,18 @@ export interface RadarWeek {
   early_score: number;
 }
 
+/** Fereastra recentă (D21): cele mai noi clipuri găsite la căutarea piesei. */
+export interface RecentWindow {
+  clips: number;
+  official_clips: number;
+  unofficial_clips: number;
+  window_days: number;
+  searched: number;
+  ro_share: number | null;
+}
+
 export interface RadarDetail extends RadarSummary {
+  recent_window: RecentWindow | null;
   explanation: string | null;
   sounds: RadarSound[];
   timeline: RadarWeek[];

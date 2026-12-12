@@ -1039,6 +1039,54 @@
   },
   "GET /radar": [
     {
+      "track_id": "track-13",
+      "title": "Flashbacks",
+      "artist": "INNA",
+      "year": 2020,
+      "status": "quiet",
+      "alerts": [],
+      "early_score": 22,
+      "anomaly_z": -0.0,
+      "sounds_count": 13,
+      "total_videos": 80019,
+      "unofficial_share": 0.01,
+      "sparkline": [
+        {
+          "date": "2026-10-25",
+          "value": 0
+        },
+        {
+          "date": "2026-11-01",
+          "value": 0
+        },
+        {
+          "date": "2026-11-08",
+          "value": 0
+        },
+        {
+          "date": "2026-11-15",
+          "value": 0
+        },
+        {
+          "date": "2026-11-22",
+          "value": 0
+        },
+        {
+          "date": "2026-11-29",
+          "value": 0
+        },
+        {
+          "date": "2026-12-06",
+          "value": 0
+        },
+        {
+          "date": "2026-12-13",
+          "value": 0
+        }
+      ],
+      "data_as_of": "2026-12-13"
+    },
+    {
       "track_id": "track-7",
       "title": "Cel mai fericit de pe pământ",
       "artist": "rareș",
@@ -1078,6 +1126,54 @@
         {
           "date": "2026-12-06",
           "value": 1
+        },
+        {
+          "date": "2026-12-13",
+          "value": 0
+        }
+      ],
+      "data_as_of": "2026-12-13"
+    },
+    {
+      "track_id": "track-11",
+      "title": "Rampampam",
+      "artist": "Minelli",
+      "year": 2021,
+      "status": "quiet",
+      "alerts": [],
+      "early_score": 4,
+      "anomaly_z": -0.0,
+      "sounds_count": 15,
+      "total_videos": 716830,
+      "unofficial_share": 0.12,
+      "sparkline": [
+        {
+          "date": "2026-10-25",
+          "value": 0
+        },
+        {
+          "date": "2026-11-01",
+          "value": 0
+        },
+        {
+          "date": "2026-11-08",
+          "value": 0
+        },
+        {
+          "date": "2026-11-15",
+          "value": 0
+        },
+        {
+          "date": "2026-11-22",
+          "value": 0
+        },
+        {
+          "date": "2026-11-29",
+          "value": 0
+        },
+        {
+          "date": "2026-12-06",
+          "value": 0
         },
         {
           "date": "2026-12-13",
@@ -1183,54 +1279,6 @@
       "data_as_of": "2026-12-13"
     },
     {
-      "track_id": "track-11",
-      "title": "Rampampam",
-      "artist": "Minelli",
-      "year": 2021,
-      "status": "quiet",
-      "alerts": [],
-      "early_score": 0,
-      "anomaly_z": -0.0,
-      "sounds_count": 15,
-      "total_videos": 716830,
-      "unofficial_share": 0.12,
-      "sparkline": [
-        {
-          "date": "2026-10-25",
-          "value": 0
-        },
-        {
-          "date": "2026-11-01",
-          "value": 0
-        },
-        {
-          "date": "2026-11-08",
-          "value": 0
-        },
-        {
-          "date": "2026-11-15",
-          "value": 0
-        },
-        {
-          "date": "2026-11-22",
-          "value": 0
-        },
-        {
-          "date": "2026-11-29",
-          "value": 0
-        },
-        {
-          "date": "2026-12-06",
-          "value": 0
-        },
-        {
-          "date": "2026-12-13",
-          "value": 0
-        }
-      ],
-      "data_as_of": "2026-12-13"
-    },
-    {
       "track_id": "track-12",
       "title": "Up",
       "artist": "INNA",
@@ -1242,54 +1290,6 @@
       "sounds_count": 6,
       "total_videos": 1938837,
       "unofficial_share": 0.0,
-      "sparkline": [
-        {
-          "date": "2026-10-25",
-          "value": 0
-        },
-        {
-          "date": "2026-11-01",
-          "value": 0
-        },
-        {
-          "date": "2026-11-08",
-          "value": 0
-        },
-        {
-          "date": "2026-11-15",
-          "value": 0
-        },
-        {
-          "date": "2026-11-22",
-          "value": 0
-        },
-        {
-          "date": "2026-11-29",
-          "value": 0
-        },
-        {
-          "date": "2026-12-06",
-          "value": 0
-        },
-        {
-          "date": "2026-12-13",
-          "value": 0
-        }
-      ],
-      "data_as_of": "2026-12-13"
-    },
-    {
-      "track_id": "track-13",
-      "title": "Flashbacks",
-      "artist": "INNA",
-      "year": 2020,
-      "status": "quiet",
-      "alerts": [],
-      "early_score": 0,
-      "anomaly_z": -0.0,
-      "sounds_count": 13,
-      "total_videos": 80019,
-      "unofficial_share": 0.01,
       "sparkline": [
         {
           "date": "2026-10-25",
@@ -1812,7 +1812,15 @@
         "views": 874700,
         "creator_bucket": "50k-500k"
       }
-    ]
+    ],
+    "recent_window": {
+      "clips": 0,
+      "official_clips": 0,
+      "unofficial_clips": 0,
+      "window_days": 14,
+      "searched": 50,
+      "ro_share": null
+    }
   },
   "POST /plan": {
     "track_id": "track-1",

@@ -36,7 +36,7 @@ def _empty(track: dict) -> dict:
     return {"track_id": track["id"], "title": track["title"], "artist": track["artist"], "year": track.get("year"),
             "status": "no_data", "alerts": [], "early_score": 0, "anomaly_z": None, "sounds_count": 0,
             "total_videos": 0, "unofficial_share": None, "sparkline": [], "data_as_of": None,
-            "explanation": None, "sounds": [], "timeline": [], "signals": [], "example_posts": []}
+            "explanation": None, "sounds": [], "timeline": [], "signals": [], "example_posts": [], "recent_window": None}
 
 
 def load_radar() -> list[dict]:
@@ -145,7 +145,13 @@ def _facts(track: dict) -> dict:
         "semnale": [{"semnal": s["label"], "valoare": s["value"], "data": s["date"]} for s in track["signals"]],
         "sunete": [{"titlu": s["title"], "tip": s["kind"], "oficial": s["is_official"], "creat": s["created_date"],
                     "clipuri": s["videos"], "clipuri_recente": s["recent_clips"]} for s in track["sounds"][:8]],
-        "ultimele_saptamani": [{"saptamana": t["week"], "clipuri": t["clips"], "asteptate": t["expected_clips"],
+        "ultimele_14_zile": ({"clipuri_noi_gasite": track["recent_window"]["clips"],
+                              "din_cate_cautate": track["recent_window"]["searched"],
+                              "pe_oficial": track["recent_window"]["official_clips"],
+                              "pe_neoficiale": track["recent_window"]["unofficial_clips"],
+                              "parte_in_romana": track["recent_window"]["ro_share"]}
+                              if track.get("recent_window") else None),
+        "istoric_saptamani_esantion_popular": [{"saptamana": t["week"], "clipuri": t["clips"], "asteptate": t["expected_clips"],
                                 "z": t["anomaly_z"]} for t in track["timeline"][-6:]],
     }
 

@@ -252,6 +252,9 @@ Toate câmpurile din `GET /radar`, plus:
   ]
 }
 ```
+- `recent_window` (D21, sau `null`): cele mai noi clipuri găsite la căutarea piesei (sortare „Latest”).
+  `{"clips", "official_clips", "unofficial_clips", "window_days": 14, "searched", "ro_share"}`: clipurile din ultimele 14 zile
+  care țin sigur de piesă. Când există, alerta C se calculează pe ea (oficial vs. neoficial, în același eșantion); A/B rămân pe istoric.
 - `sounds[].kind`: ca la `/trends/{id}`. `is_official`: sunet urcat de artist/label. `recent_clips`: clipuri în ultimele 2 săptămâni (din eșantion).
 - `timeline[].expected_clips`: ritmul normal învățat (ML) pentru săptămâna respectivă; `anomaly_z`: abaterea față de el.
 - `example_posts`: fără username (GDPR), ca la `/trends/{id}`.
