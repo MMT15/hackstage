@@ -40,6 +40,12 @@ async function Content({ params }: { params: Promise<{ id: string }> }) {
       <Link href="/catalog" className="flex w-fit items-center gap-1 text-sm text-muted-foreground hover:text-foreground">
         <ArrowLeft className="size-4" /> Înapoi la catalog
       </Link>
+      <Link
+        href={`/radar/${t.track_id}`}
+        className="-mt-4 w-fit text-sm text-muted-foreground underline-offset-4 hover:text-foreground hover:underline"
+      >
+        Vezi seismograful piesei (clipuri față de ritmul normal) →
+      </Link>
 
       <header className="flex flex-wrap items-start justify-between gap-6">
         <div className="flex flex-col gap-2">
