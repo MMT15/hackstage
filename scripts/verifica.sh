@@ -54,7 +54,8 @@ echo "4. API-ul pornește și respectă contractul (mock = API)"
 # AI-ul e îndreptat spre o adresă inexistentă: verificarea nu face apeluri plătite la Anthropic.
 ANTHROPIC_API_KEY=verificare ANTHROPIC_BASE_URL=http://127.0.0.1:9 $PY -m uvicorn backend.app.main:app --port $PORT >/tmp/verifica_uvicorn.log 2>&1 &
 UV=$!
-for i in $(seq 1 20); do curl -s "localhost:$PORT/health" >/dev/null && break; sleep 0.5; done
+# Până la 60 s: pe un calculator încărcat (site + API pornite) API-ul poate porni greu.
+for i in $(seq 1 120); do curl -s "localhost:$PORT/health" >/dev/null && break; sleep 0.5; done
 if curl -s "localhost:$PORT/health" | grep -q '"ok":true'; then
   ok "API pornește (/health)"
   OUT=$($PY scripts/compara_mock_api.py "http://localhost:$PORT" shared/mock_trends.json 2>&1); RC=$?
