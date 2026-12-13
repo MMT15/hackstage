@@ -1,4 +1,23 @@
-#!/usr/bin/env bash
+#!/bin/sh
 # Rulat automat de git înainte de fiecare push. Dacă verificarea pică, push-ul e anulat.
-echo "pre-push: rulez scripts/verifica.sh ..."
-bash "$(git rev-parse --show-toplevel)/scripts/verifica.sh" || { echo "PUSH ANULAT: repară problemele de mai sus."; exit 1; }
+#
+# /bin/sh, nu „env bash”: GitHub Desktop pe Windows are un Git minimal, fără bash. Acolo „bash” din PATH
+# e cel din WSL (C:\Windows\System32\bash.exe), care pică dacă WSL nu are o distribuție instalată.
+# Căutăm un bash real (Git for Windows, macOS, Linux) și ocolim WSL.
+
+ROOT="$(git rev-parse --show-toplevel)"
+BASH_BIN=""
+for b in "/c/Program Files/Git/bin/bash.exe" "/c/Program Files/Git/usr/bin/bash.exe" \
+         "C:/Program Files/Git/bin/bash.exe" "/usr/bin/bash" "/bin/bash" "/opt/homebrew/bin/bash" "/usr/local/bin/bash" \
+         "$BASH"; do
+  [ -n "$b" ] && [ -x "$b" ] || continue
+  case "$b" in *[Ss]ystem32*|*WindowsApps*) continue ;; esac
+  BASH_BIN="$b"; break
+done
+if [ -z "$BASH_BIN" ]; then
+  echo "pre-push: nu găsesc bash (Git Bash). Instalează Git for Windows (https://git-scm.com/download/win)"
+  echo "          sau fă push din Git Bash. Verificarea NU se ocolește (--no-verify e interzis în proiect)."
+  exit 1
+fi
+echo "pre-push: rulez scripts/verifica.sh cu $BASH_BIN ..."
+"$BASH_BIN" "$ROOT/scripts/verifica.sh" || { echo "PUSH ANULAT: repară problemele de mai sus."; exit 1; }
