@@ -6,8 +6,12 @@ Trend Radar urmărește piesele Global Records pe TikTok, Spotify și YouTube Ro
 începe să crească peste ritmul ei normal. Pentru fiecare alertă, un model AI propune un plan de acțiune pentru label
 (ce sunet promovăm, ce filmează artistul, unde merge bugetul). Decizia rămâne la echipa label-ului.
 
-Proiect construit la hackathonul **HACKSTAGE** (București, 12–13 decembrie 2026).
-Prezentarea proiectului, separată de site: [`prezentare/Trend_Radar.pdf`](prezentare/Trend_Radar.pdf) (11 slide-uri). Textul-sursă din care a fost generată: [`prezentare/sursa-notebooklm.md`](prezentare/sursa-notebooklm.md).
+Proiect construit la hackathonul **HACKSTAGE** (București, 12–13 decembrie 2026), organizat de Global Records.
+
+- **Challenge:** Content & Production / Tools for Artists (cu legătură spre „Jackpot”).
+- **Echipa:** Matei ([MMT15](https://github.com/MMT15)) și [Calapod-Stefan](https://github.com/Calapod-Stefan).
+- **Demo video:** [`video/trend-radar-demo.mp4`](video/trend-radar-demo.mp4) · **Declarația de tool-uri și AI (Art. 5.2):** [`todo.md`](todo.md#declarația-cerută-de-regulament-art-52)
+- **Prezentarea:** [`prezentare/Trend_Radar.pdf`](prezentare/Trend_Radar.pdf) (11 slide-uri). Textul-sursă din care a fost generată: [`prezentare/sursa-notebooklm.md`](prezentare/sursa-notebooklm.md).
 
 ---
 
@@ -222,6 +226,7 @@ backend/
   app/            API FastAPI: main.py, radar.py (radar + plan), brief.py
   pipeline/       colectare și calcul: topuri.py, descopera.py, colecteaza_radar.py, radar.py, backtest_gr.py
 frontend/         site-ul (Next.js 16, React 19, Tailwind, shadcn/ui, Recharts)
+video/            videoclipul demo și scriptul care l-a înregistrat
   src/app/        paginile (catalog, raport, backtest, metodologie …)
   src/components/ componentele (carduri, grafice, generatorul de plan …)
 shared/           contractul API (api.md), catalogul (catalog.json), mock-ul (mock_trends.json)
