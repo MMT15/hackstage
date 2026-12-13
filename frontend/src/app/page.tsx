@@ -20,9 +20,9 @@ export default function HomePage() {
           Câte clipuri noi apar de obicei într-o săptămână, cine le face, câte vizualizări strâng. Modelul
           învață ritmul obișnuit al fiecărei piese din catalog.
         </Step>
-        <Step title="Semnalăm abaterea." tone="Seismograf, nu păcănea.">
-          Când clipurile noi sar mult peste ritmul normal, mai ales la creatori mici, radarul o vede. Nu ghicim
-          gusturi: măsurăm ce fac deja oameni reali cu muzica voastră.
+        <Step title="Semnalăm abaterea." tone="Măsurăm, nu presupunem.">
+          Când clipurile noi sar mult peste ritmul normal, mai ales la creatori mici, radarul o vede. Nu facem
+          presupuneri despre gusturi: măsurăm ce fac deja ascultătorii reali cu muzica voastră.
         </Step>
         <AlertsStep />
       </ClipStory>
@@ -32,7 +32,7 @@ export default function HomePage() {
       </Suspense>
 
       <section className="mx-auto w-full max-w-6xl px-4 py-28 sm:px-6">
-        <h2 className="display stretch-in text-[clamp(2.6rem,7vw,6rem)]">
+        <h2 className="display stretch-in text-[clamp(2rem,4.6vw,4rem)]">
           Catalogul vostru,
           <span className="block text-muted-foreground">pe radar.</span>
         </h2>
@@ -43,7 +43,7 @@ export default function HomePage() {
 
       <section className="border-t border-border/60">
         <div className="mx-auto flex w-full max-w-6xl flex-col gap-10 px-4 py-28 sm:px-6">
-          <p className="display stretch-in max-w-5xl text-[clamp(2rem,5.4vw,4.6rem)] text-balance">
+          <p className="display stretch-in max-w-4xl text-[clamp(1.6rem,3.6vw,3rem)] text-balance">
             Nu vă spunem ce trend să copiați.
             <span className="block text-radar">
               Vă spunem care dintre piesele voastre a început deja să fie un trend.
@@ -72,7 +72,7 @@ export default function HomePage() {
 function Hero() {
   return (
     <section className="flex min-h-[calc(100svh-3.5rem)] flex-col justify-end px-4 pt-16 pb-10 sm:px-8 lg:px-12">
-      <h1 className="display hero-stretch text-[clamp(3rem,10.5vw,10.5rem)]">
+      <h1 className="display hero-stretch text-[clamp(2.4rem,7vw,7rem)]">
         Piesele voastre,
         <span className="block text-muted-foreground">înainte să explodeze.</span>
       </h1>
@@ -95,10 +95,10 @@ function Hero() {
 function Step({ title, tone, children }: { title: string; tone: string; children: React.ReactNode }) {
   return (
     <section className="flex min-h-svh items-end px-4 pb-10 sm:px-8 md:items-center md:pb-0 lg:px-12">
-      <div className="step-card max-w-[34rem] rounded-2xl bg-background/80 p-5 backdrop-blur-sm md:bg-transparent md:p-0 md:backdrop-blur-none">
-        <h2 className="display stretch-in text-[clamp(2.2rem,5vw,4.4rem)]">{title}</h2>
-        <p className="mt-3 text-xl font-medium text-radar">{tone}</p>
-        <p className="mt-5 text-lg leading-relaxed text-muted-foreground text-pretty">{children}</p>
+      <div className="step-card max-w-[30rem] rounded-2xl bg-background/80 p-5 backdrop-blur-sm md:bg-transparent md:p-0 md:backdrop-blur-none">
+        <h2 className="display stretch-in text-[clamp(1.6rem,3.2vw,2.8rem)]">{title}</h2>
+        <p className="mt-3 text-base font-medium text-radar">{tone}</p>
+        <p className="mt-4 text-base leading-relaxed text-muted-foreground text-pretty">{children}</p>
       </div>
     </section>
   );
@@ -113,14 +113,14 @@ const ALERT_TYPES = [
 function AlertsStep() {
   return (
     <section id="cum" className="flex min-h-svh items-end px-4 pb-10 sm:px-8 md:items-center md:pb-0 lg:px-12">
-      <div className="step-card max-w-[34rem] rounded-2xl bg-background/80 p-5 backdrop-blur-sm md:bg-transparent md:p-0 md:backdrop-blur-none">
-        <h2 className="display stretch-in text-[clamp(2.2rem,5vw,4.4rem)]">Trei feluri de alertă.</h2>
+      <div className="step-card max-w-[30rem] rounded-2xl bg-background/80 p-5 backdrop-blur-sm md:bg-transparent md:p-0 md:backdrop-blur-none">
+        <h2 className="display stretch-in text-[clamp(1.6rem,3.2vw,2.8rem)]">Trei feluri de alertă.</h2>
         <ul className="mt-8 flex flex-col gap-5">
           {ALERT_TYPES.map((a) => (
             <li key={a.type} className="grid grid-cols-[2.5rem_1fr] gap-3">
-              <span className={`display text-4xl leading-none ${a.color}`}>{a.type}</span>
+              <span className={`display text-3xl leading-none ${a.color}`}>{a.type}</span>
               <span>
-                <span className="block text-lg font-medium">{a.name}</span>
+                <span className="block text-base font-medium">{a.name}</span>
                 <span className="text-muted-foreground">{a.text}</span>
               </span>
             </li>
@@ -142,7 +142,7 @@ async function CatalogMarquee() {
     <section aria-label="Piesele din catalog" className="overflow-hidden border-y border-border/60 py-6">
       <div className="marquee flex w-max gap-12 whitespace-nowrap">
         {row.map((t, i) => (
-          <span key={i} className="display text-[clamp(2rem,5vw,4rem)]">
+          <span key={i} className="display text-[clamp(1.4rem,3vw,2.6rem)]">
             {t.artist} <span className="text-muted-foreground">{t.title}</span>
             <span className="ml-12 inline-block size-3 -translate-y-1/2 rounded-full bg-radar align-middle" />
           </span>
@@ -174,7 +174,7 @@ async function CatalogList() {
             className="row-in grid grid-cols-1 items-baseline gap-x-8 gap-y-1 border-b border-border/60 py-6 transition-colors hover:bg-foreground/[0.03] sm:grid-cols-[1fr_auto]"
           >
             <span className="flex flex-wrap items-baseline gap-x-4">
-              <Link href={`/catalog/${t.id}`} className="text-2xl font-semibold tracking-tight hover:text-radar sm:text-3xl">
+              <Link href={`/catalog/${t.id}`} className="text-xl font-semibold tracking-tight hover:text-radar sm:text-2xl">
                 {t.title}
               </Link>
               <span className="text-muted-foreground">

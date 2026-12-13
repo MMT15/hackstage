@@ -126,7 +126,7 @@ def load_raw(name: str) -> list[dict]:
 def artist_keys(artist: str) -> list[str]:
     """„INNA & R3HAB” → ["inna", "r3hab"]; „ADI feat. Holy Molly” → ["adi", "holy molly"]."""
     parts = re.split(r"\s*(?:&|,|feat\.?|ft\.?|x|si|și)\s+", fold(artist))
-    return [p.strip() for p in parts if len(p.strip()) >= 3]
+    return [p.strip() for p in parts if len(p.strip()) >= 2]  # „JO” are 2 litere (13 dec: era ignorat)
 
 
 ORIGINAL_PREFIXES = ("original sound", "sunet original", "son original", "sonido original", "оригинальный звук")
@@ -145,7 +145,7 @@ def classify_sound(title: str, author: str, track: dict, original_flag: bool) ->
     t, a = fold(title), fold(author)
     by_artist = any(k in a for k in artist_keys(track["artist"])) or "global records" in a
     if any(w in t for w in MODIFIED_WORDS):
-        return "remix", False
+        return "remix", by_artist  # remixul urcat de artist/label e oficial; cel urcat de altcineva, nu
     if original_flag or t.startswith(ORIGINAL_PREFIXES):
         return "original_sound", False
     if by_artist:
@@ -153,7 +153,8 @@ def classify_sound(title: str, author: str, track: dict, original_flag: bool) ->
     return "other", False  # piesa urcată de alt cont, cu titlul ei
 
 
-def belongs_to_track(title: str, kind: str, created: date | None, track: dict) -> bool:
+def belongs_to_track(title: str, kind: str, created: date | None, track: dict,
+                     author: str | None = None, official: bool = True) -> bool:
     """Regula (D20): păstrăm doar sunetele cu titlul piesei, create cel devreme cu 60 de zile înainte de lansare.
 
     Căutarea TikTok întoarce și alte piese ale artistului și „original sound”-uri fără legătură sigură cu piesa.
@@ -161,6 +162,12 @@ def belongs_to_track(title: str, kind: str, created: date | None, track: dict) -
     """
     if not matches_title(title, track["title"]):
         return False
+    if author is not None and not official:
+        # 13 dec: „Nirvana” (Aya Nakamura), „Gimme Gimme” (ABBA) treceau ca sunete neoficiale ale pieselor INNA.
+        # Un sunet neoficial contează doar dacă autorul sau titlul numesc artistul piesei.
+        names = artist_keys(track["artist"])
+        if not any(k in fold(author) or k in fold(title) for k in names):
+            return False
     if created and track.get("release_date"):
         floor = date.fromisoformat(track["release_date"]) - timedelta(days=60)
         if track.get("label_year"):  # ℗ 2025 cu lansare pe Spotify în 2026: teaserele TikTok pot fi din 2025
@@ -187,7 +194,7 @@ def load_sounds(track: dict) -> list[dict]:
         author = row.get("soundAuthor") or row.get("musicAuthor") or ""
         kind, official = classify_sound(title, author, track, bool(row.get("soundIsOriginal") or row.get("musicOriginal")))
         created = sound_created(sid)
-        if not belongs_to_track(title, kind, created, track):
+        if not belongs_to_track(title, kind, created, track, author, official):
             continue
         sounds[sid] = {
             "sound_id": sid,

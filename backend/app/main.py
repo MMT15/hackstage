@@ -17,7 +17,7 @@ CATALOG_FILE = ROOT / "shared" / "catalog.json"
 CONTROL_FILE = ROOT / "data" / "processed" / "control.json"
 
 LIST_FIELDS = ("id", "name", "artist", "platforms", "status", "early_score", "alert_date", "peak_date",
-               "lead_time_days", "sounds_count", "total_videos", "sparkline")
+               "lead_time_days", "sounds_count", "total_videos", "sparkline", "global_records")
 DETAIL_EXCLUDE = ("backtest",)
 
 app = FastAPI(title="Trend Radar API", version="0.1.0")

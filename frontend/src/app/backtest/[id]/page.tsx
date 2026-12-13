@@ -166,7 +166,7 @@ function BacktestBody({ bt, trend }: { bt: Backtest; trend?: TrendSummary }) {
 function TrendSwitcher({ trends, current }: { trends: TrendSummary[]; current: string }) {
   return (
     <nav className="flex flex-wrap gap-2">
-      {trends.map((t) => (
+      {trends.filter((t) => t.global_records).map((t) => (
         <Link
           key={t.id}
           href={`/backtest/${t.id}`}

@@ -36,7 +36,7 @@ async function Catalog() {
         </h1>
         <p className="max-w-2xl text-muted-foreground text-pretty">
           Urmărim doar piese Global Records, cu toate sunetele lor de pe TikTok: oficiale, sped up, remixuri și
-          „original sound” urcate de fani. Nu ghicim gusturi: semnalăm când oameni reali fac deja ceva cu o piesă,
+          „original sound” urcate de fani. Nu facem presupuneri despre gusturi: semnalăm când ascultătorii reali folosesc deja o piesă,
           cu dovezile în față. Decizia rămâne la voi.
         </p>
         <dl className="flex flex-wrap gap-8 pt-2">

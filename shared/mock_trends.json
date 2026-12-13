@@ -88,7 +88,8 @@
           "date": "2025-07-13",
           "value": 0
         }
-      ]
+      ],
+      "global_records": false
     },
     {
       "id": "anxiety",
@@ -177,7 +178,8 @@
           "date": "2025-06-01",
           "value": 0
         }
-      ]
+      ],
+      "global_records": false
     },
     {
       "id": "dame-un-grrr",
@@ -266,7 +268,8 @@
           "date": "2025-09-07",
           "value": 0
         }
-      ]
+      ],
+      "global_records": false
     },
     {
       "id": "rampampam",
@@ -355,7 +358,8 @@
           "date": "2021-09-12",
           "value": 0
         }
-      ]
+      ],
+      "global_records": true
     }
   ],
   "GET /trends/pretty-little-baby": {
@@ -723,7 +727,8 @@
         "views": 8900000,
         "creator_bucket": "<10k"
       }
-    ]
+    ],
+    "global_records": false
   },
   "GET /backtest/pretty-little-baby": {
     "trend_id": "pretty-little-baby",
@@ -1093,7 +1098,7 @@
     {
       "id": "track-17",
       "title": "Sheik Yo Body",
-      "artist": "Babasha",
+      "artist": "Babasha & Adi Ploiesteanu",
       "year": 2026,
       "release_date": "2026-08-14",
       "genre": "Europe",
@@ -1109,7 +1114,7 @@
     {
       "id": "track-18",
       "title": "Taj Mahal",
-      "artist": "rares",
+      "artist": "rares & Lazy Ed & Costel Biju",
       "year": 2026,
       "release_date": "2026-03-11",
       "genre": "Europe",
@@ -1157,7 +1162,7 @@
     {
       "id": "track-21",
       "title": "Cine te sună?",
-      "artist": "Lazy Ed",
+      "artist": "Lazy Ed & Gya",
       "year": 2026,
       "release_date": "2026-05-26",
       "genre": "Pop",
@@ -1173,7 +1178,7 @@
     {
       "id": "track-22",
       "title": "Balans",
-      "artist": "Lazy Ed",
+      "artist": "Lazy Ed & Mario",
       "year": 2026,
       "release_date": "2026-01-15",
       "genre": "Pop",
@@ -1205,7 +1210,7 @@
     {
       "id": "track-24",
       "title": "Așa și așa",
-      "artist": "Babasha",
+      "artist": "Babasha & Denis Ramniceanu",
       "year": 2026,
       "release_date": "2026-05-05",
       "genre": "Europe",
@@ -1221,7 +1226,7 @@
     {
       "id": "track-25",
       "title": "Regele pe reggaeton",
-      "artist": "rares",
+      "artist": "rares & Ursaru",
       "year": 2026,
       "release_date": "2026-05-08",
       "genre": "Latin Urban",
@@ -1237,7 +1242,7 @@
     {
       "id": "track-26",
       "title": "Mesaje dimineața",
-      "artist": "Luci Diamantul",
+      "artist": "Luci Diamantul & Babasha",
       "year": 2026,
       "release_date": "2026-10-09",
       "genre": "Europe",
@@ -1253,7 +1258,7 @@
     {
       "id": "track-27",
       "title": "Mor după tine",
-      "artist": "Lazy Ed",
+      "artist": "Lazy Ed & JO",
       "year": 2026,
       "release_date": "2026-04-02",
       "genre": "Pop",
@@ -1285,7 +1290,7 @@
     {
       "id": "track-29",
       "title": "Genul ăla",
-      "artist": "Alina Eremia",
+      "artist": "Alina Eremia & Puya",
       "year": 2026,
       "release_date": "2026-06-11",
       "genre": "Pop",
@@ -1973,7 +1978,7 @@
     {
       "track_id": "track-18",
       "title": "Taj Mahal",
-      "artist": "rares",
+      "artist": "rares & Lazy Ed & Costel Biju",
       "year": 2026,
       "status": "alert",
       "alerts": [
@@ -2559,7 +2564,7 @@
     {
       "track_id": "track-21",
       "title": "Cine te sună?",
-      "artist": "Lazy Ed",
+      "artist": "Lazy Ed & Gya",
       "year": 2026,
       "status": "watch",
       "alerts": [],
@@ -3744,7 +3749,7 @@
     {
       "track_id": "track-17",
       "title": "Sheik Yo Body",
-      "artist": "Babasha",
+      "artist": "Babasha & Adi Ploiesteanu",
       "year": 2026,
       "status": "watch",
       "alerts": [],
@@ -4430,9 +4435,9 @@
       "alerts": [],
       "early_score": 23,
       "anomaly_z": null,
-      "sounds_count": 3,
-      "total_videos": 885,
-      "unofficial_share": 0.07,
+      "sounds_count": 2,
+      "total_videos": 825,
+      "unofficial_share": 0.0,
       "sparkline": [],
       "data_as_of": "2026-12-13",
       "charts": {
@@ -4920,8 +4925,8 @@
       "alerts": [],
       "early_score": 21,
       "anomaly_z": 0.58,
-      "sounds_count": 13,
-      "total_videos": 151264,
+      "sounds_count": 4,
+      "total_videos": 151244,
       "unofficial_share": 0.0,
       "sparkline": [
         {
@@ -5303,7 +5308,7 @@
       "anomaly_z": 0.0,
       "sounds_count": 2,
       "total_videos": 1222,
-      "unofficial_share": 0.01,
+      "unofficial_share": 0.0,
       "sparkline": [
         {
           "date": "2026-10-25",
@@ -5691,7 +5696,7 @@
     {
       "track_id": "track-22",
       "title": "Balans",
-      "artist": "Lazy Ed",
+      "artist": "Lazy Ed & Mario",
       "year": 2026,
       "status": "quiet",
       "alerts": [],
@@ -6149,7 +6154,7 @@
     {
       "track_id": "track-27",
       "title": "Mor după tine",
-      "artist": "Lazy Ed",
+      "artist": "Lazy Ed & JO",
       "year": 2026,
       "status": "quiet",
       "alerts": [],
@@ -6157,7 +6162,7 @@
       "anomaly_z": 0.0,
       "sounds_count": 3,
       "total_videos": 56289,
-      "unofficial_share": 0.59,
+      "unofficial_share": 0.0,
       "sparkline": [
         {
           "date": "2026-10-25",
@@ -7241,56 +7246,6 @@
       "discovered": null
     },
     {
-      "track_id": "track-11",
-      "title": "Rampampam",
-      "artist": "Minelli",
-      "year": 2021,
-      "status": "quiet",
-      "alerts": [],
-      "early_score": 4,
-      "anomaly_z": -0.0,
-      "sounds_count": 15,
-      "total_videos": 716830,
-      "unofficial_share": 0.12,
-      "sparkline": [
-        {
-          "date": "2026-10-25",
-          "value": 0
-        },
-        {
-          "date": "2026-11-01",
-          "value": 0
-        },
-        {
-          "date": "2026-11-08",
-          "value": 0
-        },
-        {
-          "date": "2026-11-15",
-          "value": 0
-        },
-        {
-          "date": "2026-11-22",
-          "value": 0
-        },
-        {
-          "date": "2026-11-29",
-          "value": 0
-        },
-        {
-          "date": "2026-12-06",
-          "value": 0
-        },
-        {
-          "date": "2026-12-13",
-          "value": 0
-        }
-      ],
-      "data_as_of": "2026-12-13",
-      "charts": null,
-      "discovered": null
-    },
-    {
       "track_id": "track-8",
       "title": "Îmi place când",
       "artist": "Lazy Ed & Mario",
@@ -7326,6 +7281,56 @@
         {
           "date": "2026-11-29",
           "value": 1
+        },
+        {
+          "date": "2026-12-06",
+          "value": 0
+        },
+        {
+          "date": "2026-12-13",
+          "value": 0
+        }
+      ],
+      "data_as_of": "2026-12-13",
+      "charts": null,
+      "discovered": null
+    },
+    {
+      "track_id": "track-11",
+      "title": "Rampampam",
+      "artist": "Minelli",
+      "year": 2021,
+      "status": "quiet",
+      "alerts": [],
+      "early_score": 0,
+      "anomaly_z": -0.0,
+      "sounds_count": 15,
+      "total_videos": 716830,
+      "unofficial_share": 0.0,
+      "sparkline": [
+        {
+          "date": "2026-10-25",
+          "value": 0
+        },
+        {
+          "date": "2026-11-01",
+          "value": 0
+        },
+        {
+          "date": "2026-11-08",
+          "value": 0
+        },
+        {
+          "date": "2026-11-15",
+          "value": 0
+        },
+        {
+          "date": "2026-11-22",
+          "value": 0
+        },
+        {
+          "date": "2026-11-29",
+          "value": 0
         },
         {
           "date": "2026-12-06",
@@ -7401,7 +7406,7 @@
       "anomaly_z": -0.0,
       "sounds_count": 13,
       "total_videos": 80019,
-      "unofficial_share": 0.01,
+      "unofficial_share": 0.0,
       "sparkline": [
         {
           "date": "2026-10-25",
@@ -7443,7 +7448,7 @@
     {
       "track_id": "track-24",
       "title": "Așa și așa",
-      "artist": "Babasha",
+      "artist": "Babasha & Denis Ramniceanu",
       "year": 2026,
       "status": "quiet",
       "alerts": [],
@@ -7867,7 +7872,7 @@
     {
       "track_id": "track-25",
       "title": "Regele pe reggaeton",
-      "artist": "rares",
+      "artist": "rares & Ursaru",
       "year": 2026,
       "status": "quiet",
       "alerts": [],
@@ -8318,7 +8323,7 @@
     {
       "track_id": "track-26",
       "title": "Mesaje dimineața",
-      "artist": "Luci Diamantul",
+      "artist": "Luci Diamantul & Babasha",
       "year": 2026,
       "status": "quiet",
       "alerts": [],
@@ -8614,7 +8619,7 @@
     {
       "track_id": "track-29",
       "title": "Genul ăla",
-      "artist": "Alina Eremia",
+      "artist": "Alina Eremia & Puya",
       "year": 2026,
       "status": "quiet",
       "alerts": [],
@@ -10020,6 +10025,34 @@
       "discovered": "spotify_ro"
     },
     {
+      "track_id": "track-33",
+      "title": "Ce te-as",
+      "artist": "JO",
+      "year": 2026,
+      "status": "quiet",
+      "alerts": [],
+      "early_score": 0,
+      "anomaly_z": null,
+      "sounds_count": 1,
+      "total_videos": 247,
+      "unofficial_share": 0.0,
+      "sparkline": [],
+      "data_as_of": "2026-12-13",
+      "charts": {
+        "youtube_ro": {
+          "pos": 30,
+          "pos_change": "-7",
+          "weeks": 4,
+          "peak": 12,
+          "views": 468589,
+          "views_change": -63858,
+          "growth_7d": -0.12,
+          "label": "℗ 2026 Cat Music / HaHaHa Production / Global Records"
+        }
+      },
+      "discovered": "youtube_ro"
+    },
+    {
       "track_id": "track-36",
       "title": "Ceai langa tine",
       "artist": "Theo Rose",
@@ -10092,7 +10125,7 @@
       "anomaly_z": null,
       "sounds_count": 4,
       "total_videos": 5474,
-      "unofficial_share": 0.01,
+      "unofficial_share": 0.0,
       "sparkline": [],
       "data_as_of": "2026-12-13",
       "charts": null,
@@ -10109,7 +10142,7 @@
       "anomaly_z": null,
       "sounds_count": 3,
       "total_videos": 10712,
-      "unofficial_share": 0.32,
+      "unofficial_share": 0.0,
       "sparkline": [],
       "data_as_of": "2026-12-13",
       "charts": null,
@@ -10177,7 +10210,7 @@
       "anomaly_z": null,
       "sounds_count": 5,
       "total_videos": 9636,
-      "unofficial_share": 0.15,
+      "unofficial_share": 0.0,
       "sparkline": [],
       "data_as_of": "2026-12-13",
       "charts": null,
@@ -10194,28 +10227,11 @@
       "anomaly_z": null,
       "sounds_count": 3,
       "total_videos": 1212,
-      "unofficial_share": 0.72,
+      "unofficial_share": 0.0,
       "sparkline": [],
       "data_as_of": "2026-12-13",
       "charts": null,
       "discovered": null
-    },
-    {
-      "track_id": "track-33",
-      "title": "Ce te-as",
-      "artist": "JO",
-      "year": 2026,
-      "status": "no_data",
-      "alerts": [],
-      "early_score": 0,
-      "anomaly_z": null,
-      "sounds_count": 1,
-      "total_videos": 247,
-      "unofficial_share": 1.0,
-      "sparkline": [],
-      "data_as_of": "2026-12-13",
-      "charts": null,
-      "discovered": "youtube_ro"
     }
   ],
   "GET /radar/track-1": {

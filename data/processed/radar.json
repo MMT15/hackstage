@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T02:07:57",
+  "generated_at": "2026-12-13T02:38:50",
   "data_as_of": "2026-12-13",
   "tracks": [
     {
@@ -525,7 +525,7 @@
     {
       "track_id": "track-18",
       "title": "Taj Mahal",
-      "artist": "rares",
+      "artist": "rares & Lazy Ed & Costel Biju",
       "year": 2026,
       "status": "alert",
       "alerts": [
@@ -1491,7 +1491,7 @@
     {
       "track_id": "track-21",
       "title": "Cine te sună?",
-      "artist": "Lazy Ed",
+      "artist": "Lazy Ed & Gya",
       "year": 2026,
       "status": "watch",
       "alerts": [],
@@ -3005,7 +3005,7 @@
     {
       "track_id": "track-17",
       "title": "Sheik Yo Body",
-      "artist": "Babasha",
+      "artist": "Babasha & Adi Ploiesteanu",
       "year": 2026,
       "status": "watch",
       "alerts": [],
@@ -3770,9 +3770,9 @@
       "alerts": [],
       "early_score": 23,
       "anomaly_z": null,
-      "sounds_count": 3,
-      "total_videos": 885,
-      "unofficial_share": 0.07,
+      "sounds_count": 2,
+      "total_videos": 825,
+      "unofficial_share": 0.0,
       "sparkline": [],
       "data_as_of": "2026-12-13",
       "explanation": null,
@@ -3788,21 +3788,11 @@
           "recent_clips": 0
         },
         {
-          "sound_id": "7618924248846108689",
-          "title": "Ma suna nebunele - Manele Club Remix",
-          "author": "alt cont (anonim)",
-          "kind": "remix",
-          "is_official": false,
-          "created_date": "2026-03-19",
-          "videos": 60,
-          "recent_clips": 0
-        },
-        {
           "sound_id": "7618195162937722881",
           "title": "Mă sună nebunele - Slowed",
-          "author": "alt cont (anonim)",
+          "author": "Slow Lee & Lazy Ed",
           "kind": "remix",
-          "is_official": false,
+          "is_official": true,
           "created_date": "2026-03-17",
           "videos": 2,
           "recent_clips": 0
@@ -4309,8 +4299,8 @@
       "alerts": [],
       "early_score": 21,
       "anomaly_z": 0.58,
-      "sounds_count": 13,
-      "total_videos": 151264,
+      "sounds_count": 4,
+      "total_videos": 151244,
       "unofficial_share": 0.0,
       "sparkline": [
         {
@@ -4372,9 +4362,9 @@
         {
           "sound_id": "7507216657166714896",
           "title": "Cel mai fericit de pe pământ - Remix",
-          "author": "alt cont (anonim)",
+          "author": "rares & Deny",
           "kind": "remix",
-          "is_official": false,
+          "is_official": true,
           "created_date": "2025-05-22",
           "videos": 333,
           "recent_clips": 0
@@ -4387,96 +4377,6 @@
           "is_official": true,
           "created_date": "2025-11-17",
           "videos": 21,
-          "recent_clips": 0
-        },
-        {
-          "sound_id": "7510557125863065601",
-          "title": "Cel mai fericit de pe pământ - Remix",
-          "author": "alt cont (anonim)",
-          "kind": "remix",
-          "is_official": false,
-          "created_date": "2025-05-31",
-          "videos": 10,
-          "recent_clips": 0
-        },
-        {
-          "sound_id": "7507286596346120209",
-          "title": "Cel mai fericit de pe pământ - Extended Remix",
-          "author": "alt cont (anonim)",
-          "kind": "remix",
-          "is_official": false,
-          "created_date": "2025-05-22",
-          "videos": 4,
-          "recent_clips": 0
-        },
-        {
-          "sound_id": "7510560143903508497",
-          "title": "Cel mai fericit de pe pământ - Remix",
-          "author": "alt cont (anonim)",
-          "kind": "remix",
-          "is_official": false,
-          "created_date": "2025-05-31",
-          "videos": 2,
-          "recent_clips": 0
-        },
-        {
-          "sound_id": "7500339746310539265",
-          "title": "cel mai fericit de pe pamant",
-          "author": "alt cont (anonim)",
-          "kind": "other",
-          "is_official": false,
-          "created_date": "2025-05-03",
-          "videos": 2,
-          "recent_clips": 0
-        },
-        {
-          "sound_id": "7510557778029611024",
-          "title": "Cel mai fericit de pe pământ - Remix",
-          "author": "alt cont (anonim)",
-          "kind": "remix",
-          "is_official": false,
-          "created_date": "2025-05-31",
-          "videos": 1,
-          "recent_clips": 0
-        },
-        {
-          "sound_id": "7530807997749692432",
-          "title": "cel mai fericit de pe pamant",
-          "author": "alt cont (anonim)",
-          "kind": "other",
-          "is_official": false,
-          "created_date": "2025-07-25",
-          "videos": 1,
-          "recent_clips": 0
-        },
-        {
-          "sound_id": "7500339959116597264",
-          "title": "cel mai fericit de pe pamant",
-          "author": "alt cont (anonim)",
-          "kind": "other",
-          "is_official": false,
-          "created_date": "2025-05-03",
-          "videos": null,
-          "recent_clips": 0
-        },
-        {
-          "sound_id": "7500339613363783681",
-          "title": "cel mai fericit de pe pamant",
-          "author": "alt cont (anonim)",
-          "kind": "other",
-          "is_official": false,
-          "created_date": "2025-05-03",
-          "videos": null,
-          "recent_clips": 0
-        },
-        {
-          "sound_id": "7500340150599223312",
-          "title": "cel mai fericit de pe pamant",
-          "author": "alt cont (anonim)",
-          "kind": "other",
-          "is_official": false,
-          "created_date": "2025-05-03",
-          "videos": null,
           "recent_clips": 0
         }
       ],
@@ -5454,7 +5354,7 @@
       "anomaly_z": 0.0,
       "sounds_count": 2,
       "total_videos": 1222,
-      "unofficial_share": 0.01,
+      "unofficial_share": 0.0,
       "sparkline": [
         {
           "date": "2026-10-25",
@@ -5505,9 +5405,9 @@
         {
           "sound_id": "6709397736636024833",
           "title": "Te Rog - Pascal Junior Remix",
-          "author": "alt cont (anonim)",
+          "author": "Carla's Dreams",
           "kind": "remix",
-          "is_official": false,
+          "is_official": true,
           "created_date": "2019-07-03",
           "videos": 14,
           "recent_clips": 0
@@ -6138,7 +6038,7 @@
     {
       "track_id": "track-22",
       "title": "Balans",
-      "artist": "Lazy Ed",
+      "artist": "Lazy Ed & Mario",
       "year": 2026,
       "status": "quiet",
       "alerts": [],
@@ -6616,7 +6516,7 @@
     {
       "track_id": "track-27",
       "title": "Mor după tine",
-      "artist": "Lazy Ed",
+      "artist": "Lazy Ed & JO",
       "year": 2026,
       "status": "quiet",
       "alerts": [],
@@ -6624,7 +6524,7 @@
       "anomaly_z": 0.0,
       "sounds_count": 3,
       "total_videos": 56289,
-      "unofficial_share": 0.59,
+      "unofficial_share": 0.0,
       "sparkline": [
         {
           "date": "2026-10-25",
@@ -6675,9 +6575,9 @@
         {
           "sound_id": "7618609666435812119",
           "title": "Mor dupa tine",
-          "author": "alt cont (anonim)",
-          "kind": "other",
-          "is_official": false,
+          "author": "JO",
+          "kind": "official",
+          "is_official": true,
           "created_date": "2026-03-18",
           "videos": 33070,
           "recent_clips": 0
@@ -6685,9 +6585,9 @@
         {
           "sound_id": "7630438751931811856",
           "title": "Mor după tine - Remix",
-          "author": "alt cont (anonim)",
+          "author": "Lazy Ed & JO & U-gin",
           "kind": "remix",
-          "is_official": false,
+          "is_official": true,
           "created_date": "2026-04-19",
           "videos": 1,
           "recent_clips": 0
@@ -8352,510 +8252,6 @@
       }
     },
     {
-      "track_id": "track-11",
-      "title": "Rampampam",
-      "artist": "Minelli",
-      "year": 2021,
-      "status": "quiet",
-      "alerts": [],
-      "early_score": 4,
-      "anomaly_z": -0.0,
-      "sounds_count": 15,
-      "total_videos": 716830,
-      "unofficial_share": 0.12,
-      "sparkline": [
-        {
-          "date": "2026-10-25",
-          "value": 0
-        },
-        {
-          "date": "2026-11-01",
-          "value": 0
-        },
-        {
-          "date": "2026-11-08",
-          "value": 0
-        },
-        {
-          "date": "2026-11-15",
-          "value": 0
-        },
-        {
-          "date": "2026-11-22",
-          "value": 0
-        },
-        {
-          "date": "2026-11-29",
-          "value": 0
-        },
-        {
-          "date": "2026-12-06",
-          "value": 0
-        },
-        {
-          "date": "2026-12-13",
-          "value": 0
-        }
-      ],
-      "data_as_of": "2026-12-13",
-      "explanation": null,
-      "sounds": [
-        {
-          "sound_id": "6939799140717905922",
-          "title": "Rampampam",
-          "author": "Minelli",
-          "kind": "official",
-          "is_official": true,
-          "created_date": "2021-03-15",
-          "videos": 318877,
-          "recent_clips": 3
-        },
-        {
-          "sound_id": "6974011129929222146",
-          "title": "Rampampam",
-          "author": "Minelli",
-          "kind": "official",
-          "is_official": true,
-          "created_date": "2021-06-15",
-          "videos": 309299,
-          "recent_clips": 3
-        },
-        {
-          "sound_id": "6982881173194196994",
-          "title": "Rampampam - Ferki Remix",
-          "author": "alt cont (anonim)",
-          "kind": "remix",
-          "is_official": false,
-          "created_date": "2021-07-09",
-          "videos": 35889,
-          "recent_clips": 2
-        },
-        {
-          "sound_id": "6981850307354216450",
-          "title": "Rampampam (Ferki Remix)",
-          "author": "alt cont (anonim)",
-          "kind": "remix",
-          "is_official": false,
-          "created_date": "2021-07-06",
-          "videos": 35432,
-          "recent_clips": 0
-        },
-        {
-          "sound_id": "6955771267681093634",
-          "title": "Rampampam - Vadim Adamov & Hardphol Remix",
-          "author": "alt cont (anonim)",
-          "kind": "remix",
-          "is_official": false,
-          "created_date": "2021-04-27",
-          "videos": 7798,
-          "recent_clips": 0
-        },
-        {
-          "sound_id": "6973980385348683777",
-          "title": "Rampampam (French Version)",
-          "author": "Minelli",
-          "kind": "official",
-          "is_official": true,
-          "created_date": "2021-06-15",
-          "videos": 3774,
-          "recent_clips": 0
-        },
-        {
-          "sound_id": "6964583390075734018",
-          "title": "Rampampam - Kean Dysso Remix",
-          "author": "alt cont (anonim)",
-          "kind": "remix",
-          "is_official": false,
-          "created_date": "2021-05-21",
-          "videos": 1834,
-          "recent_clips": 0
-        },
-        {
-          "sound_id": "6973980708930848769",
-          "title": "Rampampam",
-          "author": "Minelli",
-          "kind": "official",
-          "is_official": true,
-          "created_date": "2021-06-15",
-          "videos": 1504,
-          "recent_clips": 0
-        },
-        {
-          "sound_id": "6973980331037460481",
-          "title": "Rampampam (Kean Dysso Remix)",
-          "author": "alt cont (anonim)",
-          "kind": "remix",
-          "is_official": false,
-          "created_date": "2021-06-15",
-          "videos": 1090,
-          "recent_clips": 0
-        },
-        {
-          "sound_id": "6958559568058124289",
-          "title": "Rampampam - Filatov & Karas Remix",
-          "author": "alt cont (anonim)",
-          "kind": "remix",
-          "is_official": false,
-          "created_date": "2021-05-04",
-          "videos": 1007,
-          "recent_clips": 0
-        },
-        {
-          "sound_id": "6958559596411619329",
-          "title": "Rampampam - French Version",
-          "author": "Minelli",
-          "kind": "official",
-          "is_official": true,
-          "created_date": "2021-05-04",
-          "videos": 314,
-          "recent_clips": 0
-        },
-        {
-          "sound_id": "6981850305038141442",
-          "title": "Rampampam (Hayasa G x Kazu Remix)",
-          "author": "alt cont (anonim)",
-          "kind": "remix",
-          "is_official": false,
-          "created_date": "2021-07-06",
-          "videos": 5,
-          "recent_clips": 0
-        },
-        {
-          "sound_id": "6982881173764573185",
-          "title": "Rampampam - Get Better Remix",
-          "author": "alt cont (anonim)",
-          "kind": "remix",
-          "is_official": false,
-          "created_date": "2021-07-09",
-          "videos": 5,
-          "recent_clips": 0
-        },
-        {
-          "sound_id": "6982881170212816898",
-          "title": "Rampampam - DaWho Remix",
-          "author": "alt cont (anonim)",
-          "kind": "remix",
-          "is_official": false,
-          "created_date": "2021-07-09",
-          "videos": 2,
-          "recent_clips": 0
-        },
-        {
-          "sound_id": "7037492509680863234",
-          "title": "Rampampam (Karaoke Version Originally Performed by Minelli)",
-          "author": "alt cont (anonim)",
-          "kind": "other",
-          "is_official": false,
-          "created_date": "2021-12-03",
-          "videos": null,
-          "recent_clips": 0
-        }
-      ],
-      "timeline": [
-        {
-          "week": "2026-06-21",
-          "clips": 0,
-          "small_creator_clips": 0,
-          "clip_views": 0,
-          "expected_clips": 0.0,
-          "anomaly_z": -0.0,
-          "early_score": 0
-        },
-        {
-          "week": "2026-06-28",
-          "clips": 0,
-          "small_creator_clips": 0,
-          "clip_views": 0,
-          "expected_clips": 0.0,
-          "anomaly_z": -0.0,
-          "early_score": 0
-        },
-        {
-          "week": "2026-07-05",
-          "clips": 0,
-          "small_creator_clips": 0,
-          "clip_views": 0,
-          "expected_clips": 0.0,
-          "anomaly_z": -0.0,
-          "early_score": 0
-        },
-        {
-          "week": "2026-07-12",
-          "clips": 0,
-          "small_creator_clips": 0,
-          "clip_views": 0,
-          "expected_clips": 0.0,
-          "anomaly_z": -0.0,
-          "early_score": 0
-        },
-        {
-          "week": "2026-07-19",
-          "clips": 0,
-          "small_creator_clips": 0,
-          "clip_views": 0,
-          "expected_clips": 0.0,
-          "anomaly_z": -0.0,
-          "early_score": 0
-        },
-        {
-          "week": "2026-07-26",
-          "clips": 0,
-          "small_creator_clips": 0,
-          "clip_views": 0,
-          "expected_clips": 0.0,
-          "anomaly_z": -0.0,
-          "early_score": 0
-        },
-        {
-          "week": "2026-08-02",
-          "clips": 0,
-          "small_creator_clips": 0,
-          "clip_views": 0,
-          "expected_clips": 0.0,
-          "anomaly_z": -0.0,
-          "early_score": 0
-        },
-        {
-          "week": "2026-08-09",
-          "clips": 0,
-          "small_creator_clips": 0,
-          "clip_views": 0,
-          "expected_clips": 0.0,
-          "anomaly_z": -0.0,
-          "early_score": 0
-        },
-        {
-          "week": "2026-08-16",
-          "clips": 0,
-          "small_creator_clips": 0,
-          "clip_views": 0,
-          "expected_clips": 0.0,
-          "anomaly_z": -0.0,
-          "early_score": 0
-        },
-        {
-          "week": "2026-08-23",
-          "clips": 0,
-          "small_creator_clips": 0,
-          "clip_views": 0,
-          "expected_clips": 0.0,
-          "anomaly_z": -0.0,
-          "early_score": 0
-        },
-        {
-          "week": "2026-08-30",
-          "clips": 0,
-          "small_creator_clips": 0,
-          "clip_views": 0,
-          "expected_clips": 0.0,
-          "anomaly_z": -0.0,
-          "early_score": 0
-        },
-        {
-          "week": "2026-09-06",
-          "clips": 0,
-          "small_creator_clips": 0,
-          "clip_views": 0,
-          "expected_clips": 0.0,
-          "anomaly_z": -0.0,
-          "early_score": 0
-        },
-        {
-          "week": "2026-09-13",
-          "clips": 0,
-          "small_creator_clips": 0,
-          "clip_views": 0,
-          "expected_clips": 0.0,
-          "anomaly_z": -0.0,
-          "early_score": 0
-        },
-        {
-          "week": "2026-09-20",
-          "clips": 0,
-          "small_creator_clips": 0,
-          "clip_views": 0,
-          "expected_clips": 0.0,
-          "anomaly_z": -0.0,
-          "early_score": 0
-        },
-        {
-          "week": "2026-09-27",
-          "clips": 0,
-          "small_creator_clips": 0,
-          "clip_views": 0,
-          "expected_clips": 0.0,
-          "anomaly_z": -0.0,
-          "early_score": 0
-        },
-        {
-          "week": "2026-10-04",
-          "clips": 0,
-          "small_creator_clips": 0,
-          "clip_views": 0,
-          "expected_clips": 0.0,
-          "anomaly_z": -0.0,
-          "early_score": 0
-        },
-        {
-          "week": "2026-10-11",
-          "clips": 0,
-          "small_creator_clips": 0,
-          "clip_views": 0,
-          "expected_clips": 0.0,
-          "anomaly_z": -0.0,
-          "early_score": 0
-        },
-        {
-          "week": "2026-10-18",
-          "clips": 0,
-          "small_creator_clips": 0,
-          "clip_views": 0,
-          "expected_clips": 0.0,
-          "anomaly_z": -0.0,
-          "early_score": 0
-        },
-        {
-          "week": "2026-10-25",
-          "clips": 0,
-          "small_creator_clips": 0,
-          "clip_views": 0,
-          "expected_clips": 0.0,
-          "anomaly_z": -0.0,
-          "early_score": 0
-        },
-        {
-          "week": "2026-11-01",
-          "clips": 0,
-          "small_creator_clips": 0,
-          "clip_views": 0,
-          "expected_clips": 0.0,
-          "anomaly_z": -0.0,
-          "early_score": 0
-        },
-        {
-          "week": "2026-11-08",
-          "clips": 0,
-          "small_creator_clips": 0,
-          "clip_views": 0,
-          "expected_clips": 0.0,
-          "anomaly_z": -0.0,
-          "early_score": 0
-        },
-        {
-          "week": "2026-11-15",
-          "clips": 0,
-          "small_creator_clips": 0,
-          "clip_views": 0,
-          "expected_clips": 0.0,
-          "anomaly_z": -0.0,
-          "early_score": 0
-        },
-        {
-          "week": "2026-11-22",
-          "clips": 0,
-          "small_creator_clips": 0,
-          "clip_views": 0,
-          "expected_clips": 0.0,
-          "anomaly_z": -0.0,
-          "early_score": 0
-        },
-        {
-          "week": "2026-11-29",
-          "clips": 0,
-          "small_creator_clips": 0,
-          "clip_views": 0,
-          "expected_clips": 0.0,
-          "anomaly_z": -0.0,
-          "early_score": 0
-        },
-        {
-          "week": "2026-12-06",
-          "clips": 0,
-          "small_creator_clips": 0,
-          "clip_views": 0,
-          "expected_clips": 0.0,
-          "anomaly_z": -0.0,
-          "early_score": 0
-        },
-        {
-          "week": "2026-12-13",
-          "clips": 0,
-          "small_creator_clips": 0,
-          "clip_views": 0,
-          "expected_clips": 0.0,
-          "anomaly_z": -0.0,
-          "early_score": 0
-        }
-      ],
-      "signals": [
-        {
-          "key": "recent_window",
-          "label": "Clipuri noi (ultimele 14 zile)",
-          "value": "8 găsite: 6 pe oficial, 2 pe neoficiale",
-          "date": "2026-12-12",
-          "weight": 0.15
-        }
-      ],
-      "example_posts": [
-        {
-          "post_id": "7717253241746066696",
-          "url": "https://www.tiktok.com/player/v1/7717253241746066696",
-          "created_date": "2026-12-09",
-          "views": 617,
-          "creator_bucket": "<10k"
-        },
-        {
-          "post_id": "7718157330403052839",
-          "url": "https://www.tiktok.com/player/v1/7718157330403052839",
-          "created_date": "2026-12-11",
-          "views": 602,
-          "creator_bucket": "10k-50k"
-        },
-        {
-          "post_id": "7715861412576267533",
-          "url": "https://www.tiktok.com/player/v1/7715861412576267533",
-          "created_date": "2026-12-05",
-          "views": 460,
-          "creator_bucket": "<10k"
-        },
-        {
-          "post_id": "7718371851411508498",
-          "url": "https://www.tiktok.com/player/v1/7718371851411508498",
-          "created_date": "2026-12-12",
-          "views": 396,
-          "creator_bucket": "<10k"
-        },
-        {
-          "post_id": "7717412924226047245",
-          "url": "https://www.tiktok.com/player/v1/7717412924226047245",
-          "created_date": "2026-12-09",
-          "views": 358,
-          "creator_bucket": "<10k"
-        },
-        {
-          "post_id": "7715968325624335655",
-          "url": "https://www.tiktok.com/player/v1/7715968325624335655",
-          "created_date": "2026-12-05",
-          "views": 352,
-          "creator_bucket": "<10k"
-        }
-      ],
-      "recent_window": {
-        "clips": 8,
-        "official_clips": 6,
-        "unofficial_clips": 2,
-        "window_days": 14,
-        "searched": 50,
-        "ro_share": 0.0
-      },
-      "charts": null,
-      "_sample": {
-        "clips": 200,
-        "audience_clips": 3,
-        "region": "RO"
-      }
-    },
-    {
       "track_id": "track-8",
       "title": "Îmi place când",
       "artist": "Lazy Ed & Mario",
@@ -8927,9 +8323,9 @@
         {
           "sound_id": "7523165299065391105",
           "title": "Îmi place când - Remix",
-          "author": "alt cont (anonim)",
+          "author": "Lazy Ed & Mario & Cristi Nitzu",
           "kind": "remix",
-          "is_official": false,
+          "is_official": true,
           "created_date": "2025-07-04",
           "videos": 1,
           "recent_clips": 0
@@ -9232,6 +8628,510 @@
       }
     },
     {
+      "track_id": "track-11",
+      "title": "Rampampam",
+      "artist": "Minelli",
+      "year": 2021,
+      "status": "quiet",
+      "alerts": [],
+      "early_score": 0,
+      "anomaly_z": -0.0,
+      "sounds_count": 15,
+      "total_videos": 716830,
+      "unofficial_share": 0.0,
+      "sparkline": [
+        {
+          "date": "2026-10-25",
+          "value": 0
+        },
+        {
+          "date": "2026-11-01",
+          "value": 0
+        },
+        {
+          "date": "2026-11-08",
+          "value": 0
+        },
+        {
+          "date": "2026-11-15",
+          "value": 0
+        },
+        {
+          "date": "2026-11-22",
+          "value": 0
+        },
+        {
+          "date": "2026-11-29",
+          "value": 0
+        },
+        {
+          "date": "2026-12-06",
+          "value": 0
+        },
+        {
+          "date": "2026-12-13",
+          "value": 0
+        }
+      ],
+      "data_as_of": "2026-12-13",
+      "explanation": null,
+      "sounds": [
+        {
+          "sound_id": "6939799140717905922",
+          "title": "Rampampam",
+          "author": "Minelli",
+          "kind": "official",
+          "is_official": true,
+          "created_date": "2021-03-15",
+          "videos": 318877,
+          "recent_clips": 3
+        },
+        {
+          "sound_id": "6974011129929222146",
+          "title": "Rampampam",
+          "author": "Minelli",
+          "kind": "official",
+          "is_official": true,
+          "created_date": "2021-06-15",
+          "videos": 309299,
+          "recent_clips": 3
+        },
+        {
+          "sound_id": "6982881173194196994",
+          "title": "Rampampam - Ferki Remix",
+          "author": "Minelli",
+          "kind": "remix",
+          "is_official": true,
+          "created_date": "2021-07-09",
+          "videos": 35889,
+          "recent_clips": 2
+        },
+        {
+          "sound_id": "6981850307354216450",
+          "title": "Rampampam (Ferki Remix)",
+          "author": "Minelli",
+          "kind": "remix",
+          "is_official": true,
+          "created_date": "2021-07-06",
+          "videos": 35432,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "6955771267681093634",
+          "title": "Rampampam - Vadim Adamov & Hardphol Remix",
+          "author": "Minelli",
+          "kind": "remix",
+          "is_official": true,
+          "created_date": "2021-04-27",
+          "videos": 7798,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "6973980385348683777",
+          "title": "Rampampam (French Version)",
+          "author": "Minelli",
+          "kind": "official",
+          "is_official": true,
+          "created_date": "2021-06-15",
+          "videos": 3774,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "6964583390075734018",
+          "title": "Rampampam - Kean Dysso Remix",
+          "author": "Minelli",
+          "kind": "remix",
+          "is_official": true,
+          "created_date": "2021-05-21",
+          "videos": 1834,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "6973980708930848769",
+          "title": "Rampampam",
+          "author": "Minelli",
+          "kind": "official",
+          "is_official": true,
+          "created_date": "2021-06-15",
+          "videos": 1504,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "6973980331037460481",
+          "title": "Rampampam (Kean Dysso Remix)",
+          "author": "Minelli",
+          "kind": "remix",
+          "is_official": true,
+          "created_date": "2021-06-15",
+          "videos": 1090,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "6958559568058124289",
+          "title": "Rampampam - Filatov & Karas Remix",
+          "author": "Minelli & Filatov & Karas",
+          "kind": "remix",
+          "is_official": true,
+          "created_date": "2021-05-04",
+          "videos": 1007,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "6958559596411619329",
+          "title": "Rampampam - French Version",
+          "author": "Minelli",
+          "kind": "official",
+          "is_official": true,
+          "created_date": "2021-05-04",
+          "videos": 314,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "6981850305038141442",
+          "title": "Rampampam (Hayasa G x Kazu Remix)",
+          "author": "Minelli",
+          "kind": "remix",
+          "is_official": true,
+          "created_date": "2021-07-06",
+          "videos": 5,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "6982881173764573185",
+          "title": "Rampampam - Get Better Remix",
+          "author": "Minelli",
+          "kind": "remix",
+          "is_official": true,
+          "created_date": "2021-07-09",
+          "videos": 5,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "6982881170212816898",
+          "title": "Rampampam - DaWho Remix",
+          "author": "Minelli",
+          "kind": "remix",
+          "is_official": true,
+          "created_date": "2021-07-09",
+          "videos": 2,
+          "recent_clips": 0
+        },
+        {
+          "sound_id": "7037492509680863234",
+          "title": "Rampampam (Karaoke Version Originally Performed by Minelli)",
+          "author": "alt cont (anonim)",
+          "kind": "other",
+          "is_official": false,
+          "created_date": "2021-12-03",
+          "videos": null,
+          "recent_clips": 0
+        }
+      ],
+      "timeline": [
+        {
+          "week": "2026-06-21",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-06-28",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-07-05",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-07-12",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-07-19",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-07-26",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-08-02",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-08-09",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-08-16",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-08-23",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-08-30",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-09-06",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-09-13",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-09-20",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-09-27",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-10-04",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-10-11",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-10-18",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-10-25",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-11-01",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-11-08",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-11-15",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-11-22",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-11-29",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-12-06",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        },
+        {
+          "week": "2026-12-13",
+          "clips": 0,
+          "small_creator_clips": 0,
+          "clip_views": 0,
+          "expected_clips": 0.0,
+          "anomaly_z": -0.0,
+          "early_score": 0
+        }
+      ],
+      "signals": [
+        {
+          "key": "recent_window",
+          "label": "Clipuri noi (ultimele 14 zile)",
+          "value": "8 găsite: 8 pe oficial, 0 pe neoficiale",
+          "date": "2026-12-12",
+          "weight": 0.15
+        }
+      ],
+      "example_posts": [
+        {
+          "post_id": "7717253241746066696",
+          "url": "https://www.tiktok.com/player/v1/7717253241746066696",
+          "created_date": "2026-12-09",
+          "views": 617,
+          "creator_bucket": "<10k"
+        },
+        {
+          "post_id": "7718157330403052839",
+          "url": "https://www.tiktok.com/player/v1/7718157330403052839",
+          "created_date": "2026-12-11",
+          "views": 602,
+          "creator_bucket": "10k-50k"
+        },
+        {
+          "post_id": "7715861412576267533",
+          "url": "https://www.tiktok.com/player/v1/7715861412576267533",
+          "created_date": "2026-12-05",
+          "views": 460,
+          "creator_bucket": "<10k"
+        },
+        {
+          "post_id": "7718371851411508498",
+          "url": "https://www.tiktok.com/player/v1/7718371851411508498",
+          "created_date": "2026-12-12",
+          "views": 396,
+          "creator_bucket": "<10k"
+        },
+        {
+          "post_id": "7717412924226047245",
+          "url": "https://www.tiktok.com/player/v1/7717412924226047245",
+          "created_date": "2026-12-09",
+          "views": 358,
+          "creator_bucket": "<10k"
+        },
+        {
+          "post_id": "7715968325624335655",
+          "url": "https://www.tiktok.com/player/v1/7715968325624335655",
+          "created_date": "2026-12-05",
+          "views": 352,
+          "creator_bucket": "<10k"
+        }
+      ],
+      "recent_window": {
+        "clips": 8,
+        "official_clips": 8,
+        "unofficial_clips": 0,
+        "window_days": 14,
+        "searched": 50,
+        "ro_share": 0.0
+      },
+      "charts": null,
+      "_sample": {
+        "clips": 200,
+        "audience_clips": 3,
+        "region": "RO"
+      }
+    },
+    {
       "track_id": "track-12",
       "title": "Up",
       "artist": "INNA",
@@ -9313,9 +9213,9 @@
         {
           "sound_id": "7075286473435531265",
           "title": "UP (Kaluma Remix)",
-          "author": "alt cont (anonim)",
+          "author": "INNA",
           "kind": "remix",
-          "is_official": false,
+          "is_official": true,
           "created_date": "2022-03-15",
           "videos": 202,
           "recent_clips": 0
@@ -9627,7 +9527,7 @@
       "anomaly_z": -0.0,
       "sounds_count": 13,
       "total_videos": 80019,
-      "unofficial_share": 0.01,
+      "unofficial_share": 0.0,
       "sparkline": [
         {
           "date": "2026-10-25",
@@ -9678,9 +9578,9 @@
         {
           "sound_id": "6955395580562507778",
           "title": "Flashbacks - DFM Remix",
-          "author": "alt cont (anonim)",
+          "author": "INNA",
           "kind": "remix",
-          "is_official": false,
+          "is_official": true,
           "created_date": "2021-04-26",
           "videos": 541,
           "recent_clips": 0
@@ -9688,9 +9588,9 @@
         {
           "sound_id": "6938026284920391682",
           "title": "Flashbacks - Robert Cristian Remix",
-          "author": "alt cont (anonim)",
+          "author": "INNA",
           "kind": "remix",
-          "is_official": false,
+          "is_official": true,
           "created_date": "2021-03-10",
           "videos": 369,
           "recent_clips": 0
@@ -9698,9 +9598,9 @@
         {
           "sound_id": "6971702188653430786",
           "title": "Flashbacks - Frost & NitugaL Remix",
-          "author": "alt cont (anonim)",
+          "author": "INNA",
           "kind": "remix",
-          "is_official": false,
+          "is_official": true,
           "created_date": "2021-06-09",
           "videos": 58,
           "recent_clips": 0
@@ -9708,9 +9608,9 @@
         {
           "sound_id": "6955395062670821377",
           "title": "Flashbacks - Asher Remix",
-          "author": "alt cont (anonim)",
+          "author": "INNA",
           "kind": "remix",
-          "is_official": false,
+          "is_official": true,
           "created_date": "2021-04-26",
           "videos": 49,
           "recent_clips": 0
@@ -9718,9 +9618,9 @@
         {
           "sound_id": "6943494532881188865",
           "title": "Flashbacks - Syde X Nvrmind Remix",
-          "author": "alt cont (anonim)",
+          "author": "INNA",
           "kind": "remix",
-          "is_official": false,
+          "is_official": true,
           "created_date": "2021-03-25",
           "videos": 28,
           "recent_clips": 0
@@ -9728,9 +9628,9 @@
         {
           "sound_id": "6972155769810585602",
           "title": "Flashbacks - Ilkan Günüç x Emrah Turken Remix",
-          "author": "alt cont (anonim)",
+          "author": "INNA",
           "kind": "remix",
-          "is_official": false,
+          "is_official": true,
           "created_date": "2021-06-10",
           "videos": 28,
           "recent_clips": 0
@@ -9738,9 +9638,9 @@
         {
           "sound_id": "6947963056761374721",
           "title": "Flashbacks - Suark Remix",
-          "author": "alt cont (anonim)",
+          "author": "INNA",
           "kind": "remix",
-          "is_official": false,
+          "is_official": true,
           "created_date": "2021-04-06",
           "videos": 25,
           "recent_clips": 0
@@ -9748,9 +9648,9 @@
         {
           "sound_id": "6956843307612538882",
           "title": "Flashbacks - Dj Dark & Mentol Remix",
-          "author": "alt cont (anonim)",
+          "author": "INNA",
           "kind": "remix",
-          "is_official": false,
+          "is_official": true,
           "created_date": "2021-04-30",
           "videos": 12,
           "recent_clips": 0
@@ -9758,9 +9658,9 @@
         {
           "sound_id": "6947963028960708609",
           "title": "Flashbacks - GLDN, FIVE & LAST 60” Remix",
-          "author": "alt cont (anonim)",
+          "author": "INNA",
           "kind": "remix",
-          "is_official": false,
+          "is_official": true,
           "created_date": "2021-04-06",
           "videos": 6,
           "recent_clips": 0
@@ -9768,9 +9668,9 @@
         {
           "sound_id": "6942922532203595778",
           "title": "Flashbacks - DJ Tuncay Albayrak Remix",
-          "author": "alt cont (anonim)",
+          "author": "INNA & DJ Tuncay Albayrak",
           "kind": "remix",
-          "is_official": false,
+          "is_official": true,
           "created_date": "2021-03-23",
           "videos": 6,
           "recent_clips": 0
@@ -9778,9 +9678,9 @@
         {
           "sound_id": "6952962356599080961",
           "title": "Flashbacks - Danny Burg Remix",
-          "author": "alt cont (anonim)",
+          "author": "INNA",
           "kind": "remix",
-          "is_official": false,
+          "is_official": true,
           "created_date": "2021-04-19",
           "videos": 5,
           "recent_clips": 0
@@ -9788,9 +9688,9 @@
         {
           "sound_id": "6942922534212143105",
           "title": "Flashbacks - Nomad Digital Remix",
-          "author": "alt cont (anonim)",
+          "author": "INNA",
           "kind": "remix",
-          "is_official": false,
+          "is_official": true,
           "created_date": "2021-03-23",
           "videos": 1,
           "recent_clips": 0
@@ -10068,7 +9968,7 @@
     {
       "track_id": "track-24",
       "title": "Așa și așa",
-      "artist": "Babasha",
+      "artist": "Babasha & Denis Ramniceanu",
       "year": 2026,
       "status": "quiet",
       "alerts": [],
@@ -10531,7 +10431,7 @@
     {
       "track_id": "track-25",
       "title": "Regele pe reggaeton",
-      "artist": "rares",
+      "artist": "rares & Ursaru",
       "year": 2026,
       "status": "quiet",
       "alerts": [],
@@ -11268,7 +11168,7 @@
     {
       "track_id": "track-26",
       "title": "Mesaje dimineața",
-      "artist": "Luci Diamantul",
+      "artist": "Luci Diamantul & Babasha",
       "year": 2026,
       "status": "quiet",
       "alerts": [],
@@ -11600,7 +11500,7 @@
     {
       "track_id": "track-29",
       "title": "Genul ăla",
-      "artist": "Alina Eremia",
+      "artist": "Alina Eremia & Puya",
       "year": 2026,
       "status": "quiet",
       "alerts": [],
@@ -13061,6 +12961,63 @@
       }
     },
     {
+      "track_id": "track-33",
+      "title": "Ce te-as",
+      "artist": "JO",
+      "year": 2026,
+      "status": "quiet",
+      "alerts": [],
+      "early_score": 0,
+      "anomaly_z": null,
+      "sounds_count": 1,
+      "total_videos": 247,
+      "unofficial_share": 0.0,
+      "sparkline": [],
+      "data_as_of": "2026-12-13",
+      "explanation": null,
+      "sounds": [
+        {
+          "sound_id": "7696985922576173057",
+          "title": "Ce te-aș",
+          "author": "JO & Lazy Ed",
+          "kind": "official",
+          "is_official": true,
+          "created_date": "2026-10-15",
+          "videos": 247,
+          "recent_clips": 0
+        }
+      ],
+      "timeline": [],
+      "signals": [
+        {
+          "key": "youtube_ro",
+          "label": "YouTube România (top săptămânal)",
+          "value": "#30 (-7) · 468.589 vizualizări pe săptămână (-12%)",
+          "date": "2026-12-13",
+          "weight": 0.4
+        }
+      ],
+      "example_posts": [],
+      "recent_window": null,
+      "charts": {
+        "youtube_ro": {
+          "pos": 30,
+          "pos_change": "-7",
+          "weeks": 4,
+          "peak": 12,
+          "views": 468589,
+          "views_change": -63858,
+          "growth_7d": -0.12,
+          "label": "℗ 2026 Cat Music / HaHaHa Production / Global Records"
+        }
+      },
+      "_sample": {
+        "clips": 0,
+        "audience_clips": 0,
+        "region": "RO"
+      }
+    },
+    {
       "track_id": "track-36",
       "title": "Ceai langa tine",
       "artist": "Theo Rose",
@@ -13156,7 +13113,7 @@
       "anomaly_z": null,
       "sounds_count": 4,
       "total_videos": 5474,
-      "unofficial_share": 0.01,
+      "unofficial_share": 0.0,
       "sparkline": [],
       "data_as_of": "2026-12-13",
       "explanation": null,
@@ -13184,9 +13141,9 @@
         {
           "sound_id": "7312438566448875521",
           "title": "Nu te mai aștept - Chopin Remix",
-          "author": "alt cont (anonim)",
+          "author": "Alina Eremia",
           "kind": "remix",
-          "is_official": false,
+          "is_official": true,
           "created_date": "2023-12-14",
           "videos": 27,
           "recent_clips": 0
@@ -13194,9 +13151,9 @@
         {
           "sound_id": "7312012032042944513",
           "title": "Nu te mai aștept - Split X DJ Yaang Remix",
-          "author": "alt cont (anonim)",
+          "author": "Alina Eremia",
           "kind": "remix",
-          "is_official": false,
+          "is_official": true,
           "created_date": "2023-12-13",
           "videos": 7,
           "recent_clips": 0
@@ -13224,7 +13181,7 @@
       "anomaly_z": null,
       "sounds_count": 3,
       "total_videos": 10712,
-      "unofficial_share": 0.32,
+      "unofficial_share": 0.0,
       "sparkline": [],
       "data_as_of": "2026-12-13",
       "explanation": null,
@@ -13242,9 +13199,9 @@
         {
           "sound_id": "7502493332271499281",
           "title": "Dudadu - Basstrick Remix",
-          "author": "alt cont (anonim)",
+          "author": "Irina Rimes",
           "kind": "remix",
-          "is_official": false,
+          "is_official": true,
           "created_date": "2025-05-09",
           "videos": 3441,
           "recent_clips": 0
@@ -13390,7 +13347,7 @@
       "anomaly_z": null,
       "sounds_count": 5,
       "total_videos": 9636,
-      "unofficial_share": 0.15,
+      "unofficial_share": 0.0,
       "sparkline": [],
       "data_as_of": "2026-12-13",
       "explanation": null,
@@ -13408,9 +13365,9 @@
         {
           "sound_id": "7060812960163170306",
           "title": "Sub pielea mea - Midi Culture Remix",
-          "author": "alt cont (anonim)",
+          "author": "Carla's Dreams",
           "kind": "remix",
-          "is_official": false,
+          "is_official": true,
           "created_date": "2022-02-04",
           "videos": 1164,
           "recent_clips": 0
@@ -13418,9 +13375,9 @@
         {
           "sound_id": "6959183195800406017",
           "title": "Sub Pielea Mea - Robert Cristian Remix",
-          "author": "alt cont (anonim)",
+          "author": "Carla's Dreams",
           "kind": "remix",
-          "is_official": false,
+          "is_official": true,
           "created_date": "2021-05-06",
           "videos": 260,
           "recent_clips": 0
@@ -13428,9 +13385,9 @@
         {
           "sound_id": "7060803866468321282",
           "title": "Sub pielea mea - Adrian Funk Remix",
-          "author": "alt cont (anonim)",
+          "author": "Carla's Dreams",
           "kind": "remix",
-          "is_official": false,
+          "is_official": true,
           "created_date": "2022-02-04",
           "videos": 33,
           "recent_clips": 0
@@ -13438,9 +13395,9 @@
         {
           "sound_id": "7060812879208908801",
           "title": "Sub pielea mea - Dj Dark Remix",
-          "author": "alt cont (anonim)",
+          "author": "Carla's Dreams",
           "kind": "remix",
-          "is_official": false,
+          "is_official": true,
           "created_date": "2022-02-04",
           "videos": 22,
           "recent_clips": 0
@@ -13468,7 +13425,7 @@
       "anomaly_z": null,
       "sounds_count": 3,
       "total_videos": 1212,
-      "unofficial_share": 0.72,
+      "unofficial_share": 0.0,
       "sparkline": [],
       "data_as_of": "2026-12-13",
       "explanation": null,
@@ -13476,9 +13433,9 @@
         {
           "sound_id": "7040815502043187202",
           "title": "Shot a Friend - Cosmo & Skoro x Lion Remix",
-          "author": "alt cont (anonim)",
+          "author": "Holy Molly",
           "kind": "remix",
-          "is_official": false,
+          "is_official": true,
           "created_date": "2021-12-12",
           "videos": 870,
           "recent_clips": 0
@@ -13501,44 +13458,6 @@
           "is_official": true,
           "created_date": "2022-03-02",
           "videos": 39,
-          "recent_clips": 0
-        }
-      ],
-      "timeline": [],
-      "signals": [],
-      "example_posts": [],
-      "recent_window": null,
-      "charts": null,
-      "_sample": {
-        "clips": 0,
-        "audience_clips": 0,
-        "region": "RO"
-      }
-    },
-    {
-      "track_id": "track-33",
-      "title": "Ce te-as",
-      "artist": "JO",
-      "year": 2026,
-      "status": "no_data",
-      "alerts": [],
-      "early_score": 0,
-      "anomaly_z": null,
-      "sounds_count": 1,
-      "total_videos": 247,
-      "unofficial_share": 1.0,
-      "sparkline": [],
-      "data_as_of": "2026-12-13",
-      "explanation": null,
-      "sounds": [
-        {
-          "sound_id": "7696985922576173057",
-          "title": "Ce te-aș",
-          "author": "alt cont (anonim)",
-          "kind": "other",
-          "is_official": false,
-          "created_date": "2026-10-15",
-          "videos": 247,
           "recent_clips": 0
         }
       ],

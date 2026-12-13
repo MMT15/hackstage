@@ -35,6 +35,7 @@ Lista trendurilor pentru dashboard, sortată descrescător după `early_score`.
 - `status`: `"golden_window"` (alerta a fost dată, vârful încă n-a venit), `"rising"` sau `"peaked"`.
 - `early_score`: 0–100, maximul scorului early atins **înainte de vârf**.
 - `sparkline`: clipuri virale pe săptămână (`date` = începutul săptămânii, duminică).
+- `global_records`: `true` doar pentru trendurile pe piese Global Records (D19); UI-ul le arată doar pe acestea.
 - `alert_date`, `peak_date`, `lead_time_days` pot fi `null` dacă nu există.
 
 ## `GET /trends/{id}`

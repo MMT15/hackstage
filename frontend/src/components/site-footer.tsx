@@ -3,8 +3,8 @@ import Link from "next/link";
 const PRODUCT = [
   { href: "/catalog", label: "Catalogul vostru" },
   { href: "/", label: "Radar" },
-  { href: "/backtest", label: "Backtest" },
-  { href: "/brief", label: "Brief de conținut" },
+  { href: "/raport", label: "Raportul săptămânii" },
+  { href: "/backtest/rampampam", label: "Backtest" },
   { href: "/metodologie", label: "Metodologie" },
 ];
 

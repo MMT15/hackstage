@@ -116,8 +116,8 @@ PLAN_SCHEMA = {
 
 SYSTEM_PROMPT = """Ești strategul de marketing al casei de discuri Global Records (România).
 Radarul nostru urmărește piesele din catalogul nostru pe TikTok și a observat ceva la una dintre ele.
-Principiul nostru: „seismograf, nu păcănea”. Nu ghicim gusturi: oameni reali fac deja ceva cu piesa,
-iar noi îi spunem label-ului ce să facă acum, cu dovezile în față. Decizia rămâne la om.
+Principiul nostru: măsurăm, nu presupunem. Ascultătorii reali folosesc deja piesa, iar noi îi spunem
+label-ului ce să facă acum, cu dovezile în față. Decizia rămâne la om.
 
 Alertele vin din TikTok (sursa „tiktok”), din topul Spotify România („spotify_ro”) sau din topul YouTube România
 („youtube_ro”): streamuri/vizualizări în creștere față de săptămâna trecută sau intrare nouă în top. Tipuri de alertă: A = piesă nouă care pornește; B = piesă veche redescoperită (mult peste ritmul ei normal);

@@ -508,7 +508,8 @@
         ],
         "notes": "Eșantion: 140 dintre cele mai populare clipuri servite de TikTok, nu toate clipurile."
       },
-      "_sample_size": 140
+      "_sample_size": 140,
+      "global_records": false
     },
     {
       "id": "dame-un-grrr",
@@ -992,7 +993,8 @@
         ],
         "notes": "Eșantion: 80 dintre cele mai populare clipuri servite de TikTok, nu toate clipurile."
       },
-      "_sample_size": 80
+      "_sample_size": 80,
+      "global_records": false
     },
     {
       "id": "anxiety",
@@ -1494,7 +1496,8 @@
         ],
         "notes": "Eșantion: 137 dintre cele mai populare clipuri servite de TikTok, nu toate clipurile."
       },
-      "_sample_size": 137
+      "_sample_size": 137,
+      "global_records": false
     },
     {
       "id": "rampampam",
@@ -2073,7 +2076,8 @@
         ],
         "notes": "Eșantion: 200 dintre cele mai populare clipuri servite de TikTok, nu toate clipurile. Eșantionul gratuit Apify dă max. 100 de clipuri pe sunet, cele mai populare; primul clip din eșantion e din săptămâna 2021-05-23, când Google Trends era deja la 41/100. Cu aceleași reguli și același prag (60), alerta NU vine înainte de vârf: nu l-am fi prins cu acest eșantion. Clipurile timpurii (martie–mai 2021) cer un plan Apify plătit (paginare dincolo de 100 de clipuri)."
       },
-      "_sample_size": 200
+      "_sample_size": 200,
+      "global_records": true
     }
   ]
 }

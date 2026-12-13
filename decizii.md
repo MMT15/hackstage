@@ -5,6 +5,15 @@ Nu redeschidem o decizie decât dacă echipa cere explicit.
 
 ## 2026-12-12
 
+### D24. Atribuirea sunetelor, mai strictă; hiturile vechi GR verificate, fără semnal acum (13 dec)
+- **Un sunet neoficial contează doar dacă autorul sau titlul numesc artistul piesei.** Fără asta, „Nirvana” (Aya Nakamura), „Gimme Gimme” (ABBA) sau „Twinkle Twinkle” (Leah Kate) treceau drept versiuni neoficiale ale pieselor GR și ar fi dat alerte C false.
+- **Remixurile urcate de artist/label sunt oficiale** (pachetele de remixuri), nu „neoficiale”.
+- **Artiștii invitați** din titlu („w/ JO”) fac parte din artistul piesei; numele de 2 litere nu mai sunt ignorate.
+- **Investigație B/C pe hituri vechi:** 30 de candidați verificați din ℗ (iTunes); primele hituri INNA (Hot, Amazing, Sun Is Up, Deja Vu, Yalla) sunt **Roton**, nu GR. 17 confirmate GR; 16 căutate pe TikTok (~$1.12) și 6 cu cele mai noi clipuri (~$1.50): 1–7 clipuri noi în 14 zile, fără alertă B sau C. **Nu le-am adăugat în catalog**, ca să nu umplem radarul cu piese fără semnal; datele rămân local (`data/raw/radar_*__cand-*.json`).
+- **Produsul folosește doar piese Global Records** (D19): brief-ul pe trendurile vechi și paginile lor (/brief, /trenduri, /predictie, /trends) redirecționează spre catalog; backtest-ul arată doar Rampampam.
+**Motiv:** mai bine ratăm o alertă decât să dăm una falsă; investigația a arătat că alertele C de pe hiturile vechi ar fi fost toate false.
+
+
 ### D23. Semnalul cross-platform: topul zilnic Spotify România + descoperire automată a pieselor GR (13 dec)
 Regulile au fost fixate înainte de a vedea care piese GR sunt în top.
 - **Sursa:** kworb.net, topul zilnic Spotify România (poziție, streamuri, streamuri în 7 zile și schimbarea lor). Gratuit, public.

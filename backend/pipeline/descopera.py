@@ -27,7 +27,10 @@ def main() -> None:
                     for t in catalog)
         if known:
             continue
-        entry = {"id": f"track-{next_id}", "title": title, "artist": c["artist"],
+        # „Mor după tine (w/ JO)”: invitații din titlu sunt tot artiștii piesei (altfel sunetul lui JO pare neoficial)
+        guests = [g.strip() for g in re.findall(r"\((?:w/|feat\.?|ft\.?)\s*([^)]*)\)", c["title"]) for g in g.split(",")]
+        artist = " & ".join([c["artist"], *[g for g in guests if g]])
+        entry = {"id": f"track-{next_id}", "title": title, "artist": artist,
                  "year": int(c["release_date"][:4]) if c.get("release_date") else None,
                  "release_date": c.get("release_date") or None, "genre": c.get("genre"), "mood": None, "bpm": None,
                  "youtube_url": None, "region": "RO", "source": c.get("apple_url"),

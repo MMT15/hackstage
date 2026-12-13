@@ -77,7 +77,8 @@ def pick_sounds(catalog: list[dict], limit: int) -> list[tuple]:
                 continue
             kind, official = classify_sound(r.get("soundTitle") or "", r.get("soundAuthor") or "", track,
                                             bool(r.get("soundIsOriginal")))
-            if not belongs_to_track(r.get("soundTitle") or "", kind, sound_created(sid), track):
+            if not belongs_to_track(r.get("soundTitle") or "", kind, sound_created(sid), track,
+                                    r.get("soundAuthor") or "", official):
                 continue
             sounds.append((sid, official, int(r.get("soundUsageCount") or 0), sound_created(sid)))
         sounds = [s for s in sounds if s[2] >= MIN_USES]

@@ -20,6 +20,8 @@ export interface TrendSummary {
   sounds_count: number;
   total_videos: number;
   sparkline: SparkPoint[];
+  /** D19: doar trendurile pe piese Global Records apar în produs. */
+  global_records?: boolean;
 }
 
 export type SoundKind =

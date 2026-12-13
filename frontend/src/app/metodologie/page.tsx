@@ -93,7 +93,7 @@ export default function MethodologyPage() {
             <>
               <p>
                 În fiecare săptămână calculăm patru semnale, fiecare între 0 și 1, și le adunăm ponderat. Folosim
-                <strong> doar datele disponibile până în acea săptămână</strong>, ca în backtest să nu „trișăm” cu
+                <strong> doar datele disponibile până în acea săptămână</strong>, ca rezultatele backtest-ului să nu folosească
                 informații din viitor.
               </p>
               <div className="grid gap-3 sm:grid-cols-2">
@@ -143,7 +143,7 @@ export default function MethodologyPage() {
               <p>
                 <strong>Avansul</strong> (lead time) este numărul de zile dintre alerta noastră și vârf. Verificăm și
                 corelația dintre clipurile virale și căutări, la decalaje de 0–3 săptămâni. Vezi{" "}
-                <Link href="/backtest">backtest-ul pentru Pretty Little Baby</Link>.
+                <Link href="/backtest/rampampam">backtest-ul pentru Rampampam (Minelli)</Link>.
               </p>
             </>
           ),

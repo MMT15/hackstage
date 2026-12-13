@@ -73,6 +73,10 @@ def main() -> None:
         data["trends"] = [t for t in data["trends"] if t["id"] != cfg["id"]] + [trend]
         print(f"{trend['name']}: clipuri={trend['_sample_size']} scor={trend['early_score']} alertă={trend['alert_date']} "
               f"vârf={trend['peak_date']} ({trend['peak_source']}) avans={trend['lead_time_days']} zile")
+    # D19: doar piesele Global Records apar în produs (tab-urile backtest-ului); celelalte rămân în date, marcate.
+    gr = {cfg["id"] for cfg in BACKTESTS}
+    for t in data["trends"]:
+        t["global_records"] = t["id"] in gr
     build.OUT.write_text(json.dumps(data, ensure_ascii=False, indent=2), encoding="utf-8")
     print(f"→ {build.OUT.relative_to(build.ROOT)}")
 
