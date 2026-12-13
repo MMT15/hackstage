@@ -1,6 +1,7 @@
 // Prima pagină: „Radarul catalogului” (D19), spus pe scroll.
 // Punctele din fundal sunt clipuri; la fiecare pas își schimbă forma (components/landing/clip-field.tsx).
 
+import { WhyItMatters } from "@/components/why-it-matters";
 import Link from "next/link";
 import { Suspense } from "react";
 import { ClipStory } from "@/components/landing/clip-story";
@@ -32,6 +33,8 @@ export default function HomePage() {
       <Suspense fallback={<div className="h-28 border-y border-border/60" />}>
         <CatalogMarquee />
       </Suspense>
+
+      <WhyItMatters className="mx-auto w-full max-w-6xl px-4 pt-24 sm:px-6" />
 
       <section id="catalog" className="mx-auto w-full max-w-6xl scroll-mt-16 px-4 py-28 sm:px-6">
         <h2 className="display stretch-in text-[clamp(2rem,4.6vw,4rem)]">

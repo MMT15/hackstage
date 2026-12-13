@@ -44,6 +44,16 @@ Principiul proiectului: **măsurăm, nu presupunem.** Nu ghicim gusturi; semnal�
 
 ---
 
+## 3b. De ce contează pentru label (valoarea)
+
+- **Știți când să împingeți o piesă.** Radarul semnalează piesa când începe să urce singură pe TikTok, Spotify sau YouTube România, nu după ce a ajuns în topuri. Echipa intervine cât trendul încă crește, nu după vârf.
+- **Bugetul de marketing merge unde dă rezultate.** Banii de promovare ajung pe piesele pe care ascultătorii le aleg deja, nu pe ghicit. Planul propune un test cu buget mic și un prag clar: când creșteți investiția și când vă opriți. Rezultatul: mai puține campanii pe piese fără semnal, deci mai puțin buget irosit.
+- **Mai puțină muncă manuală.** TikTok, Spotify și YouTube într-un singur loc, label verificat automat, piese noi descoperite singure din topuri, raportul săptămânii gata de trimis.
+
+Nu avem încă o cifră măsurată a economiei (ar cere datele de buget ale label-ului); argumentul e calitativ și se poate măsura într-un pilot.
+
+---
+
 ## 4. Cum funcționează (5 pași)
 
 1. **Colectăm date publice**: clipuri și sunete de pe TikTok (prin Apify, în cloud), topul zilnic Spotify România și topul săptămânal YouTube România (kworb.net).
@@ -109,7 +119,7 @@ Regulile se fixează înainte de a vedea datele, iar cifrele se verifică de mâ
 ## 8. Tehnologie și cost
 
 - **Tehnologii:** Python + FastAPI (date și API), Next.js + React (site), Apify (colectare TikTok în cloud), kworb.net (topuri Spotify și YouTube), iTunes API (verificarea label-ului), Claude (planurile de acțiune).
-- **Cost pentru datele de azi:** sub 10 dolari credit Apify pentru TikTok; sub 1 dolar pentru toate planurile AI; topurile și verificarea label-ului sunt gratuite.
+- **Cost total:** sub 11 dolari (aproximativ 10 dolari credit Apify pentru TikTok și sub 1 dolar pentru toate planurile AI); topurile și verificarea label-ului sunt gratuite.
 - **Date personale:** numele de utilizator TikTok rămân doar local; pe site și la AI ajung doar cifre agregate.
 
 ---
