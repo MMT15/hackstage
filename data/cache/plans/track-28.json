@@ -1,40 +1,40 @@
 {
   "track_id": "track-28",
-  "headline": "„Papaya” (Babasha) primește o alertă de pornire din Spotify România, dar semnalele sunt contradictorii și TikTok e liniștit; verificăm datele în 24h și testăm o reactivare mică pe sunetul oficial, fără buget mare.",
-  "situation": "Alerta vine doar din Spotify România (tip A, 2026-12-13). Piesa e pe #93 în topul zilnic, cu variația „-22”, și are 64.422 streamuri în 7 zile, +29% față de săptămâna trecută. Atenție, datele nu se leagă perfect. Piesa are 293 de zile în top și un vârf pe #5, deci nu e o piesă nouă, ci una cu istoric lung. Variația „-22” poate însemna o coborâre în clasament, ceea ce nu se potrivește cu creșterea de streamuri; trebuie verificat. Pe TikTok există un singur sunet, cel oficial „Papaya” (creat 2025-09-08), cu 442 de clipuri în total și 0 clipuri recente. Nu există versiuni neoficiale (parte neoficială 0.0). Nu avem istoric pe ultimele 14 zile și nici scor de anomalie. Concluzie: semnalul e unul singur, pe o singură sursă, iar pe TikTok nu se mișcă nimic acum.",
+  "headline": "„Papaya” de la Babasha primește din nou streamuri pe Spotify România (+29% în 7 zile), deși pe TikTok sunetul oficial stă pe loc. Reactivăm piesa pe TikTok cu un clip al artistului și urmărim dacă revenirea ține.",
+  "situation": "Alerta este de tip A, „piesă nouă care pornește”, și vine din Spotify România pe 2026-12-13. Datele arată însă o piesă cu istoric lung, nu una nouă: 293 de zile în top și vârf pe locul #5. Azi e pe #93, cu o coborâre de 22 de locuri față de ziua trecută. Streamurile din ultimele 7 zile sunt 64.422, cu +29% față de săptămâna trecută. Pe TikTok există un singur sunet, cel oficial „Papaya” (creat pe 2025-09-08), cu 442 de clipuri în total și 0 clipuri recente. Nu există versiuni neoficiale (parte neoficială 0.0). Scorul early este 72. Nu avem date de pe YouTube România, nici istoricul ultimelor 14 zile. Eșantionul e mic: un singur semnal, dintr-o singură sursă. Creșterea săptămânală și poziția zilnică în scădere merg în direcții opuse, deci semnalul e ambiguu.",
   "actions": [
     {
       "who": "label",
-      "what": "Verificăm în Spotify for Artists sursa celor +29% (playlisturi, căutări, ascultări organice, regiuni) și clarificăm dacă „-22” înseamnă urcare sau coborâre în top.",
+      "what": "Verificăm de unde vine creșterea de +29% (playlisturi, căutări, alte surse din Spotify for Artists) și dacă poziția zilnică își revine. Rezultatul decide dacă investim mai mult.",
       "when": "în 24h"
     },
     {
-      "who": "marketing",
-      "what": "Urmărim zilnic sunetul oficial „Papaya” pe TikTok: clipuri noi pe zi și apariția oricărei versiuni neoficiale (sped up, remix de fan).",
-      "when": "zilnic, 7 zile"
+      "who": "artist",
+      "what": "Filmează și postează pe TikTok un clip folosind sunetul oficial „Papaya”, ca să pornească din nou clipuri noi pe sunet.",
+      "when": "azi"
     },
     {
-      "who": "artist",
-      "what": "Filmează și postează un clip pe sunetul oficial „Papaya” (ideea de mai jos), ca test de reactivare.",
+      "who": "marketing",
+      "what": "Fixăm sunetul oficial „Papaya” în comunicarea de pe TikTok și invităm comunitatea să facă clipuri pe el. Pornim un test mic de promovare doar dacă apar clipuri recente.",
       "when": "în 48h"
     },
     {
       "who": "marketing",
-      "what": "Dacă streamurile cresc și săptămâna viitoare, pregătim pitch-uri pentru playlisturi editoriale și de sezon din România, folosind ca argument istoricul piesei (vârf #5, 293 de zile în top).",
-      "when": "în 7 zile, condiționat"
+      "what": "Monitorizăm zilnic clipurile recente pe sunetul oficial și poziția din topul Spotify România. Pragul de escaladare: clipurile recente urcă peste 0 și se adună constant, iar piesa urcă din nou în top în loc să coboare.",
+      "when": "zilnic, 7 zile"
     },
     {
       "who": "label",
-      "what": "Prag de escaladare: dacă sunetul oficial strânge din nou clipuri recente și creșterea pe Spotify se menține două săptămâni la rând, deblocăm buget de creatori. Dacă nu, rămânem pe monitorizare.",
-      "when": "decizie pe 2026-12-20"
+      "what": "Dacă după 7 zile nu apar clipuri noi și piesa continuă să coboare, trecem pe monitorizare pasivă și nu mai alocăm buget.",
+      "when": "în 7 zile"
     }
   ],
   "artist_video": {
-    "idea": "Babasha reacționează la propriul parcurs cu „Papaya”: pe ecran apare textul „a ajuns pe #5, acum se aude din nou”, iar el le cere fanilor să-și posteze momentul cu piesa pe sunetul oficial. Filmare simplă, cu telefonul, fără producție.",
-    "hook": "Primele 3 secunde: Babasha se uită direct în cameră, cu textul pe ecran „Voi ați readus-o pe asta?”, iar sunetul oficial pornește imediat."
+    "idea": "Babasha filmează un clip scurt și personal pe sunetul oficial „Papaya”. Le mulțumește celor care ascultă din nou piesa și le cere să-și arate momentul lor cu ea.",
+    "hook": "În primele 3 secunde: Babasha direct în cameră, cu un text pe ecran de tipul „Văd că ascultați iar Papaya…”, apoi intră sunetul oficial."
   },
-  "sound_to_push": "Sunetul oficial „Papaya” (creat 2025-09-08, 442 de clipuri). E singurul sunet existent, nu are concurență neoficială și adună toate clipurile pe versiunea oficială. Momentan are însă 0 clipuri recente, deci trebuie reactivat, nu doar amplificat.",
-  "risks": "1) Semnalul e slab și ambiguu: o singură sursă, fără istoric pe 14 zile, iar variația de poziție poate contrazice creșterea de streamuri. Riscul e să cheltuim pe un vârf temporar, poate sezonier sau venit dintr-un singur playlist. 2) TikTok nu confirmă nimic (0 clipuri recente), așa că o reactivare pe TikTok s-ar putea să nu prindă, iar efortul artistului ar rămâne fără ecou.",
+  "sound_to_push": "Sunetul oficial „Papaya” (official, 442 de clipuri). Este singurul sunet existent, nu are concurență neoficială și adună deja tot istoricul de clipuri. Fiind al nostru, nu ridică probleme de drepturi.",
+  "risks": "Eșantionul e mic și contradictoriu: o singură sursă, creștere săptămânală, dar coborâre de 22 de locuri în topul zilnic. Poate fi doar un vârf scurt sau o coadă de final de ciclu. Pe TikTok, 0 clipuri recente arată că nu există încă un comportament real al publicului pe care să construim, așa că bugetul trebuie ținut mic până apar dovezi.",
   "generated_by_ai": true,
   "cached": false,
   "_key": "Papaya|Babasha|2026-12-13|['A']"

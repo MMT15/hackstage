@@ -568,7 +568,7 @@ def youtube_alerts(track: dict, y: dict, as_of: date) -> tuple[list[dict], list[
     """YouTube România, topul săptămânal (D23): aceleași reguli, pe vizualizări (fixate înainte de date)."""
     g, views = y.get("growth_7d"), y.get("views") or 0
     age = track_age_years({**track, "release_date": track.get("release_date") or y.get("release_date")}, as_of)
-    pct = f"{g * 100:+.0f}%" if g is not None else "—"
+    pct = f"{g * 100:+.0f}%" if g is not None else ("intrare nouă" if y.get("pos_change") == "NEW" else "fără comparație")
     signals = [{"key": "youtube_ro", "label": "YouTube România (top săptămânal)",
                 "value": f"#{y['pos']} ({y['pos_change']}) · {views:,} vizualizări pe săptămână ({pct})".replace(",", "."),
                 "date": as_of.isoformat(), "weight": 0.4}]

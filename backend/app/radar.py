@@ -137,6 +137,25 @@ Dacă piesa nu are alertă, planul e de monitorizare: ce urmărim și ce prag ar
 Fără persoane reale în afară de artistul piesei."""
 
 
+def _move(change: str | None, unit: str) -> str | None:
+    """„-22” → „a coborât 22 de locuri față de ziua trecută” (ca AI-ul să nu ghicească sensul)."""
+    if not change or change == "=":
+        return f"aceeași poziție ca {unit}a trecută" if change == "=" else None
+    if change in ("NEW", "RE"):
+        return "intrare nouă în top" if change == "NEW" else "reintrare în top"
+    n = change.lstrip("+-")
+    return f"a urcat {n} locuri față de {unit}a trecută" if change.startswith("+") else f"a coborât {n} locuri față de {unit}a trecută"
+
+
+def _chart_facts(c: dict | None, unit: str, vol_name: str, vol_key: str, age_name: str, age_key: str) -> dict | None:
+    if not c:
+        return None
+    g = c.get("growth_7d")
+    return {"pozitia": c.get("pos"), "miscare_in_top": _move(c.get("pos_change"), unit), "varf": c.get("peak"),
+            vol_name: c.get(vol_key), age_name: c.get(age_key),
+            "crestere_fata_de_saptamana_trecuta": f"{g * 100:+.0f}%" if g is not None else None}
+
+
 def _facts(track: dict) -> dict:
     """Doar date agregate (GDPR): fără username-uri, fără post_id, fără linkuri."""
     return {
@@ -148,9 +167,10 @@ def _facts(track: dict) -> dict:
         "semnale": [{"semnal": s["label"], "valoare": s["value"], "data": s["date"]} for s in track["signals"]],
         "sunete": [{"titlu": s["title"], "tip": s["kind"], "oficial": s["is_official"], "creat": s["created_date"],
                     "clipuri": s["videos"], "clipuri_recente": s["recent_clips"]} for s in track["sounds"][:8]],
-        "spotify_romania": (track.get("charts") or {}).get("spotify_ro") and {
-            k: track["charts"]["spotify_ro"].get(k) for k in ("pos", "pos_change", "days", "peak", "streams_7d", "growth_7d")},
-        "youtube_romania": (track.get("charts") or {}).get("youtube_ro"),
+        "spotify_romania": _chart_facts((track.get("charts") or {}).get("spotify_ro"), "zi", "streamuri_ultimele_7_zile",
+                                        "streams_7d", "zile_in_top", "days"),
+        "youtube_romania": _chart_facts((track.get("charts") or {}).get("youtube_ro"), "săptămână", "vizualizari_pe_saptamana",
+                                        "views", "saptamani_in_top", "weeks"),
         "ultimele_14_zile": ({"clipuri_noi_gasite": track["recent_window"]["clips"],
                               "din_cate_cautate": track["recent_window"]["searched"],
                               "pe_oficial": track["recent_window"]["official_clips"],

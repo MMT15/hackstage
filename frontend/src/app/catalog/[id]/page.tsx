@@ -10,7 +10,7 @@ import { StreamsChart } from "@/components/streams-chart";
 import { ScoreRing } from "@/components/score-ring";
 import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import { Skeleton } from "@/components/ui/skeleton";
-import { ApiError, getRadarTrack } from "@/lib/api";
+import { ApiError, getCachedPlan, getRadarTrack } from "@/lib/api";
 import { BUCKET_LABEL, SOUND_KIND_LABEL, fmtCompact, fmtDate, fmtNumber } from "@/lib/format";
 import type { RadarDetail, SpotifyChart } from "@/lib/types";
 import { cn } from "@/lib/utils";
@@ -33,6 +33,7 @@ async function Content({ params }: { params: Promise<{ id: string }> }) {
     throw e;
   }
   const empty = t.status === "no_data";
+  const plan = await getCachedPlan(t.track_id);
 
   return (
     <div className="flex flex-col gap-8">
@@ -194,7 +195,7 @@ async function Content({ params }: { params: Promise<{ id: string }> }) {
                             <span className={cn(s.is_official ? "text-radar" : "text-gold")}>
                               {s.is_official ? "Oficial" : "Neoficial"}
                             </span>{" "}
-                            · {SOUND_KIND_LABEL[s.kind]} · {s.author}
+                            {s.kind !== "official" && ` · ${SOUND_KIND_LABEL[s.kind]}`} · {s.author}
                             {s.created_date && ` · din ${fmtDate(s.created_date)}`}
                           </div>
                         </td>
@@ -238,7 +239,7 @@ async function Content({ params }: { params: Promise<{ id: string }> }) {
         </>
       )}
 
-      <PlanGenerator trackId={t.track_id} disabled={empty} />
+      <PlanGenerator trackId={t.track_id} disabled={empty} initialPlan={plan} />
     </div>
   );
 }

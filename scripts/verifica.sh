@@ -27,7 +27,18 @@ if [ -n "$LEAK" ]; then bad "token/cheie API găsită în: $LEAK"; else ok "nici
 if git ls-files data/processed | xargs -r grep -l 'tiktok.com/@' >/dev/null 2>&1; then bad "username TikTok în data/processed"; else ok "fără username-uri în data/processed"; fi
 
 echo "2. Codul Python se compilează"
-if $PY -m compileall -q backend >/dev/null; then ok "backend/ compilează"; else bad "erori de sintaxă în backend/"; fi
+# ast.parse, nu compileall: nu scrie __pycache__ (pe Windows, cu căi lungi, scrierea .pyc pica intermitent).
+SYN=$($PY -c "
+import ast, pathlib, sys
+bad = []
+for p in pathlib.Path('backend').rglob('*.py'):
+    try:
+        ast.parse(p.read_text(encoding='utf-8'), filename=str(p))
+    except SyntaxError as e:
+        bad.append(f'{p}:{e.lineno}: {e.msg}')
+print('\n'.join(bad))
+" 2>&1)
+if [ -z "$SYN" ]; then ok "backend/ compilează"; else bad "erori de sintaxă în backend/:"; echo "$SYN" | sed 's/^/       /'; fi
 
 echo "2b. Fișierele se citesc/scriu cu encoding=\"utf-8\" (altfel pică pe Windows)"
 NOENC=$(grep -rnE "read_text\(|write_text\(|[^.]open\(" backend scripts --include=*.py | grep -v "encoding=" | grep -v "urlopen")

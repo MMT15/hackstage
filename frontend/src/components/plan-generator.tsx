@@ -15,8 +15,17 @@ const WHO: Record<PlanAction["who"], { label: string; icon: typeof User }> = {
   marketing: { label: "Marketing", icon: Megaphone },
 };
 
-export function PlanGenerator({ trackId, disabled }: { trackId: string; disabled?: boolean }) {
-  const [plan, setPlan] = useState<Partial<ActionPlan> | null>(null);
+export function PlanGenerator({
+  trackId,
+  disabled,
+  initialPlan = null,
+}: {
+  trackId: string;
+  disabled?: boolean;
+  /** Planul deja generat (din cache), afișat direct, fără clic. */
+  initialPlan?: ActionPlan | null;
+}) {
+  const [plan, setPlan] = useState<Partial<ActionPlan> | null>(initialPlan);
   const [text, setText] = useState("");
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
