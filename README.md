@@ -7,7 +7,7 @@ Trend Radar urmărește piesele Global Records pe TikTok, Spotify și YouTube Ro
 (ce sunet promovăm, ce filmează artistul, unde merge bugetul). Decizia rămâne la echipa label-ului.
 
 Proiect construit la hackathonul **HACKSTAGE** (București, 12–13 decembrie 2026).
-Prezentarea proiectului, separată de site: [`prezentare/`](prezentare/) (deschide `prezentare/prezentare.html` în browser sau `prezentare/prezentare.pdf`).
+Prezentarea proiectului, separată de site: [`prezentare/Trend_Radar.pdf`](prezentare/Trend_Radar.pdf) (11 slide-uri). Textul-sursă din care a fost generată: [`prezentare/sursa-notebooklm.md`](prezentare/sursa-notebooklm.md).
 
 ---
 
@@ -191,7 +191,7 @@ data/processed/   date calculate, anonimizate (în git)
 data/cache/       planuri și brief-uri AI salvate, cache-ul de label-uri iTunes
 data/curbe/       Google Trends și Wikipedia (backtest)
 scripts/          verifica.sh (verificarea obligatorie), regenereaza_mock.py
-prezentare/       prezentarea proiectului, separată de site
+prezentare/       prezentarea proiectului (Trend_Radar.pdf) și textul-sursă (sursa-notebooklm.md)
 decizii.md        deciziile luate (D1–D23), cu motivul fiecăreia
 plan-radar.md     planul activ și stadiul lui
 ```
