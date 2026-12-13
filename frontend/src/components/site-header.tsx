@@ -22,6 +22,9 @@ export function SiteHeader() {
           <Link href="/" className="transition-colors hover:text-foreground">
             Radar
           </Link>
+          <Link href="/trenduri" className="transition-colors hover:text-foreground">
+            Trenduri
+          </Link>
           <Link href="/backtest/pretty-little-baby" className="transition-colors hover:text-foreground">
             Backtest
           </Link>

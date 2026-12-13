@@ -25,11 +25,11 @@ export function SiteFooter() {
             Trend Radar
           </div>
           <p className="max-w-sm text-sm text-muted-foreground text-pretty">
-            Radarul catalogului pentru case de discuri: vedem care dintre piesele voastre a început deja să fie un
-            trend pe TikTok, cu dovezile în față, și propunem planul de acțiune.
+            Radarul catalogului Global Records: vă arată care dintre piesele voastre a început deja să fie un
+            trend pe TikTok, cu dovezile și un plan de acțiune.
           </p>
           <p className="text-xs text-muted-foreground">
-            Surse de date: clipuri publice TikTok (prin Apify), Google Trends, Wikipedia pageviews.
+            Surse de date: clipuri publice TikTok (prin Apify), topurile Spotify și YouTube România (kworb.net), label din linia ℗ (iTunes), Google Trends, Wikipedia pageviews.
           </p>
         </div>
         <FooterCol title="Produs" links={PRODUCT} />

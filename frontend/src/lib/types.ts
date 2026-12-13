@@ -116,6 +116,10 @@ export interface Track {
   youtube_url: string | null;
 }
 
+// ---------- Radarul catalogului (D19, shared/api.md) ----------
+/** Elementul din GET /radar (prima pagină). Același obiect ca RadarSummary. */
+export type RadarItem = RadarSummary;
+
 export interface BriefRequest {
   trend_id: string;
   track_id: string;
