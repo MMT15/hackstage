@@ -21,6 +21,8 @@ const nextConfig: NextConfig = {
     return [
       { source: "/backtest", destination: "/backtest/rampampam", permanent: false },
       { source: "/brief", destination: "/catalog", permanent: false },
+      // Prezentarea finală e PDF-ul din repo; pitch-ul vechi din aplicație folosea trendurile non-GR.
+      { source: "/pitch", destination: "https://github.com/MMT15/hackstage/blob/main/prezentare/Trend_Radar.pdf", permanent: false },
       { source: "/trenduri", destination: "/catalog", permanent: false },
       { source: "/predictie", destination: "/catalog", permanent: false },
       { source: "/trends/:id", destination: "/catalog", permanent: false },

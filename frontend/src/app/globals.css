@@ -21,6 +21,7 @@
   --color-chart-5: var(--chart-5);
   --color-radar: var(--radar);
   --color-gold: var(--gold);
+  --color-coral: var(--coral);
   --color-chart-4: var(--chart-4);
   --color-chart-3: var(--chart-3);
   --color-chart-2: var(--chart-2);
@@ -123,6 +124,7 @@
 :root {
   --radar: oklch(0.84 0.19 152);
   --gold: oklch(0.83 0.15 80);
+  --coral: oklch(0.75 0.15 30);
 }
 
 @layer base {
@@ -131,13 +133,11 @@
   }
   body {
     @apply bg-background text-foreground;
+    /* O singură lumină de sus, fără grila de linii: mai curat, mai „produs”. */
     background-image:
-      radial-gradient(ellipse 80% 50% at 50% -10%, oklch(0.84 0.19 152 / 8%), transparent),
-      linear-gradient(oklch(1 0 0 / 2.5%) 1px, transparent 1px),
-      linear-gradient(90deg, oklch(1 0 0 / 2.5%) 1px, transparent 1px);
-    background-size: 100% 100%, 48px 48px, 48px 48px;
-    /* Strălucirea de sus apare o singură dată, nu la fiecare înălțime de ecran. */
-    background-repeat: no-repeat, repeat, repeat;
+      radial-gradient(ellipse 70% 45% at 50% -12%, oklch(0.84 0.19 152 / 9%), transparent 70%),
+      radial-gradient(ellipse 50% 40% at 100% 0%, oklch(0.72 0.14 240 / 7%), transparent 70%);
+    background-repeat: no-repeat;
   }
   html {
     @apply font-sans;
@@ -312,4 +312,18 @@ body { overflow-x: clip; }
     from { opacity: 0; }
     to { opacity: 1; }
   }
+}
+
+/* ---------- Pagina piesei (/radar/[id]) ---------- */
+/* Suprafața seismografului: puțin mai luminoasă decât fondul, cu o lumină slabă în colț. */
+.seis-surface {
+  background:
+    radial-gradient(ellipse 60% 80% at 100% 0%, oklch(1 0 0 / 3.5%), transparent 70%),
+    linear-gradient(180deg, oklch(1 0 0 / 2.5%), oklch(1 0 0 / 0.5%));
+}
+/* Planul de acțiune: aceeași idee, cu verdele radarului. */
+.plan-surface {
+  background:
+    radial-gradient(ellipse 70% 90% at 0% 100%, oklch(0.84 0.19 152 / 9%), transparent 65%),
+    linear-gradient(180deg, oklch(1 0 0 / 3%), oklch(1 0 0 / 1%));
 }

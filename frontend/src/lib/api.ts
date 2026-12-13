@@ -4,6 +4,7 @@
 
 import mock from "@shared/mock_trends.json";
 import catalog from "@shared/catalog.json";
+import { RADAR_EXEMPLU, radarDetailExemplu } from "./radar-exemplu";
 import type {
   Backtest,
   Brief,
@@ -87,6 +88,22 @@ export async function getCatalog(): Promise<Track[]> {
   // Piesele reale din shared/catalog.json, și pe mock (D17).
   if (USING_MOCK) return catalog as Track[];
   return get<Track[]>("/catalog");
+}
+
+/** O piesă din radar, pentru pagina /radar/[id]: `exemplu` = date inventate (doar cu NEXT_PUBLIC_RADAR_EXEMPLU=1). `null` = piesa e în catalog, dar radarul n-are încă date pentru ea. */
+export async function getRadarTrackOrExample(id: string): Promise<{ detail: RadarDetail | null; exemplu: boolean }> {
+  let real: RadarDetail | null = null;
+  if (USING_MOCK) real = (M[`GET /radar/${id}`] as RadarDetail | undefined) ?? null;
+  else {
+    try {
+      real = await get<RadarDetail>(`/radar/${encodeURIComponent(id)}`);
+    } catch (e) {
+      if (!(e instanceof ApiError && e.status === 404)) throw e;
+    }
+  }
+  if (real || !RADAR_EXEMPLU) return { detail: real, exemplu: false };
+  const ex = radarDetailExemplu(await getCatalog(), id);
+  return { detail: ex, exemplu: ex != null };
 }
 
 export async function postBrief(req: BriefRequest): Promise<Brief> {
