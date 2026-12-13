@@ -1,0 +1,3 @@
+# Scripturile shell trebuie să rămână cu final de linie LF și pe Windows (altfel hook-ul pre-push pică).
+*.sh text eol=lf
+.githooks/* text eol=lf
