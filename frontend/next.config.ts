@@ -14,9 +14,20 @@ const nextConfig: NextConfig = {
   allowedDevOrigins: [...lanIps, "**.devtunnels.ms"],
   cacheComponents: true,
   partialPrefetching: true,
-  // /backtest → trendul-poveste (D11)
+  // D19: produsul folosește doar piese Global Records. Paginile construite pe trendurile vechi
+  // (Pretty Little Baby, Anxiety, Dame Un Grrr) nu mai sunt în produs: brief-ul pe trend e înlocuit de planul
+  // de acțiune de pe pagina fiecărei piese, iar backtest-ul rămâne pe piesele GR.
   async redirects() {
-    return [{ source: "/backtest", destination: "/backtest/pretty-little-baby", permanent: false }];
+    return [
+      { source: "/backtest", destination: "/backtest/rampampam", permanent: false },
+      { source: "/brief", destination: "/catalog", permanent: false },
+      { source: "/trenduri", destination: "/catalog", permanent: false },
+      { source: "/predictie", destination: "/catalog", permanent: false },
+      { source: "/trends/:id", destination: "/catalog", permanent: false },
+      { source: "/backtest/pretty-little-baby", destination: "/backtest/rampampam", permanent: false },
+      { source: "/backtest/anxiety", destination: "/backtest/rampampam", permanent: false },
+      { source: "/backtest/dame-un-grrr", destination: "/backtest/rampampam", permanent: false },
+    ];
   },
   turbopack: {
     // Rădăcina repo-ului, ca să putem importa ../shared/mock_trends.json

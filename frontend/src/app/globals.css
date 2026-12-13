@@ -136,29 +136,57 @@
       linear-gradient(oklch(1 0 0 / 2.5%) 1px, transparent 1px),
       linear-gradient(90deg, oklch(1 0 0 / 2.5%) 1px, transparent 1px);
     background-size: 100% 100%, 48px 48px, 48px 48px;
+    /* Strălucirea de sus apare o singură dată, nu la fiecare înălțime de ecran. */
+    background-repeat: no-repeat, repeat, repeat;
   }
   html {
     @apply font-sans;
+    font-size: 112.5%; /* text mai mare, se citește din sală (plan-radar.md, pasul 10) */
   }
 }
-/* Animațiile radarului */
+/* Animațiile radarului (components/radar-sweep.tsx).
+   Raza pornește de la ora 12 și se rotește în sensul acelor; frontul ei e la 0°, coada rămâne în urmă.
+   Blip-urile au aceeași durată (--sweep) și o întârziere egală cu unghiul lor, deci clipesc când trece raza. */
+.radar-scope {
+  --sweep: 4s;
+}
 .radar-beam {
-  background: conic-gradient(from 0deg, oklch(0.84 0.19 152 / 0.35), transparent 60deg);
-  animation: radar-spin 4s linear infinite;
+  background: conic-gradient(from -75deg, transparent 0deg, oklch(0.84 0.19 152 / 0.28) 75deg, transparent 75deg);
+  animation: radar-spin var(--sweep, 4s) linear infinite;
 }
 .radar-blip {
-  animation: radar-blip 2.4s ease-out infinite;
+  animation: radar-blip var(--sweep, 4s) linear infinite;
+  /* întârziere negativă = blip-ul e în fază cu raza încă de la prima rotație */
+  animation-delay: calc(var(--phase, 0) * var(--sweep, 4s) - var(--sweep, 4s));
+}
+.radar-echo {
+  opacity: 0;
+  animation: radar-echo var(--sweep, 4s) ease-out infinite;
+  animation-delay: calc(var(--phase, 0) * var(--sweep, 4s) - var(--sweep, 4s));
 }
 @keyframes radar-spin {
   to { transform: rotate(360deg); }
 }
 @keyframes radar-blip {
-  0% { opacity: 0; transform: translate(-50%, -50%) scale(0.4); }
-  20% { opacity: 1; transform: translate(-50%, -50%) scale(1.2); }
-  100% { opacity: 0.25; transform: translate(-50%, -50%) scale(1); }
+  0% { opacity: 1; transform: scale(1.6); }
+  6% { opacity: 1; transform: scale(1); }
+  100% { opacity: 0.2; transform: scale(1); }
 }
+@keyframes radar-echo {
+  0% { opacity: 0.9; transform: scale(1); }
+  30% { opacity: 0; transform: scale(4); }
+  100% { opacity: 0; transform: scale(4); }
+}
+/* „Reduce motion” (des activ pe Windows): raza rămâne, dar se rotește de două ori mai încet,
+   blip-urile doar se aprind și se sting (fără puls), iar ecourile dispar. */
 @media (prefers-reduced-motion: reduce) {
-  .radar-beam, .radar-blip { animation: none; }
+  .radar-scope { --sweep: 8s; }
+  .radar-blip { animation-name: radar-blip-calm; }
+  .radar-echo { display: none; }
+}
+@keyframes radar-blip-calm {
+  0% { opacity: 1; }
+  100% { opacity: 0.3; }
 }
 
 /* Text din paginile de documentație (DocPage) */
@@ -208,5 +236,80 @@
   .radar-beam,
   .radar-blip {
     animation: none;
+  }
+}
+
+/* ---------- Prima pagină: „Radarul catalogului” pe scroll (app/page.tsx) ---------- */
+/* Text puțin mai mare peste tot (plan-radar.md, pasul 10). */
+html { font-size: 112.5%; }
+body { overflow-x: clip; }
+
+/* Secțiuni pe toată lățimea, deși <main> are max-w-6xl. */
+.bleed { width: 100vw; margin-inline: calc(50% - 50vw); }
+
+/* Titlurile mari: Archivo lat (axa wdth), strâns la rând. */
+.display {
+  font-family: var(--font-display), var(--font-sans), sans-serif;
+  font-weight: 800;
+  font-variation-settings: "wdth" 112;
+  line-height: 0.95;
+  letter-spacing: -0.025em;
+}
+
+/* Linia de sub „Derulează” curge în jos, ca o invitație la scroll. */
+.scroll-cue-line { animation: scroll-cue 1.8s cubic-bezier(0.6, 0, 0.3, 1) infinite; }
+@keyframes scroll-cue {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(200%); }
+}
+
+/* Titlul din hero se lărgește o dată, la încărcare. */
+.hero-stretch { animation: hero-stretch 1.4s cubic-bezier(0.2, 0.7, 0.1, 1) both; }
+@keyframes hero-stretch {
+  from { font-variation-settings: "wdth" 62; opacity: 0; letter-spacing: 0.02em; }
+  to { font-variation-settings: "wdth" 112; opacity: 1; letter-spacing: -0.025em; }
+}
+
+/* Animații legate de scroll (Chrome/Edge). Fără suport, textul apare direct, fără efect. */
+@supports (animation-timeline: view()) {
+  /* Titlurile se lărgesc pe măsură ce intră în ecran: din îngust în lat. */
+  .stretch-in {
+    animation: stretch-in linear both;
+    animation-timeline: view();
+    animation-range: entry 0% cover 35%;
+  }
+  /* Rândurile din catalog urcă pe rând, pe măsură ce le aduci în ecran. */
+  .row-in {
+    animation: row-in linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 90%;
+  }
+  /* Banda cu piese merge în stânga cât derulezi (mișcarea răspunde scroll-ului, nu pornește singură). */
+  .marquee {
+    animation: marquee linear both;
+    animation-timeline: view();
+    animation-range: cover 0% cover 100%;
+  }
+}
+@keyframes stretch-in {
+  from { font-variation-settings: "wdth" 62; opacity: 0.2; }
+  to { font-variation-settings: "wdth" 112; opacity: 1; }
+}
+@keyframes row-in {
+  from { opacity: 0; transform: translateY(1.5rem); }
+  to { opacity: 1; transform: none; }
+}
+@keyframes marquee {
+  from { transform: translateX(0); }
+  to { transform: translateX(-40%); }
+}
+
+/* „Reduce motion”: păstrăm efectele legate de scroll (le controlezi tu), fără deplasări mari. */
+@media (prefers-reduced-motion: reduce) {
+  .hero-stretch { animation-duration: 0.01s; }
+  .scroll-cue-line { animation-duration: 3.6s; }
+  @keyframes row-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
   }
 }

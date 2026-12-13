@@ -43,13 +43,57 @@ export default function MethodologyPage() {
       intro="Scorul early e o formulă transparentă, nu o cutie neagră. Fiecare alertă poate fi explicată prin semnalele care au declanșat-o."
       sections={[
         {
+          id: "radar",
+          title: "Radarul catalogului: alertele A, B și C",
+          body: (
+            <>
+              <p>
+                Urmărim <strong>doar piese Global Records</strong>, cu toate sunetele lor de pe TikTok: oficiale,
+                sped up, remixuri și „original sound” urcate de fani. Regulile sunt aceleași pentru toate piesele și
+                au fost fixate înainte să vedem rezultatele (<code>backend/pipeline/radar.py</code>).
+              </p>
+              <ul className="list-disc space-y-1 pl-5">
+                <li>
+                  <strong>Ritmul normal (ML).</strong> Pentru fiecare piesă, modelul învață din săptămânile anterioare câte
+                  clipuri sunt normale (rată Poisson, medie mobilă exponențială) și măsoară cât de departe e săptămâna
+                  curentă (scor z). Folosește doar trecutul fiecărei săptămâni.
+                </li>
+                <li>
+                  <strong>🟢 A · piesă nouă care pornește:</strong> lansată în ultimii ~2 ani, scorul early trece de 60 în
+                  ultimele 2 săptămâni.
+                </li>
+                <li>
+                  <strong>🔁 B · piesă veche redescoperită:</strong> mai veche de ~2 ani, cu o săptămână recentă la peste 3
+                  abateri standard de ritmul ei normal.
+                </li>
+                <li>
+                  <strong>⚠️ C · versiunea neoficială preia trendul:</strong> un sunet neoficial are mai multe clipuri noi
+                  în ultimele 2 săptămâni decât sunetul oficial.
+                </li>
+                <li>Sub 5 clipuri recente nu dăm alertă: e prea puțin semnal.</li>
+                <li>
+                  <strong>Spotify România (cross-platform).</strong> Din topul zilnic public (kworb.net): A sau B când
+                  streamurile din ultimele 7 zile cresc cu cel puțin 20% față de săptămâna dinainte (minim 20.000), sau A
+                  când o piesă nouă intră în top 100. Label-ul se verifică automat din linia ℗ a albumului (iTunes): doar
+                  „Global Records”. Piesele GR găsite în top intră singure în catalog („descoperite automat”). La fel pentru topul
+                  săptămânal YouTube România: creștere ≥ 20% față de săptămâna trecută, cu minim 100.000 de vizualizări.
+                </li>
+              </ul>
+              <p>
+                <strong>Publicul din România:</strong> TikTok nu spune din ce țară e un clip, așa că numărăm clipurile cu
+                descriere în română. E o aproximare: pierdem clipurile fără text și pe românii care scriu în engleză.
+              </p>
+            </>
+          ),
+        },
+        {
           id: "scor",
           title: "Scorul early (0–100)",
           body: (
             <>
               <p>
                 În fiecare săptămână calculăm patru semnale, fiecare între 0 și 1, și le adunăm ponderat. Folosim
-                <strong> doar datele disponibile până în acea săptămână</strong>, ca în backtest să nu „trișăm” cu
+                <strong> doar datele disponibile până în acea săptămână</strong>, ca rezultatele backtest-ului să nu folosească
                 informații din viitor.
               </p>
               <div className="grid gap-3 sm:grid-cols-2">
@@ -99,7 +143,7 @@ export default function MethodologyPage() {
               <p>
                 <strong>Avansul</strong> (lead time) este numărul de zile dintre alerta noastră și vârf. Verificăm și
                 corelația dintre clipurile virale și căutări, la decalaje de 0–3 săptămâni. Vezi{" "}
-                <Link href="/backtest">backtest-ul pentru Pretty Little Baby</Link>.
+                <Link href="/backtest/rampampam">backtest-ul pentru Rampampam (Minelli)</Link>.
               </p>
             </>
           ),

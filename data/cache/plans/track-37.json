@@ -1,0 +1,41 @@
+{
+  "track_id": "track-37",
+  "headline": "„Nimeni” de Andrei Banuta intră nou în topul YouTube România pe #98. Pornim acum pe TikTok, unde piesa nu are încă niciun sunet urmărit, ca să transformăm vizualizările în clipuri create de oameni.",
+  "situation": "Alertă de tip A (piesă nouă care pornește), sursa YouTube România, 2026-12-13. Piesa a intrat în topul săptămânal YouTube RO pe locul #98 (NEW), în prima săptămână în top, cu 204.350 vizualizări pe săptămână. Locul 98 este și vârful de până acum. Nu avem încă variație față de săptămâna trecută, nici date Spotify România, nici istoric pe 14 zile. Pe TikTok nu există niciun sunet urmărit și sunt 0 clipuri pe sunete. Scorul early este 60. Eșantionul este mic: un singur semnal, dintr-o singură săptămână și o singură platformă. Deocamdată este un început, nu un trend confirmat.",
+  "actions": [
+    {
+      "who": "label",
+      "what": "Urcă pe TikTok sunetul oficial al piesei „Nimeni”, cu fragmentul cel mai urmărit din videoclip, ca să existe un sunet clar în care oamenii pot face clipuri. Adaugă sunetul în radar.",
+      "when": "în 24h"
+    },
+    {
+      "who": "artist",
+      "what": "Filmează și postează clipul descris mai jos, folosind sunetul oficial nou urcat. Apoi răspunde în video la primele comentarii.",
+      "when": "în 48h"
+    },
+    {
+      "who": "marketing",
+      "what": "Pune în descrierea și comentariul fixat ale videoclipului de pe YouTube un link spre sunetul de pe TikTok. Fă din videoclip 2–3 Shorts/Reels verticale cu același fragment.",
+      "when": "în 48h"
+    },
+    {
+      "who": "marketing",
+      "what": "Urmărește zilnic clipurile pe sunet și poziția din topul YouTube RO. Prag de escaladare: piesa rămâne sau urcă în top săptămâna viitoare și apar primele clipuri ale altor utilizatori pe sunet. Atunci propunem buget de promovare și pitch la playlisturi.",
+      "when": "zilnic, decizie la următorul top (în 7 zile)"
+    },
+    {
+      "who": "label",
+      "what": "Verifică dacă piesa a intrat în topul Spotify România și, dacă nu, trimite pitch editorial cu dovada intrării în topul YouTube.",
+      "when": "în 72h"
+    }
+  ],
+  "artist_video": {
+    "idea": "Andrei filmat vertical, la telefon, reacționând la vestea că „Nimeni” a intrat în topul YouTube România. Arată pe ecran poziția #98 și mulțumește celor care au dat play, apoi trece direct în fragmentul piesei (live acasă sau în playback). Încheie cu o invitație: „Arată-mi pe cine ai pus pe piesa asta.”",
+    "hook": "Primele 3 secunde: Andrei ține telefonul cu topul YouTube spre cameră și spune „Nimeni nu credea... și uite-o în top.”"
+  },
+  "sound_to_push": "Încă nu avem niciun sunet de împins: radarul nu a primit niciun sunet pentru piesă. Prioritatea este să creăm sunetul oficial pe TikTok și să concentrăm toate clipurile (ale artistului, ale label-ului și ale fanilor) pe el. Așa evităm ca prima tracțiune să se împartă pe sunete neoficiale.",
+  "risks": "Eșantion foarte mic: o singură săptămână, pe locul #98, fără variație și fără date de pe alte platforme. Intrarea poate fi doar efectul lansării și poate dispărea săptămâna viitoare. Pe TikTok pornim de la zero clipuri, deci nu avem dovadă că oamenii folosesc deja piesa: acțiunile de acum sunt de amorsare, nu de amplificare.",
+  "generated_by_ai": true,
+  "cached": false,
+  "_key": "Nimeni|Andrei Banuta|2026-12-13|['A']"
+}

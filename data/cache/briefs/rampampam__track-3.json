@@ -1,0 +1,42 @@
+{
+  "trend_id": "rampampam",
+  "track_id": "track-3",
+  "video_idea": "Brief de rezervă, nu de trend: «Rampampam» a atins vârful pe 2021-07-04 și are starea «peaked», deci nu mai e un trend în creștere în care să intrăm. Propunerea este un format propriu, simplu, pentru «Mayana» (INNA & MoBlack, afro house, 2025): un clip de dans și atmosferă «golden hour», cu tranziție pe momentul ales de artist din piesă (refrenul sau primul drop). Clipul se folosește ca sunet oficial al piesei, pe care ceilalți îl pot reutiliza.",
+  "hook": "Cadru strâns, din spate, pe artist care privește apusul. Pe ecran apare «când pui Mayana la apus…». La prima intrare a momentului ales din piesă, artistul se întoarce spre cameră.",
+  "script": [
+    {
+      "time": "0-3s",
+      "shot": "Exterior, lumină caldă de apus (terasă, plajă sau acoperiș). Camera fixă pe trepied, artistul e cu spatele. Pe momentul ales din piesă se întoarce spre cameră.",
+      "on_screen_text": "când pui Mayana la apus…"
+    },
+    {
+      "time": "3-8s",
+      "shot": "Plan mediu: artistul dansează liber, relaxat, pe ritmul piesei. Camera se apropie lent, din mână.",
+      "on_screen_text": "INNA & MoBlack – Mayana"
+    },
+    {
+      "time": "8-15s",
+      "shot": "Tranziție cu mâna peste obiectiv, sincronizată cu refrenul sau primul drop ales. Același dans continuă în al doilea look sau al doilea decor.",
+      "on_screen_text": "vibe-ul verii 2025"
+    },
+    {
+      "time": "15-22s",
+      "shot": "Cadru larg cu silueta artistului pe fundalul cerului, mișcări mai ample. Final cu privirea în cameră și un gest de invitație.",
+      "on_screen_text": "arată-ne apusul tău cu Mayana 🌅"
+    }
+  ],
+  "sound_usage": "Se folosește exclusiv sunetul oficial «Mayana» (INNA & MoBlack), încărcat din contul artistului sau din biblioteca oficială. Nu se folosește audio din «Rampampam» sau din remixurile lui. Artistul alege momentul din piesă (refrenul sau primul drop) și îl sincronizează cu întoarcerea de la secunda 0 și cu tranziția de la secunda 8.",
+  "hashtags": [
+    "#Mayana",
+    "#INNA",
+    "#MoBlack",
+    "#afrohouse",
+    "#sunsetvibes",
+    "#dancechallenge"
+  ],
+  "why_now": "Datele primite nu justifică intrarea în trend acum. «Rampampam» are starea «peaked», cu vârf pe 2021-07-04 și scor_early 31. Nu există semnale noi, iar niciun sunet nu e marcat «timpuriu». Cele mai folosite sunete sunt versiunile oficiale (318.877 și 309.299 de clipuri), iar remixurile noi din iulie 2021 au rămas la câteva clipuri. De aceea recomandăm un format propriu pentru piesa nouă, în loc să urmăm un trend încheiat.",
+  "risks": "1) Dacă am lega piesa de «Rampampam», ea ar fi asociată cu un trend expirat, iar algoritmul nu împinge sunete vechi. Formatul trebuie să stea pe propriile picioare. 2) Formatul de apus și dans e foarte răspândit și riscă să se piardă. Diferențierea trebuie să vină din locație și din tranziția pe momentul ales din piesă.",
+  "generated_by_ai": true,
+  "cached": false,
+  "_track_key": "Mayana|INNA & MoBlack"
+}

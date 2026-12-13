@@ -14,9 +14,10 @@ from fastapi.middleware.cors import CORSMiddleware
 ROOT = Path(__file__).resolve().parents[2]
 TRENDS_FILE = ROOT / "data" / "processed" / "trends.json"
 CATALOG_FILE = ROOT / "shared" / "catalog.json"
+CONTROL_FILE = ROOT / "data" / "processed" / "control.json"
 
 LIST_FIELDS = ("id", "name", "artist", "platforms", "status", "early_score", "alert_date", "peak_date",
-               "lead_time_days", "sounds_count", "total_videos", "sparkline")
+               "lead_time_days", "sounds_count", "total_videos", "sparkline", "global_records")
 DETAIL_EXCLUDE = ("backtest",)
 
 app = FastAPI(title="Trend Radar API", version="0.1.0")
@@ -64,6 +65,12 @@ def get_catalog() -> list[dict]:
     return json.loads(CATALOG_FILE.read_text(encoding="utf-8")) if CATALOG_FILE.exists() else []
 
 
+@app.get("/control")
+def get_control() -> list[dict]:
+    """Grupul de control (backend/pipeline/control.py): sunete care n-au explodat, același scor și prag."""
+    return json.loads(CONTROL_FILE.read_text(encoding="utf-8")) if CONTROL_FILE.exists() else []
+
+
 @app.get("/health")
 def health() -> dict:
     return {"ok": True, "trends": len(load_trends())}
@@ -74,3 +81,8 @@ def health() -> dict:
 from backend.app import brief  # noqa: E402
 
 app.include_router(brief.router)
+
+# Radarul catalogului (D19): GET /radar, GET /radar/{track_id}, POST /plan, POST /plan/stream.
+from backend.app import radar  # noqa: E402
+
+app.include_router(radar.router)

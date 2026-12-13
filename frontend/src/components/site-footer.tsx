@@ -1,9 +1,10 @@
 import Link from "next/link";
 
 const PRODUCT = [
+  { href: "/catalog", label: "Catalogul vostru" },
   { href: "/", label: "Radar" },
-  { href: "/backtest", label: "Backtest" },
-  { href: "/brief", label: "Brief de conținut" },
+  { href: "/raport", label: "Raportul săptămânii" },
+  { href: "/backtest/rampampam", label: "Backtest" },
   { href: "/metodologie", label: "Metodologie" },
 ];
 
@@ -24,11 +25,11 @@ export function SiteFooter() {
             Trend Radar
           </div>
           <p className="max-w-sm text-sm text-muted-foreground text-pretty">
-            Radar de trenduri timpurii pentru artiști și case de discuri. Prinde sunetele de pe TikTok înainte să
-            explodeze și transformă-le într-un brief gata de filmat.
+            Radarul catalogului Global Records: vă arată care dintre piesele voastre a început deja să fie un
+            trend pe TikTok, cu dovezile și un plan de acțiune.
           </p>
           <p className="text-xs text-muted-foreground">
-            Surse de date: clipuri publice TikTok (prin Apify), Google Trends, Wikipedia pageviews.
+            Surse de date: clipuri publice TikTok (prin Apify), topurile Spotify și YouTube România (kworb.net), label din linia ℗ (iTunes), Google Trends, Wikipedia pageviews.
           </p>
         </div>
         <FooterCol title="Produs" links={PRODUCT} />

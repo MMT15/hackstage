@@ -1,0 +1,36 @@
+{
+  "track_id": "track-12",
+  "headline": "„Up” (INNA, 2021) e liniștită pe TikTok, fără nicio alertă: nu lansăm campanie, doar monitorizăm săptămânal și acționăm doar dacă apar clipuri noi.",
+  "situation": "Starea piesei este „quiet”, fără alerte și fără semnale (scor early 0, anomalie z 0). Pe toate sunetele sunt 1.938.837 de clipuri în total, aproape toate pe cele două sunete oficiale „UP” (1.834.158 și 103.509 clipuri). Versiunile neoficiale sunt foarte mici: „Up Inna Yuh” are 967 de clipuri, „UP (Kaluma Remix)” are 202, iar un „Up Inna” din 2026-10-14 are 1 clip. Partea neoficială este 0. În ultimele 6 săptămâni (2026-11-08 → 2026-12-13) s-au înregistrat 0 clipuri noi pe săptămână, la 0 așteptate, iar niciun sunet nu are clipuri recente. Nu există activitate curentă din care să tragem concluzii: istoricul e mare, dar eșantionul recent este zero.",
+  "actions": [
+    {
+      "who": "marketing",
+      "what": "Păstrăm piesa în monitorizarea săptămânală. Pragul de acțiune: alertă B dacă clipurile noi săptămânale trec clar peste ritmul așteptat (z pozitiv semnificativ) două săptămâni la rând, sau alertă C dacă un sunet neoficial strânge mai multe clipuri recente decât sunetele oficiale.",
+      "when": "verificare la fiecare raport săptămânal, începând cu 2026-12-20"
+    },
+    {
+      "who": "marketing",
+      "what": "Urmărim separat sunetul nou „Up Inna” (creat 2026-10-14, 1 clip) și remixul Kaluma. Dacă vreunul începe să aibă clipuri recente, îl semnalăm imediat label-ului.",
+      "when": "săptămânal"
+    },
+    {
+      "who": "label",
+      "what": "Verificăm că sunetul oficial principal „UP” (2021-10-22) este corect asociat piesei și ușor de găsit pe TikTok, ca orice redescoperire să ajungă pe el, nu pe un sunet secundar.",
+      "when": "în următoarele 2 săptămâni"
+    },
+    {
+      "who": "label",
+      "what": "Nu alocăm buget sau creatori pentru piesă acum. Reevaluăm doar dacă se atinge pragul de alertă.",
+      "when": "până la prima alertă"
+    }
+  ],
+  "artist_video": {
+    "idea": "Opțional, nu e o prioritate: un clip spontan de tip „throwback”, în care INNA reacționează la un clip vechi de-al ei pe „UP” sau îl refolosește, pe sunetul oficial. Postarea ar testa ușor interesul, fără să fie o campanie.",
+    "hook": "INNA, direct în cameră, în primele 3 secunde: „Vă mai amintiți de asta?”, apoi taie pe refrenul de pe sunetul oficial."
+  },
+  "sound_to_push": "Sunetul oficial „UP” creat pe 2021-10-22 (1.834.158 de clipuri). Concentrează aproape tot istoricul piesei, așa că orice activitate nouă trebuie direcționată aici. Niciun sunet neoficial nu are tracțiune care să justifice altă alegere.",
+  "risks": "Nu există date recente (0 clipuri în ultimele 6 săptămâni), deci orice efort de promovare acum ar fi ghicit, nu susținut de dovezi. Dacă piesa revine prin remixuri ale fanilor (de ex. „UP (Kaluma Remix)”), drepturile pe acele versiuni trebuie clarificate înainte să le promovăm.",
+  "generated_by_ai": true,
+  "cached": false,
+  "_key": "Up|INNA|2026-12-13|[]"
+}

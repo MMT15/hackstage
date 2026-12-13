@@ -151,7 +151,7 @@ function TrackMeta({ track }: { track?: Track }) {
   if (!track) return null;
   return (
     <div className="flex flex-wrap gap-x-3 gap-y-1 rounded-lg bg-muted/50 px-3 py-2 text-xs text-muted-foreground">
-      <span>{track.genre}</span>
+      {track.genre && <span>{track.genre}</span>}
       {track.bpm != null && <span>{track.bpm} BPM</span>}
       {track.mood && <span>{track.mood}</span>}
     </div>

@@ -1,0 +1,36 @@
+{
+  "track_id": "track-1",
+  "headline": "„Să nu uiți cât te-am iubit” (Irina Rimes) e liniștită pe TikTok, fără nicio alertă: nu lansăm campanie, doar monitorizăm și pregătim un clip de test al artistei.",
+  "situation": "Starea piesei este „quiet”, fără alerte, cu scor early 4 și anomalie z -0.1, adică exact în ritmul ei normal. Pe sunete sunt 39.593 de clipuri în total, aproape toate pe sunetul oficial (39.575). Versiunea oficială Live Piano are 18 clipuri și 0 recente. În ultimele 14 zile am găsit 11 clipuri noi din 50 căutate: 8 pe oficial și 3 pe sunete neoficiale. Partea neoficială urmărită este 0.0, iar 45% dintre clipurile recente sunt în română. În eșantionul popular săptămânal a apărut un singur clip (săptămâna din 2026-11-08), apoi 0 clipuri cinci săptămâni la rând, toate aproape de așteptări. Eșantionul e foarte mic, deci nu se poate trage nicio concluzie de trend.",
+  "actions": [
+    {
+      "who": "marketing",
+      "what": "Monitorizăm săptămânal sunetul oficial și cele 3 clipuri pe sunete neoficiale. Notăm ce tip de conținut fac oamenii și dacă vreun sunet neoficial începe să adune clipuri.",
+      "when": "săptămânal, următoarea verificare pe 2026-12-20"
+    },
+    {
+      "who": "marketing",
+      "what": "Fixăm pragurile de declanșare. Alertă B: anomalie z peste 2 în două săptămâni consecutive sau clipuri noi pe 14 zile clar peste cele 11 de acum. Alertă C: un sunet neoficial depășește sunetul oficial la clipuri recente. Dacă se atinge un prag, reluăm planul de acțiune.",
+      "when": "în 48h"
+    },
+    {
+      "who": "label",
+      "what": "Verificăm că sunetul oficial și versiunea Live Piano sunt corect legate de piesă și ușor de găsit pe TikTok. Nu punem buget de promovare cât timp nu există semnal.",
+      "when": "în 7 zile"
+    },
+    {
+      "who": "artist",
+      "what": "Irina filmează un singur clip organic, de test, pe sunetul oficial. Îl folosim ca să vedem dacă există reacție, fără să-l susținem cu buget.",
+      "when": "în 7 zile"
+    }
+  ],
+  "artist_video": {
+    "idea": "Irina, într-un cadru simplu de seară, citește pe ecran comentarii sau mesaje primite de la fani despre piesă (dacă există reale) și apoi cântă un fragment pe sunetul oficial. La final îi invită pe cei care urmăresc să spună cui i-ar dedica piesa.",
+    "hook": "Text pe ecran în primele 3 secunde: „Cui i-ai trimite piesa asta azi?”, cu Irina privind direct în cameră."
+  },
+  "sound_to_push": "Sunetul oficial „Să nu uiți cât te-am iubit”. Are aproape toate clipurile (39.575) și 8 din cele 11 clipuri recente, deci acolo sunt deja oamenii. Versiunea Live Piano are 0 clipuri recente și nu merită împinsă acum.",
+  "risks": "Eșantionul e foarte mic (11 clipuri în 14 zile, 0 în ultimele cinci săptămâni în eșantionul popular), așa că orice mișcare mică poate fi zgomot, nu trend. Celor 3 clipuri pe sunete neoficiale nu le cunoaștem sursa: dacă vreunul crește, trebuie verificate drepturile înainte de orice reacție.",
+  "generated_by_ai": true,
+  "cached": false,
+  "_key": "Să nu uiți cât te-am iubit|Irina Rimes|2026-12-13|[]"
+}

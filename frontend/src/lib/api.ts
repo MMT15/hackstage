@@ -8,6 +8,10 @@ import type {
   Backtest,
   Brief,
   BriefRequest,
+  ActionPlan,
+  ControlResult,
+  RadarDetail,
+  RadarSummary,
   Track,
   TrendDetail,
   TrendSummary,
@@ -100,4 +104,40 @@ export async function postBrief(req: BriefRequest): Promise<Brief> {
     throw new ApiError(res.status, body.detail ?? `Eroare ${res.status} la /brief`);
   }
   return res.json() as Promise<Brief>;
+}
+
+/** Grupul de control: sunete care n-au explodat, trecute prin același scor și prag (GET /control). */
+export async function getControls(): Promise<ControlResult[]> {
+  if (USING_MOCK) return (M["GET /control"] as ControlResult[] | undefined) ?? [];
+  return get<ControlResult[]>("/control");
+}
+
+// ---------- Radarul catalogului (D19) ----------
+// Mock: cheile `GET /radar` și `GET /radar/{id}` din shared/mock_trends.json (copia exactă a API-ului).
+// Fără date colectate, toate piesele au status „no_data”: nu inventăm nimic.
+
+export async function getRadar(): Promise<RadarSummary[]> {
+  if (USING_MOCK) return (M["GET /radar"] as RadarSummary[] | undefined) ?? [];
+  return get<RadarSummary[]>("/radar");
+}
+
+/** Planul deja generat pentru o piesă (cache), sau null. Nu apelează AI-ul. */
+export async function getCachedPlan(id: string): Promise<ActionPlan | null> {
+  if (USING_MOCK) return null;
+  try {
+    return await get<ActionPlan>(`/plan/${encodeURIComponent(id)}`);
+  } catch {
+    return null;
+  }
+}
+
+export async function getRadarTrack(id: string): Promise<RadarDetail> {
+  if (USING_MOCK) {
+    const detail = M[`GET /radar/${id}`] as RadarDetail | undefined;
+    if (detail) return detail;
+    const summary = ((M["GET /radar"] as RadarSummary[] | undefined) ?? []).find((t) => t.track_id === id);
+    if (!summary) throw new ApiError(404, `Piesa „${id}” nu există în catalog.`);
+    return { ...summary, recent_window: null, explanation: null, sounds: [], timeline: [], signals: [], example_posts: [] };
+  }
+  return get<RadarDetail>(`/radar/${encodeURIComponent(id)}`);
 }

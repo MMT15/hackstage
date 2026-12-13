@@ -31,9 +31,13 @@ def main() -> None:
         clips = load_clips(cfg)
         t = build_trend(cfg)
         max_score = max((w["early_score"] for w in t["timeline"]), default=0)
+        # Scorul pe săptămâni, pentru replay-ul din /predictie. Fără date personale: doar agregate.
+        timeline = [{"week": w["week"], "viral_clips": w["viral_clips"], "early_score": w["early_score"],
+                     "google_trends": w["google_trends"]} for w in t["timeline"]]
         out.append({"id": cid, "name": name, "song_trend": trend_id, "sound_total_videos": total,
                     "clips": len(clips), "max_early_score": max_score, "threshold": THRESHOLD,
-                    "alert": t["alert_date"], "false_alarm": t["alert_date"] is not None})
+                    "alert": t["alert_date"], "false_alarm": t["alert_date"] is not None,
+                    "timeline": timeline})
         print(f"{name}: {len(clips)} clipuri, scor maxim {max_score} (prag {THRESHOLD}), "
               f"alertă: {t['alert_date'] or 'nu'}")
     dest = OUT.with_name("control.json")

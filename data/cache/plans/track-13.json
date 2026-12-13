@@ -1,0 +1,36 @@
+{
+  "track_id": "track-13",
+  "headline": "„Flashbacks” (INNA, 2020) e liniștită pe TikTok: fără alertă, zero clipuri noi în ultimele 6 săptămâni, deci nu investim acum, doar monitorizăm cu praguri clare.",
+  "situation": "Stare: quiet, fără alerte, scor_early 0, anomalie z = 0. Total pe sunete: 80.019 clipuri, din care sunetul oficial „Flashbacks” (creat 2020-11-27) are 78.891, iar partea neoficială e 0,01. Cele 7 remixuri neoficiale (DFM 541, Robert Cristian 369, Frost & NitugaL 58, Asher 49, Syde X Nvrmind 28, Ilkan Günüç x Emrah Turken 28, Suark 25) au toate 0 clipuri recente. În săptămânile 2026-11-08 – 2026-12-13: 0 clipuri pe săptămână, 0 așteptate. Nu există activitate curentă, deci nu avem eșantion din care să tragem concluzii. Istoria arată că oficialul a dus aproape tot volumul.",
+  "actions": [
+    {
+      "who": "marketing",
+      "what": "Menține piesa în radar cu verificare săptămânală; declanșează alertă B dacă apar clipuri noi pe oricare sunet în 2 săptămâni consecutive sau dacă z trece de 2.",
+      "when": "săptămânal, începând de azi"
+    },
+    {
+      "who": "marketing",
+      "what": "Urmărește separat remixurile DFM și Robert Cristian: dacă oricare are mai multe clipuri recente decât oficialul (alertă C), escaladează la label.",
+      "when": "la fiecare actualizare a radarului"
+    },
+    {
+      "who": "label",
+      "what": "Verifică că sunetul oficial e corect atribuit și disponibil în biblioteca TikTok, ca orice redescoperire să ajungă pe el; pregătește în draft o variantă oficială (ex. sped up) doar ca plan de rezervă, fără lansare.",
+      "when": "în 2 săptămâni"
+    },
+    {
+      "who": "artist",
+      "what": "Nicio acțiune obligatorie; dacă INNA postează oricum conținut, clipul de mai jos e opțional și folosește sunetul oficial.",
+      "when": "opțional, când se potrivește în calendar"
+    }
+  ],
+  "artist_video": {
+    "idea": "Opțional, cu efort minim: INNA pune față în față un moment de acum cu o imagine din perioada lansării din 2020, pe sunetul oficial, invitând fanii să-și posteze propriile „flashbacks”.",
+    "hook": "Primele 3 secunde: INNA ține la cameră o poză veche și spune „Unde erai tu în 2020?”, apoi tăietură pe imaginea de acum."
+  },
+  "sound_to_push": "Sunetul oficial „Flashbacks” (78.891 clipuri din 80.019): concentrează practic tot istoricul, iar remixurile neoficiale nu au activitate recentă. Nu promovăm nimic activ acum, dar orice postare trimite spre oficial.",
+  "risks": "Fără date recente nu putem estima cererea; orice împingere acum ar fi ghicit, nu măsurat. Dacă revine interesul pe un remix neoficial, drepturile pe acel remix trebuie clarificate înainte de a-l promova.",
+  "generated_by_ai": true,
+  "cached": false,
+  "_key": "Flashbacks|INNA|2026-12-13|[]"
+}

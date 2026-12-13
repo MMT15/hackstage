@@ -5,6 +5,7 @@ Proiect: **Trend Radar**, un radar de trenduri timpurii pentru artiști și case
 Echipa: 2 oameni, ambii full-stack. Comunicăm în **română**.
 
 ## Citește întâi
+- **`plan-radar.md`: planul activ (D19, Radarul catalogului) de după feedback-ul juriului. Începe cu el.**
 - `context.md`: hackathonul, regulamentul, jurizarea și constrângerile.
 - `decizii.md`: ce am decis deja. **Nu redeschide aceste decizii** decât dacă utilizatorul cere.
 - `intrebari-deschise.md`: ce nu s-a decis încă.
@@ -19,6 +20,7 @@ Echipa: 2 oameni, ambii full-stack. Comunicăm în **română**.
 - `agenti-si-skilluri.md`: agenții specialiști (`.claude/agents/`) și skill-urile (`.claude/skills/`). Folosește agentul potrivit pentru fiecare sarcină.
 
 ## Reguli importante
+0. **Tema înscrisă nu se schimbă (D18):** „Un algoritm inteligent care procesează Big Data în cloud și folosește Machine Learning pentru a anticipa ce va deveni viral, înainte ca trendul să ajungă în feedul tău.” Orice idee nouă trebuie să încapă în ea.
 1. **Nu scrie cod de proiect înainte de 12 dec 2026, ora 10:00.** Regulamentul (Art. 5.2) cere ca tot codul să fie scris în timpul evenimentului. Până atunci facem doar idei, cercetare, plan și documente.
 2. Folosirea AI este **obligatorie**. Ținem evidența bibliotecilor, a dataset-urilor și a tool-urilor AI folosite, pentru declarația cerută de regulament (vezi `todo.md`).
 3. **GDPR:** nu trimitem username-uri sau date personale reale la LLM. Le hash-uim sau le anonimizăm.

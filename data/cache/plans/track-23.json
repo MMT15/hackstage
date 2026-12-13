@@ -1,0 +1,36 @@
+{
+  "track_id": "track-23",
+  "headline": "„Cât vrei tu” (Babasha) urcă pe Spotify România (#65, +25), dar TikTok e aproape mort: nu are alertă, deci monitorizăm și pregătim un test mic, fără buget mare.",
+  "situation": "Pe Spotify România piesa e pe #65 în topul zilnic, urcând 25 de poziții, cu 72.255 de streamuri în 7 zile (+16% față de săptămâna trecută). E în top de 596 de zile și a avut peak #1. Pe TikTok sunetul oficial are 5.332 de clipuri în total, dar 0 clipuri recente. În ultimele 14 zile am găsit 1 singur clip nou din 50 căutate, pus pe un sunet neoficial, nu pe cel oficial. Acel clip vine de la un creator cu 1.377 de followeri și a strâns 144.293 de views. Istoricul săptămânal din eșantionul popular arată 0 clipuri în toate cele 6 săptămâni. Eșantionul TikTok e foarte mic: un singur clip nu înseamnă trend. Semnalul real de acum e doar creșterea pe Spotify.",
+  "actions": [
+    {
+      "who": "marketing",
+      "what": "Monitorizăm zilnic poziția pe Spotify România și clipurile noi pe TikTok. Prag de acțiune: piesa intră în top 50 sau apar cel puțin 5 clipuri noi pe săptămână, oriunde ar fi ele.",
+      "when": "zilnic, cu raport la 7 zile"
+    },
+    {
+      "who": "marketing",
+      "what": "Identificăm clipul de 144.293 de views și sunetul neoficial pe care îl folosește. Notăm formatul clipului și verificăm dacă apar alte clipuri pe același sunet.",
+      "when": "în 48h"
+    },
+    {
+      "who": "artist",
+      "what": "Postează un clip pe sunetul oficial, ca test ieftin care să lege creșterea de pe Spotify de TikTok.",
+      "when": "în 72h"
+    },
+    {
+      "who": "label",
+      "what": "Dacă sunetul neoficial strânge mai multe clipuri noi decât cel oficial, pregătim o versiune oficială în același format. Nu copiem sunetul altcuiva.",
+      "when": "doar dacă pragul e atins, în 7 zile"
+    }
+  ],
+  "artist_video": {
+    "idea": "Babasha filmează un clip simplu, la cameră, despre faptul că piesa a fost #1 și revine acum în top. Invită oamenii să arate unde o ascultă ei, pe sunetul oficial.",
+    "hook": "Primele 3 secunde: text pe ecran „A fost #1. Acum urcă din nou.”, cu Babasha privind direct în cameră."
+  },
+  "sound_to_push": "Sunetul oficial „Cât vrei tu”: e singurul sunet primit, are deja 5.332 de clipuri și e legat de streamurile de pe Spotify. Momentan nu are clipuri recente, deci are nevoie de un impuls.",
+  "risks": "Un singur clip viral nu e un trend. Creșterea de pe Spotify poate fi doar sezonieră sau de scurtă durată. Clipul nou e pe un sunet neoficial, cu drepturi neclare, așa că nu îl promovăm direct.",
+  "generated_by_ai": true,
+  "cached": false,
+  "_key": "Cât vrei tu|Babasha|2026-12-13|[]"
+}

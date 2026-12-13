@@ -27,7 +27,18 @@ if [ -n "$LEAK" ]; then bad "token/cheie API găsită în: $LEAK"; else ok "nici
 if git ls-files data/processed | xargs -r grep -l 'tiktok.com/@' >/dev/null 2>&1; then bad "username TikTok în data/processed"; else ok "fără username-uri în data/processed"; fi
 
 echo "2. Codul Python se compilează"
-if $PY -m compileall -q backend >/dev/null; then ok "backend/ compilează"; else bad "erori de sintaxă în backend/"; fi
+# ast.parse, nu compileall: nu scrie __pycache__ (pe Windows, cu căi lungi, scrierea .pyc pica intermitent).
+SYN=$($PY -c "
+import ast, pathlib, sys
+bad = []
+for p in pathlib.Path('backend').rglob('*.py'):
+    try:
+        ast.parse(p.read_text(encoding='utf-8'), filename=str(p))
+    except SyntaxError as e:
+        bad.append(f'{p}:{e.lineno}: {e.msg}')
+print('\n'.join(bad))
+" 2>&1)
+if [ -z "$SYN" ]; then ok "backend/ compilează"; else bad "erori de sintaxă în backend/:"; echo "$SYN" | sed 's/^/       /'; fi
 
 echo "2b. Fișierele se citesc/scriu cu encoding=\"utf-8\" (altfel pică pe Windows)"
 NOENC=$(grep -rnE "read_text\(|write_text\(|[^.]open\(" backend scripts --include=*.py | grep -v "encoding=" | grep -v "urlopen")
@@ -62,6 +73,25 @@ if curl -s "localhost:$PORT/health" | grep -q '"ok":true'; then
   if [ "$CODE" = "200" ] || { [ "$CODE" = "502" ] && grep -q '"detail"' /tmp/verifica_brief.json; }; then ok "/brief fără AI: răspuns curat ($CODE: din cache sau eroare explicată)"; else bad "/brief fără AI dă $CODE (vezi /tmp/verifica_uvicorn.log)"; fi
   SSE=$(curl -s -m 60 -N -X POST -H 'content-type: application/json' -d "$B" "localhost:$PORT/brief/stream")
   if echo "$SSE" | grep -qE '^data: \{"(done|error)"'; then ok "/brief/stream: se încheie cu done sau error"; else bad "/brief/stream nu se încheie corect"; fi
+  # Radarul catalogului (D19)
+  N=$($PY -c "import json,sys,urllib.request as u;r=json.load(u.urlopen(sys.argv[1]+'/radar'));c=json.load(open('shared/catalog.json',encoding='utf-8'));print(len(r)==len(c) and all(t['status'] in ('alert','watch','quiet','no_data') for t in r))" "http://localhost:$PORT" 2>/dev/null)
+  [ "$N" = "True" ] && ok "/radar: toate piesele din catalog, cu status valid" || bad "/radar nu întoarce catalogul complet"
+  CODE=$(curl -s -o /dev/null -w '%{http_code}' "localhost:$PORT/radar/nu-exista")
+  [ "$CODE" = "404" ] && ok "/radar: 404 pentru piesă inexistentă" || bad "/radar/nu-exista dă $CODE"
+  CODE=$(curl -s -o /dev/null -w '%{http_code}' -X POST -H 'content-type: application/json' -d '{"track_id":"nu-exista"}' "localhost:$PORT/plan")
+  [ "$CODE" = "404" ] && ok "/plan: 404 pentru piesă inexistentă" || bad "/plan cu piesă inexistentă dă $CODE"
+  B="{\"track_id\":\"$T\"}"
+  CODE=$(curl -s -m 60 -o /tmp/verifica_plan.json -w '%{http_code}' -X POST -H 'content-type: application/json' -d "$B" "localhost:$PORT/plan")
+  if [ "$CODE" = "200" ] || { echo "$CODE" | grep -qE '^(409|502)$' && grep -q '"detail"' /tmp/verifica_plan.json; }; then ok "/plan fără AI: răspuns curat ($CODE: cache, fără date sau eroare explicată)"; else bad "/plan fără AI dă $CODE"; fi
+  SSE=$(curl -s -m 60 -N -X POST -H 'content-type: application/json' -d "$B" "localhost:$PORT/plan/stream")
+  if echo "$SSE" | grep -qE '^data: \{"(done|error)"|"detail"'; then ok "/plan/stream: se încheie cu done, error sau eroare JSON"; else bad "/plan/stream nu se încheie corect"; fi
+  CODE=$(curl -s -o /dev/null -w '%{http_code}' "localhost:$PORT/plan/nu-exista")
+  [ "$CODE" = "404" ] && ok "GET /plan: 404 pentru piesă inexistentă" || bad "GET /plan/nu-exista dă $CODE"
+  if [ -f data/processed/charts_ro.json ]; then
+    NG=$($PY -c "import json;d=json.load(open('data/processed/charts_ro.json',encoding='utf-8'));print(sum(1 for t in d['global_records_tracks'] if 'global records' not in (t.get('label') or '').lower()))" 2>/dev/null)
+    [ "$NG" = "0" ] && ok "topuri: toate piesele au „Global Records” în linia ℗" || bad "topuri: piese fără label Global Records verificat ($NG)"
+  fi
+  if git ls-files data/processed | xargs -r grep -l 'original sound - ' >/dev/null 2>&1; then bad "titlu „original sound - <username>” în data/processed"; else ok "fără titluri de sunet cu username în data/processed"; fi
 else
   bad "API-ul nu pornește (vezi /tmp/verifica_uvicorn.log)"
 fi

@@ -35,6 +35,7 @@ Lista trendurilor pentru dashboard, sortată descrescător după `early_score`.
 - `status`: `"golden_window"` (alerta a fost dată, vârful încă n-a venit), `"rising"` sau `"peaked"`.
 - `early_score`: 0–100, maximul scorului early atins **înainte de vârf**.
 - `sparkline`: clipuri virale pe săptămână (`date` = începutul săptămânii, duminică).
+- `global_records`: `true` doar pentru trendurile pe piese Global Records (D19); UI-ul le arată doar pe acestea.
 - `alert_date`, `peak_date`, `lead_time_days` pot fi `null` dacă nu există.
 
 ## `GET /trends/{id}`
@@ -114,6 +115,27 @@ Datele pentru pagina „l-am fi prins cu N zile înainte”.
 }
 ```
 
+## `GET /control`
+Grupul de control (`data/processed/control.json`, generat de `backend/pipeline/control.py`): sunete care **n-au explodat**, trecute prin același scor și același prag. Radarul nu trebuie să dea alertă pe ele.
+
+```json
+[
+  {
+    "id": "control-anxiety-full",
+    "name": "Anxiety Doechii Full Version",
+    "song_trend": "anxiety",
+    "sound_total_videos": 1542,
+    "clips": 100,
+    "max_early_score": 44,
+    "threshold": 60,
+    "alert": null,
+    "false_alarm": false,
+    "timeline": [{"week": "2025-02-02", "viral_clips": 0, "early_score": 0, "google_trends": 0.0}]
+  }
+]
+```
+- `timeline` e opțional: apare după ce `control.py` e rulat din nou (versiunea care îl exportă). Frontend-ul face replay pe el în `/predictie`; fără el arată doar rezultatul final.
+
 ## `GET /catalog`
 Piesele Global Records pentru generatorul de brief (fișier `shared/catalog.json`, completat manual).
 
@@ -162,3 +184,110 @@ Același input (și `?fresh=true`). Răspunsul e `text/event-stream`:
 
 ## Erori
 `{"detail": "mesaj"}` cu status 404 (trend sau piesă inexistentă), 502 (eroare la AI) sau 500.
+
+---
+
+# Radarul catalogului (D19)
+
+> Status: **implementat** (branch `radar-catalog`): `backend/app/radar.py` (API), `backend/pipeline/radar.py` (calcul),
+> `backend/pipeline/colecteaza_radar.py` (colectare Apify). Regulile exacte: `frontend/src/app/metodologie` și docstring-ul din `radar.py`.
+
+Radarul urmărește **doar piese Global Records** (din `shared/catalog.json`), cu **toate sunetele lor** de pe TikTok
+(oficiale, sped-up/remix, „original sound” urcat de fani). Nu mai „mutăm” piese peste trendurile altora.
+Mock-ul (`GET /radar`, `GET /radar/track-1`) e copia exactă a API-ului și se compară automat în `verifica.sh`.
+Exemplul `POST /plan` din mock e inventat, marcat `[EXEMPLU]`: nu ajunge pe slide-uri.
+
+Tipuri de alertă (aceeași regulă pentru toate piesele, fără reglaj după rezultat):
+- `"A"` **piesă nouă care pornește**: lansată în ultimii ~2 ani; scorul early trece pragul în ultimele 2 săptămâni.
+- `"B"` **piesă veche redescoperită**: mai veche de ~2 ani; clipurile din ultimele 2 săptămâni sunt mult peste ritmul ei normal (anomalie).
+- `"C"` **versiunea neoficială preia trendul**: un sunet neoficial (sped-up, remix de fan, „original sound”) are mai multe clipuri noi în ultimele 2 săptămâni decât sunetul oficial.
+
+## `GET /radar`
+Lista pieselor din catalog, sortată: întâi cele cu alertă, apoi după `early_score`.
+```json
+[
+  {
+    "track_id": "track-1",
+    "title": "[EXEMPLU] Titlu piesă",
+    "artist": "[EXEMPLU] Artist",
+    "year": 2024,
+    "status": "alert",
+    "alerts": [{"type": "C", "label": "Versiunea neoficială preia trendul", "date": "2026-12-07"}],
+    "early_score": 64,
+    "anomaly_z": 3.1,
+    "sounds_count": 5,
+    "total_videos": 182000,
+    "unofficial_share": 0.71,
+    "sparkline": [{"date": "2026-11-23", "value": 2}, {"date": "2026-11-30", "value": 9}],
+    "data_as_of": "2026-12-12"
+  }
+]
+```
+- `status`: `"alert"` (cel puțin o alertă), `"watch"` (semnal, sub prag), `"quiet"` sau `"no_data"` (n-am găsit sunete SAU n-am colectat clipuri: nu putem spune nimic; `sounds_count` arată dacă sunetele există).
+- `alerts`: listă (o piesă poate avea și A, și C); goală dacă nu e alertă.
+- `anomaly_z`: cât de neobișnuită e ultima săptămână față de ritmul normal al piesei (abateri standard), sau `null`.
+- `unofficial_share`: ce parte din clipuri sunt pe sunete neoficiale (0–1).
+- `data_as_of`: ziua colectării. Datele **nu** sunt live; le colectăm înainte de demo. `null` dacă piesa nu are încă date.
+- `year`: anul lansării, din catalog (catalogul are și `release_date`, folosit pentru „nouă” / „veche”).
+- Fără `data/processed/radar.json`, toate piesele din catalog apar cu `status: "no_data"` (nimic inventat).
+
+## `GET /radar/{track_id}`
+Toate câmpurile din `GET /radar`, plus:
+```json
+{
+  "explanation": "Ce se întâmplă cu piesa (generat cu AI) sau null.",
+  "sounds": [
+    {"sound_id": "7...", "title": "[EXEMPLU] Titlu (sped up)", "author": "[EXEMPLU] fan", "kind": "original_sound",
+     "is_official": false, "created_date": "2026-11-20", "videos": 130000, "recent_clips": 14}
+  ],
+  "timeline": [
+    {"week": "2026-11-30", "clips": 9, "small_creator_clips": 6, "clip_views": 4100000,
+     "expected_clips": 2.0, "anomaly_z": 3.1, "early_score": 64}
+  ],
+  "signals": [
+    {"key": "unofficial_overtakes", "label": "Sunetul neoficial crește mai repede", "value": "14 clipuri noi vs. 3 pe oficial",
+     "date": "2026-12-07", "weight": 0.3}
+  ],
+  "example_posts": [
+    {"post_id": "7...", "url": "https://www.tiktok.com/@x/video/7...", "created_date": "2026-12-05", "views": 1200000, "creator_bucket": "<10k"}
+  ]
+}
+```
+- `recent_window` (D21, sau `null`): cele mai noi clipuri găsite la căutarea piesei (sortare „Latest”).
+  `{"clips", "official_clips", "unofficial_clips", "window_days": 14, "searched", "ro_share"}`: clipurile din ultimele 14 zile
+  care țin sigur de piesă. Când există, alerta C se calculează pe ea (oficial vs. neoficial, în același eșantion); A/B rămân pe istoric.
+- `charts` (D23, sau `null`; și în `GET /radar`): `{"spotify_ro": {"pos", "pos_change", "days", "peak", "streams", "streams_change",
+  "streams_7d", "streams_7d_change", "growth_7d", "total", "spotify_id", "label", "weekly"}}` din topul zilnic Spotify România (kworb.net).
+- `alerts[].source`: `"tiktok"` sau `"spotify_ro"`. `discovered` (și în listă): `"spotify_ro"` dacă piesa a intrat automat în catalog.
+- `sounds[].kind`: ca la `/trends/{id}`. `is_official`: sunet urcat de artist/label. `recent_clips`: clipuri în ultimele 2 săptămâni (din eșantion).
+- `timeline[].expected_clips`: ritmul normal învățat (ML) pentru săptămâna respectivă; `anomaly_z`: abaterea față de el.
+- `example_posts`: fără username (GDPR), ca la `/trends/{id}`.
+
+## `GET /plan/{track_id}`
+Planul deja generat (din `data/cache/plans/`), fără apel la AI; 404 dacă nu există pentru datele curente. Folosit de pagina `/raport`.
+
+## `POST /plan` și `POST /plan/stream`
+Planul de acțiune pentru label, pe o piesă din radar (înlocuiește brief-ul „trend + piesă”).
+Cerere: `{"track_id": "track-1"}` (`?fresh=true` generează din nou). Stream-ul are același format SSE ca `/brief/stream` (`delta`, apoi `done` sau `error`).
+```json
+{
+  "track_id": "track-1",
+  "headline": "[EXEMPLU] Fanii au mutat piesa pe un sunet sped-up: urcați versiunea oficială acum.",
+  "situation": "Ce arată datele, cu cifrele din radar (fără cifre inventate).",
+  "actions": [
+    {"who": "label", "what": "Urcă versiunea oficială sped-up pe TikTok", "when": "în 48h"},
+    {"who": "artist", "what": "Clip propriu pe sunetul care crește, în formatul folosit de fani", "when": "săptămâna asta"},
+    {"who": "marketing", "what": "Mută bugetul de promovare pe această piesă", "when": "acum"}
+  ],
+  "artist_video": {"idea": "…", "hook": "…"},
+  "sound_to_push": "Sunetul pe care să-l promoveze label-ul și de ce.",
+  "risks": "…",
+  "generated_by_ai": true,
+  "cached": false
+}
+```
+- `actions[].who`: `"label" | "artist" | "marketing"`.
+- Erorile sunt ca la `/brief`: 404 piesă inexistentă, 502 AI indisponibil și fără cache.
+- **409** dacă piesa are `status: "no_data"` (nu generăm plan fără date) și nu există plan în cache.
+- Stream: la final `data: {"done": true, "plan": {…}}` (cheia e `plan`, nu `brief`).
+- Cache: `data/cache/plans/{track_id}.json`, valid doar pentru aceleași date (`data_as_of`) și aceleași alerte.
