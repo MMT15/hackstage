@@ -2,6 +2,7 @@ import { Suspense } from "react";
 import Link from "next/link";
 import { ALERT_META, AlertBadge } from "@/components/radar-badges";
 import { CatalogGrid } from "@/components/catalog-grid";
+import { WhyItMatters } from "@/components/why-it-matters";
 import { Skeleton } from "@/components/ui/skeleton";
 import { getRadar } from "@/lib/api";
 import { fmtDate } from "@/lib/format";
@@ -52,6 +53,8 @@ async function Catalog() {
           Publicul din România e aproximat prin clipurile cu descriere în română (TikTok nu dă țara clipului). Eșantion: cele mai populare 100 de clipuri pe sunet, nu toate clipurile; clipurile foarte noi apar rar în el, deci „Liniște” înseamnă „niciun semnal în eșantion”, nu „sigur nimic”.
         </p>
       </section>
+
+      <WhyItMatters compact />
 
       {charting.length > 0 && (
         <section className="flex flex-col gap-3">

@@ -11,6 +11,43 @@ Prezentarea proiectului, separată de site: [`prezentare/Trend_Radar.pdf`](preze
 
 ---
 
+## Pe scurt
+
+**Problema.** Pe TikTok, trendul este sunetul. Când o piesă din catalog începe să prindă (un fan urcă o variantă sped up,
+un creator mic adună vizualizări, streamurile cresc), label-ul află de obicei abia din topuri, când momentul a trecut.
+
+**Soluția.** Un algoritm care urmărește automat catalogul Global Records pe trei platforme, învață ritmul normal al fiecărei
+piese (Machine Learning: model de ritm normal și detecție de anomalii) și anticipează ce începe să devină viral, înainte ca
+trendul să ajungă în topuri și în feed. Fiecare alertă vine cu dovezile și cu un plan de acțiune generat cu AI.
+
+**De ce contează pentru label**
+- **Momentul potrivit:** piesa e semnalată când începe să urce singură, nu după vârf. Echipa știe *când* să împingă o piesă.
+- **Buget de marketing folosit mai bine:** banii de promovare merg pe piesele pe care ascultătorii le aleg deja, nu pe ghicit.
+  Planul propune un test cu buget mic și un prag clar de creștere sau de oprire, deci mai puține campanii pe piese fără semnal.
+- **Mai puțină muncă manuală:** TikTok, Spotify și YouTube într-un singur loc, label verificat automat, piese noi descoperite
+  singure din topuri, raportul săptămânii gata de trimis.
+
+**Pe date reale (13 decembrie 2026):** 37 de piese Global Records urmărite (22 descoperite automat) și 4 alerte reale de tip A:
+Papaya (Spotify România, +29% streamuri pe 7 zile), Taj Mahal (YouTube România, +24% vizualizări), 4 străzi și Nimeni (intrări noi în topul YouTube România).
+
+**Tema înscrisă și cum o acoperim**
+
+| Tema | În proiect |
+|---|---|
+| Algoritm inteligent | Reguli de alertă A/B/C fixate înainte de date, scor early, verificare automată a label-ului |
+| Big Data în cloud | Colectare automată în cloud (Apify) din TikTok, plus topurile Spotify și YouTube România; pipeline gândit să scaleze, demonstrat pe catalogul Global Records |
+| Machine Learning | Ritmul normal al fiecărei piese, învățat doar din trecut, și detecția abaterilor (anomalii) |
+| Anticipează ce devine viral | Alertă când piesa începe să crească, înainte de vârf; testul pe trecut e raportat cinstit, inclusiv când nu a reușit |
+
+**Criteriile de jurizare**
+- **Impact:** decizii de marketing luate la timp și cu buget pus unde ascultătorii sunt deja.
+- **Funcționalitate:** site funcțional cap-coadă pe date reale (catalog, pagina piesei, plan AI, raport PDF), API documentat, verificare automată înainte de fiecare push.
+- **Originalitate:** urmărește *toate* sunetele unei piese (inclusiv cele urcate de fani) și compară fiecare piesă cu ritmul ei normal, nu cu un prag general.
+- **Aplicabilitate:** construit pe catalogul real Global Records, cu surse publice, cost total sub 11 dolari (date TikTok și planuri AI).
+- **Prezentare:** [`prezentare/Trend_Radar.pdf`](prezentare/Trend_Radar.pdf) și demo live pe site.
+
+---
+
 ## Cuprins
 1. [Ce face](#ce-face)
 2. [Paginile site-ului](#paginile-site-ului)
@@ -33,6 +70,7 @@ Prezentarea proiectului, separată de site: [`prezentare/Trend_Radar.pdf`](preze
 | **Problema** | Pe TikTok, trendul *este* sunetul. Când o piesă începe să prindă (un fan urcă o variantă sped up, un creator mic adună milioane de vizualizări), label-ul află de obicei prea târziu. |
 | **Ce face** | Urmărește doar piese Global Records, cu **toate** sunetele lor (oficiale, sped up, remixuri, „original sound” de la fani), învață ritmul normal al fiecărei piese și semnalează abaterile. |
 | **Ce primești** | Trei tipuri de alertă (A, B, C), dovezile din spatele fiecăreia și un plan de acțiune generat cu AI. |
+| **Valoarea** | Știi *când* să împingi o piesă (când începe să urce singură) și pui bugetul de marketing doar unde există deja semnal. |
 
 **Tipurile de alertă**
 

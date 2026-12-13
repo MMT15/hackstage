@@ -1,8 +1,17 @@
-// Citirea stream-ului planului de acțiune (SSE): data: {"delta": "…"} … apoi data: {"done": true, "plan": {…}}
+// Citirea stream-ului cu planul de acțiune (SSE) și extragerea câmpurilor pe măsură ce sosesc.
+// Format: data: {"delta": "…"} … apoi data: {"done": true, "plan": {…}} (sau "brief"/"result").
 
 import type { ActionPlan, PlanAction } from "./types";
 
-type StreamEvent = { delta?: string; done?: boolean; plan?: ActionPlan; error?: string; detail?: string };
+type StreamEvent = {
+  delta?: string;
+  done?: boolean;
+  plan?: ActionPlan;
+  brief?: ActionPlan;
+  result?: ActionPlan;
+  error?: string;
+  detail?: string;
+};
 
 export class PlanError extends Error {
   constructor(
@@ -26,8 +35,9 @@ export async function streamPlan(
   });
   if (!res.ok || !res.body) {
     const body = await res.json().catch(() => ({}));
-    throw new PlanError(res.status, body.detail ?? `Eroare ${res.status} la plan.`);
+    throw new PlanError(res.status, body.detail ?? `Eroare ${res.status} la planul de acțiune.`);
   }
+
   const reader = res.body.pipeThrough(new TextDecoderStream()).getReader();
   let buffer = "";
   let text = "";
@@ -55,18 +65,21 @@ export async function streamPlan(
         text += ev.delta;
         onText(text);
       }
-      if (ev.done && ev.plan) return ev.plan;
+      const plan = ev.plan ?? ev.result ?? ev.brief;
+      if (ev.done && plan) return plan;
     }
   }
   throw new PlanError(502, "Stream-ul s-a oprit înainte de final.");
 }
 
+const STRING_KEYS = ["headline", "situation", "sound_to_push", "risks"] as const;
+
 /** Ce se poate citi deja dintr-un JSON încă incomplet. */
 export function partialPlan(text: string): Partial<ActionPlan> {
   const out: Partial<ActionPlan> = {};
-  for (const k of ["headline", "situation", "sound_to_push", "risks"] as const) {
-    const m = text.match(new RegExp(`"${k}"\\s*:\\s*"((?:[^"\\\\]|\\\\.)*)`));
-    if (m) out[k] = unescapeJson(m[1]);
+  for (const k of STRING_KEYS) {
+    const v = str(text, k);
+    if (v != null) out[k] = v;
   }
   const actions = text.match(/"actions"\s*:\s*\[([\s\S]*?)(?:\]|$)/);
   if (actions) {
@@ -78,19 +91,15 @@ export function partialPlan(text: string): Partial<ActionPlan> {
       }
     });
   }
-  const video = text.match(/"artist_video"\s*:\s*(\{[^{}]*\})/);
-  if (video) {
-    try {
-      out.artist_video = JSON.parse(video[1]);
-    } catch {
-      /* încă incomplet */
-    }
-  }
+  const video = text.match(/"artist_video"\s*:\s*\{([^}]*)/);
+  if (video) out.artist_video = { idea: str(video[1], "idea") ?? "", hook: str(video[1], "hook") ?? "" };
   return out;
 }
 
-function unescapeJson(s: string): string {
-  const clean = s.replace(/\\u[0-9a-fA-F]{0,3}$|\\$/, "");
+function str(text: string, key: string): string | null {
+  const m = text.match(new RegExp(`"${key}"\\s*:\\s*"((?:[^"\\\\]|\\\\.)*)`));
+  if (!m) return null;
+  const clean = m[1].replace(/\\u[0-9a-fA-F]{0,3}$|\\$/, "");
   try {
     return JSON.parse(`"${clean}"`);
   } catch {
