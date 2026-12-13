@@ -4,10 +4,12 @@
 
 import mock from "@shared/mock_trends.json";
 import catalog from "@shared/catalog.json";
+import { RADAR_EXEMPLU, radarDetailExemplu, radarExemplu } from "./radar-exemplu";
 import type {
   Backtest,
   Brief,
   BriefRequest,
+  RadarDetail,
   RadarItem,
   Track,
   TrendDetail,
@@ -88,16 +90,36 @@ export async function getCatalog(): Promise<Track[]> {
 
 /**
  * Radarul catalogului (D19). Până are Pista A endpoint-ul, întoarcem listă goală:
- * exemplele `_DRAFT` din mock sunt inventate și nu ajung în UI.
+ * exemplele inventate apar doar cu NEXT_PUBLIC_RADAR_EXEMPLU=1 (lib/radar-exemplu.ts).
  */
 export async function getRadar(): Promise<RadarItem[]> {
-  if (USING_MOCK) return (M["GET /radar"] as RadarItem[] | undefined) ?? [];
-  try {
-    return await get<RadarItem[]>("/radar");
-  } catch (e) {
-    if (e instanceof ApiError && e.status === 404) return [];
-    throw e;
+  let real: RadarItem[] = [];
+  if (USING_MOCK) real = (M["GET /radar"] as RadarItem[] | undefined) ?? [];
+  else {
+    try {
+      real = await get<RadarItem[]>("/radar");
+    } catch (e) {
+      if (!(e instanceof ApiError && e.status === 404)) throw e;
+    }
   }
+  if (real.length || !RADAR_EXEMPLU) return real;
+  return radarExemplu(await getCatalog());
+}
+
+/** O piesă din radar. `null` = piesa e în catalog, dar radarul n-are încă date pentru ea. */
+export async function getRadarTrack(id: string): Promise<{ detail: RadarDetail | null; exemplu: boolean }> {
+  let real: RadarDetail | null = null;
+  if (USING_MOCK) real = (M[`GET /radar/${id}`] as RadarDetail | undefined) ?? null;
+  else {
+    try {
+      real = await get<RadarDetail>(`/radar/${encodeURIComponent(id)}`);
+    } catch (e) {
+      if (!(e instanceof ApiError && e.status === 404)) throw e;
+    }
+  }
+  if (real || !RADAR_EXEMPLU) return { detail: real, exemplu: false };
+  const ex = radarDetailExemplu(await getCatalog(), id);
+  return { detail: ex, exemplu: ex != null };
 }
 
 export async function postBrief(req: BriefRequest): Promise<Brief> {

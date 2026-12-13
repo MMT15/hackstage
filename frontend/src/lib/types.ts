@@ -140,6 +140,53 @@ export interface RadarItem {
   data_as_of: string;
 }
 
+export interface RadarSound {
+  sound_id: string;
+  title: string;
+  author: string;
+  kind: SoundKind;
+  is_official: boolean;
+  created_date: string;
+  videos: number;
+  recent_clips: number; // clipuri în ultimele 2 săptămâni (din eșantion)
+}
+
+export interface RadarWeek {
+  week: string;
+  clips: number;
+  small_creator_clips: number;
+  clip_views: number;
+  expected_clips: number | null; // ritmul normal învățat (ML)
+  anomaly_z: number | null;
+  early_score: number | null;
+}
+
+export interface RadarDetail extends RadarItem {
+  explanation: string | null;
+  sounds: RadarSound[];
+  timeline: RadarWeek[];
+  signals: Signal[];
+  example_posts: ExamplePost[];
+}
+
+export interface PlanAction {
+  who: "label" | "artist" | "marketing";
+  what: string;
+  when: string;
+}
+
+export interface ActionPlan {
+  track_id: string;
+  headline: string;
+  situation: string;
+  actions: PlanAction[];
+  artist_video: { idea: string; hook: string };
+  sound_to_push: string;
+  risks: string;
+  generated_by_ai: boolean;
+  cached: boolean;
+}
+
 export interface BriefRequest {
   trend_id: string;
   track_id: string;

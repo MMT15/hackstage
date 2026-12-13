@@ -1,34 +1,40 @@
 import Link from "next/link";
 import { USING_MOCK } from "@/lib/api";
+import { RADAR_EXEMPLU } from "@/lib/radar-exemplu";
 
+const NAV = [
+  { href: "/#catalog", label: "Catalogul" },
+  { href: "/metodologie", label: "Cum lucrează" },
+  { href: "/trenduri", label: "Trenduri" },
+  { href: "/pitch", label: "Prezentarea" },
+];
+
+// Header plutitor: o pastilă cu fundal blurat, care lasă conținutul să curgă pe sub ea.
 export function SiteHeader() {
   return (
-    <header className="sticky top-0 z-20 border-b bg-background/80 backdrop-blur">
-      <div className="mx-auto flex h-14 w-full max-w-6xl items-center gap-6 px-4 sm:px-6">
-        <Link href="/" className="flex items-center gap-2 font-semibold tracking-tight">
+    <header className="pointer-events-none sticky top-0 z-30 px-3 pt-3">
+      <div className="pointer-events-auto mx-auto flex h-12 w-full max-w-6xl items-center gap-2 rounded-full border border-border bg-background/70 pr-2 pl-4 shadow-lg shadow-black/20 backdrop-blur-xl backdrop-saturate-150">
+        <Link href="/" className="mr-2 flex shrink-0 items-center gap-2 font-semibold tracking-tight whitespace-nowrap">
           <span className="relative flex size-2.5">
             <span className="absolute inline-flex size-full animate-ping rounded-full bg-radar opacity-60" />
             <span className="relative inline-flex size-2.5 rounded-full bg-radar" />
           </span>
           Trend Radar
         </Link>
-        <nav className="flex items-center gap-4 text-sm text-muted-foreground">
-          <Link href="/" className="transition-colors hover:text-foreground">
-            Radar
-          </Link>
-          <Link href="/backtest/pretty-little-baby" className="transition-colors hover:text-foreground">
-            Backtest
-          </Link>
-          <Link href="/brief" className="transition-colors hover:text-foreground">
-            Brief
-          </Link>
-          <Link href="/metodologie" className="hidden transition-colors hover:text-foreground sm:inline">
-            Metodologie
-          </Link>
+        <nav className="flex min-w-0 items-center overflow-x-auto text-sm text-muted-foreground [scrollbar-width:none]">
+          {NAV.map((n, i) => (
+            <Link
+              key={n.href}
+              href={n.href}
+              className={`shrink-0 rounded-full px-3 py-1.5 transition-colors hover:bg-foreground/[0.06] hover:text-foreground ${i > 1 ? "hidden sm:inline" : ""}`}
+            >
+              {n.label}
+            </Link>
+          ))}
         </nav>
-        {USING_MOCK && (
-          <span className="ml-auto rounded-full border border-gold/40 px-2 py-0.5 font-mono text-[11px] text-gold">
-            date mock
+        {(USING_MOCK || RADAR_EXEMPLU) && (
+          <span className="ml-auto hidden shrink-0 rounded-full bg-gold/10 px-2.5 py-1 text-xs text-gold ring-1 ring-gold/30 sm:inline">
+            {RADAR_EXEMPLU ? "date de exemplu" : "date mock"}
           </span>
         )}
       </div>

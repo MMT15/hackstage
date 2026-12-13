@@ -4,7 +4,9 @@
 import Link from "next/link";
 import { Suspense } from "react";
 import { ClipStory } from "@/components/landing/clip-story";
+import { ArrowUpRight } from "lucide-react";
 import { getCatalog, getRadar } from "@/lib/api";
+import { ALERT_META, STATUS_TEXT } from "@/lib/alerts";
 import type { RadarItem, Track } from "@/lib/types";
 
 export default function HomePage() {
@@ -31,7 +33,7 @@ export default function HomePage() {
         <CatalogMarquee />
       </Suspense>
 
-      <section className="mx-auto w-full max-w-6xl px-4 py-28 sm:px-6">
+      <section id="catalog" className="mx-auto w-full max-w-6xl scroll-mt-16 px-4 py-28 sm:px-6">
         <h2 className="display stretch-in text-[clamp(2.6rem,7vw,6rem)]">
           Catalogul vostru,
           <span className="block text-muted-foreground">pe radar.</span>
@@ -107,7 +109,7 @@ function Step({ title, tone, children }: { title: string; tone: string; children
 const ALERT_TYPES = [
   { type: "A", name: "Piesă nouă care pornește", text: "Lansată în ultimii doi ani; scorul early trece pragul.", color: "text-radar" },
   { type: "B", name: "Piesă veche redescoperită", text: "Clipurile recente sunt mult peste ritmul ei de până acum.", color: "text-gold" },
-  { type: "C", name: "Versiunea neoficială preia trendul", text: "Un sunet urcat de fani crește mai repede decât cel oficial.", color: "text-[oklch(0.75_0.15_30)]" },
+  { type: "C", name: "Versiunea neoficială preia trendul", text: "Un sunet urcat de fani crește mai repede decât cel oficial.", color: "text-coral" },
 ];
 
 function AlertsStep() {
@@ -164,18 +166,30 @@ async function CatalogList() {
     <div className="mt-14">
       <ul className="border-t border-border/60">
         {tracks.map((t) => (
-          <li
-            key={t.id}
-            className="row-in grid grid-cols-1 items-baseline gap-x-8 gap-y-1 border-b border-border/60 py-6 transition-colors hover:bg-foreground/[0.03] sm:grid-cols-[1fr_auto]"
-          >
-            <span className="flex flex-wrap items-baseline gap-x-4">
-              <span className="text-2xl font-semibold tracking-tight sm:text-3xl">{t.title}</span>
-              <span className="text-muted-foreground">
-                {t.artist}
-                {t.year ? `, ${t.year}` : ""}
+          <li key={t.id} className="row-in border-b border-border/60">
+            <Link
+              href={`/radar/${t.id}`}
+              className="group flex items-center gap-6 rounded-2xl py-6 transition-[background-color,padding] duration-300 hover:bg-foreground/[0.035] hover:px-4 focus-visible:outline-2 focus-visible:outline-radar"
+            >
+              <span className="min-w-0 flex-1">
+                <span className="flex flex-wrap items-baseline gap-x-4">
+                  <span className="text-2xl font-semibold tracking-tight sm:text-3xl">{t.title}</span>
+                  <span className="text-muted-foreground">
+                    {t.artist}
+                    {t.year ? `, ${t.year}` : ""}
+                  </span>
+                </span>
+                <span className="mt-3 block sm:hidden">
+                  <RadarStatus item={byId.get(t.id)} />
+                </span>
               </span>
-            </span>
-            <RadarStatus item={byId.get(t.id)} />
+              <span className="hidden sm:block">
+                <RadarStatus item={byId.get(t.id)} />
+              </span>
+              <span className="flex size-10 shrink-0 items-center justify-center rounded-full border border-border text-muted-foreground transition-colors group-hover:border-foreground group-hover:bg-foreground group-hover:text-background">
+                <ArrowUpRight className="size-4 transition-transform group-hover:rotate-45" />
+              </span>
+            </Link>
           </li>
         ))}
       </ul>
@@ -187,12 +201,6 @@ async function CatalogList() {
     </div>
   );
 }
-
-const ALERT_COLOR: Record<string, string> = {
-  A: "border-radar/50 text-radar",
-  B: "border-gold/50 text-gold",
-  C: "border-[oklch(0.75_0.15_30)/0.5] text-[oklch(0.75_0.15_30)]",
-};
 
 function RadarStatus({ item }: { item?: RadarItem }) {
   if (!item) {
@@ -207,13 +215,13 @@ function RadarStatus({ item }: { item?: RadarItem }) {
     return (
       <span className="flex flex-wrap gap-2">
         {item.alerts.map((a) => (
-          <span key={a.type} className={`rounded-full border px-3 py-1 text-sm ${ALERT_COLOR[a.type]}`}>
-            {a.type} · {a.label}
+          <span key={a.type} className={`inline-flex items-center gap-2 rounded-full px-3 py-1 text-sm ring-1 ${ALERT_META[a.type].chip}`}>
+            <span className="display leading-none">{a.type}</span>
+            {a.label}
           </span>
         ))}
       </span>
     );
   }
-  const text = { watch: "semnal, sub prag", quiet: "liniște", no_data: "n-am găsit sunete" }[item.status];
-  return <span className="text-sm text-muted-foreground">{text}</span>;
+  return <span className="text-sm text-muted-foreground">{STATUS_TEXT[item.status]}</span>;
 }
