@@ -101,7 +101,6 @@ function SlideFrame({ slide, index, print }: { slide: SlideDef; index: number; p
 }
 
 function Controls({ index, onPrev, onNext }: { index: number; onPrev: () => void; onNext: () => void }) {
-  const notes = SLIDES[index].notes;
   return (
     <div className="flex h-12 shrink-0 items-center gap-3 border-t border-border/60 px-4 text-xs text-muted-foreground print:hidden">
       <Link href="/" className="inline-flex items-center gap-1 hover:text-foreground" title="Înapoi la aplicație">
@@ -113,9 +112,6 @@ function Controls({ index, onPrev, onNext }: { index: number; onPrev: () => void
           style={{ width: `${((index + 1) / SLIDES.length) * 100}%` }}
         />
       </div>
-      <span className="hidden max-w-[40%] truncate lg:inline" title={notes}>
-        {notes}
-      </span>
       <span className="font-mono tabular-nums">
         {index + 1}/{SLIDES.length}
       </span>

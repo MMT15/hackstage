@@ -43,7 +43,7 @@ export function RadarTrackCard({ track }: { track: RadarSummary }) {
           {empty && track.charts ? null : empty ? (
             <p className="text-sm text-muted-foreground">
               {track.sounds_count > 0
-                ? `${track.sounds_count} sunete găsite; clipurile nu au fost încă colectate, deci nu putem spune nimic.`
+                ? `${track.sounds_count === 1 ? "1 sunet găsit" : `${track.sounds_count} sunete găsite`}; clipurile nu au fost încă colectate, deci nu putem spune nimic.`
                 : "Nu am găsit încă sunetele piesei pe TikTok."}
             </p>
           ) : (
@@ -61,7 +61,7 @@ export function RadarTrackCard({ track }: { track: RadarSummary }) {
                 />
               </dl>
               <p className="text-xs text-muted-foreground">
-                {track.sounds_count} sunete · {fmtCompact(track.total_videos)} clipuri în total
+                {track.sounds_count === 1 ? "1 sunet" : `${track.sounds_count} sunete`} · {fmtCompact(track.total_videos)} clipuri în total
               </p>
             </>
             )

@@ -94,7 +94,7 @@ async function Content({ params }: { params: Promise<{ id: string }> }) {
         <Card>
           <CardContent className="py-8 text-center text-muted-foreground">
             {t.sounds_count > 0
-              ? `Am găsit ${t.sounds_count} sunete ale piesei, dar clipurile nu au fost încă colectate. `
+              ? `Am găsit ${t.sounds_count === 1 ? "un sunet al piesei" : `${t.sounds_count} sunete ale piesei`}, dar clipurile nu au fost încă colectate. `
               : "Nu am găsit încă sunetele acestei piese pe TikTok. "}
             Se colectează cu{" "}
             <code className="font-mono text-xs">backend/pipeline/colecteaza_radar.py</code>.
@@ -138,19 +138,32 @@ async function Content({ params }: { params: Promise<{ id: string }> }) {
             </Card>
           )}
 
-          <Card>
-            <CardHeader>
-              <CardTitle>Istoric: clipuri pe săptămână față de ritmul normal</CardTitle>
-              <CardDescription>
-                Din eșantionul celor mai populare clipuri (puține recente). Modelul învață din săptămânile anterioare câte
-                clipuri sunt normale (linia). Abaterea folosită la alerte:{" "}
-                <span className="font-mono text-foreground">{t.anomaly_z != null ? `z = ${t.anomaly_z.toFixed(1)}` : "—"}</span>
-              </CardDescription>
-            </CardHeader>
-            <CardContent>
-              <RadarRhythmChart data={t.timeline} />
-            </CardContent>
-          </Card>
+          {t.timeline.some((w) => w.clips > 0) ? (
+            <Card>
+              <CardHeader>
+                <CardTitle>Istoric: clipuri pe săptămână față de ritmul normal</CardTitle>
+                <CardDescription>
+                  Din eșantionul celor mai populare clipuri (puține recente). Modelul învață din săptămânile anterioare
+                  câte clipuri sunt normale (linia).
+                  {t.anomaly_z != null && (
+                    <>
+                      {" "}Abaterea folosită la alerte:{" "}
+                      <span className="font-mono text-foreground">z = {t.anomaly_z.toFixed(1)}</span>
+                    </>
+                  )}
+                </CardDescription>
+              </CardHeader>
+              <CardContent>
+                <RadarRhythmChart data={t.timeline} />
+              </CardContent>
+            </Card>
+          ) : (
+            // Fără clipuri în istoric, un grafic gol ar arăta ca o eroare: spunem direct ce lipsește.
+            <p className="rounded-xl border border-dashed border-border px-5 py-4 text-sm text-muted-foreground">
+              Istoricul TikTok pe săptămâni nu are încă clipuri pentru această piesă, în eșantionul colectat. Alerta
+              vine din sursele de mai sus.
+            </p>
+          )}
 
           <div className="grid gap-6 lg:grid-cols-2">
             <Card>
